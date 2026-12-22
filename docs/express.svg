@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="708" height="342" viewBox="0 0 708 342" role="img" aria-labelledby="title desc" font-family="DejaVu Sans Mono, monospace">
+<title id="title">Express and connecting lines</title>
+<desc id="desc">4 nodes and 5 directed edges in 3 layers. Orange arcs connect nodes within a cycle. Cheapest directed paths from start to end cost 18 and use 1 to 2 links. Double outlines and heavy arrows mark required stops and links common to all best routes.</desc>
+<defs>
+  <marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#506d7b"/></marker>
+  <marker id="return" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#b75328"/></marker>
+  <marker id="required" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#6a3698"/></marker>
+</defs>
+<rect width="708" height="342" fill="#f8faf9"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#193242" font-size="24" font-weight="bold" xml:space="preserve">
+  <text x="32" y="47">Express and connecting lines</text>
+</g>
+<path d="M32 68 H676" stroke="#ccd9d7"/>
+<g aria-hidden="true" font-size="12" fill="#5c7876" text-anchor="end">
+  <text x="100" y="110" text-anchor="middle">01</text>
+  <text x="354" y="110" text-anchor="middle">02</text>
+  <text x="608" y="110" text-anchor="middle">03</text>
+</g>
+<g fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <path class="edge" data-from="bus" data-to="end" stroke="#506d7b" data-required="false" marker-end="url(#arrow)" d="M410 159 H422 C442 159 442 193 463 193 H499 C519 193 519 228 540 228 H550"/>
+  <path class="edge" data-from="start" data-to="bus" stroke="#506d7b" data-required="false" marker-end="url(#arrow)" d="M156 228 H168 C188 228 188 193 209 193 H245 C265 193 265 159 286 159 H296"/>
+  <path class="edge" data-from="start" data-to="end" stroke="#506d7b" data-required="false" marker-end="url(#arrow)" d="M156 252 H168 C188 252 188 284 209 284 H245 C265 284 265 306 286 306 H422 C442 306 442 279 463 279 H499 C519 279 519 252 540 252 H550"/>
+  <path class="edge" data-from="start" data-to="tram" stroke="#506d7b" data-required="false" marker-end="url(#arrow)" d="M156 240 H168 C188 240 188 242 209 242 H245 C265 242 265 255 286 255 H296"/>
+  <path class="edge" data-from="tram" data-to="end" stroke="#506d7b" data-required="false" marker-end="url(#arrow)" d="M410 255 H422 C442 255 442 247 463 247 H499 C519 247 519 240 540 240 H550"/>
+</g>
+<g class="edge-label" data-from="bus" data-to="end" data-required="false" text-anchor="middle" font-size="12" fill="#193242">
+  <title>8</title>
+  <rect x="463" y="180" width="36" height="26" rx="6" stroke="#b9ced1" fill="#f1f6f6"/>
+  <text xml:space="preserve" x="481" y="197">8</text>
+</g>
+<g class="edge-label" data-from="start" data-to="bus" data-required="false" text-anchor="middle" font-size="12" fill="#193242">
+  <title>10</title>
+  <rect x="209" y="180" width="36" height="26" rx="6" stroke="#b9ced1" fill="#f1f6f6"/>
+  <text xml:space="preserve" x="227" y="197">10</text>
+</g>
+<g class="edge-label" data-from="start" data-to="end" data-required="false" text-anchor="middle" font-size="12" fill="#193242">
+  <title>18</title>
+  <rect x="209" y="271" width="36" height="26" rx="6" stroke="#b9ced1" fill="#f1f6f6"/>
+  <text xml:space="preserve" x="227" y="288">18</text>
+</g>
+<g class="edge-label" data-from="start" data-to="tram" data-required="false" text-anchor="middle" font-size="12" fill="#193242">
+  <title>6</title>
+  <rect x="209" y="229" width="36" height="26" rx="6" stroke="#b9ced1" fill="#f1f6f6"/>
+  <text xml:space="preserve" x="227" y="246">6</text>
+</g>
+<g class="edge-label" data-from="tram" data-to="end" data-required="false" text-anchor="middle" font-size="12" fill="#193242">
+  <title>12</title>
+  <rect x="463" y="234" width="36" height="26" rx="6" stroke="#b9ced1" fill="#f1f6f6"/>
+  <text xml:space="preserve" x="481" y="251">12</text>
+</g>
+<g class="node" data-id="bus" text-anchor="middle" data-required="false" fill="#193242" font-size="14">
+  <title>Bus</title>
+  <rect x="298" y="133" width="112" height="52" rx="9" fill="#ffffff" stroke="#758d98" stroke-width="1.4"/>
+  <text xml:space="preserve" x="354" y="164">Bus</text>
+</g>
+<g class="node" data-id="end" text-anchor="middle" data-required="true" fill="#412657" font-size="14">
+  <title>Airport</title>
+  <rect x="552" y="214" width="112" height="52" rx="9" fill="#f4ebff" stroke="#6a3698" stroke-width="3"/>
+  <rect class="required-outline" x="557" y="219" width="102" height="42" rx="5" fill="none" stroke="#6a3698"/>
+  <text xml:space="preserve" x="608" y="245">Airport</text>
+</g>
+<g class="node" data-id="start" text-anchor="middle" data-required="true" fill="#412657" font-size="14">
+  <title>Central</title>
+  <rect x="44" y="214" width="112" height="52" rx="9" fill="#f4ebff" stroke="#6a3698" stroke-width="3"/>
+  <rect class="required-outline" x="49" y="219" width="102" height="42" rx="5" fill="none" stroke="#6a3698"/>
+  <text xml:space="preserve" x="100" y="245">Central</text>
+</g>
+<g class="node" data-id="tram" text-anchor="middle" data-required="false" fill="#193242" font-size="14">
+  <title>Tram</title>
+  <rect x="298" y="229" width="112" height="52" rx="9" fill="#ffffff" stroke="#758d98" stroke-width="1.4"/>
+  <text xml:space="preserve" x="354" y="260">Tram</text>
+</g>
+</svg>

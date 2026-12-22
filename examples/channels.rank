@@ -1,0 +1,15 @@
+title "Channel routing"
+node a "Primary"
+node b "Backup"
+node x0 "Left input"
+node x1 "Left return"
+node y0 "Right input"
+node y1 "Right return"
+
+a -> b -> a
+x0 -> x1 -> x0
+y0 -> y1 -> y0
+a -> x0
+a -> y0
+b -> x1
+b -> y1

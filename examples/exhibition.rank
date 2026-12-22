@@ -1,0 +1,26 @@
+title "Preparing the exhibition"
+node brief "Project brief"
+node budget "Budget"
+node loans "Loan agreements"
+node design "Gallery design"
+node review "Review"
+node lighting "Lighting"
+node labels "Wall text"
+node install "Installation"
+node open "Opening"
+node media "Press kit"
+node web "Web listing"
+node notes "Meeting notes"
+
+brief -> budget -> design
+budget -> review
+brief -> loans -> design
+design -> review "Draft" -> design "Revisions"
+design -> lighting -> install
+review -> labels -> install
+install -> open
+
+# Shorter chain and direct dependencies
+brief -> media -> web -> open
+budget -> open
+brief -> install

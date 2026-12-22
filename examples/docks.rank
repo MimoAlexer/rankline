@@ -1,0 +1,17 @@
+title "Dock assignments"
+direction lr
+node a "North gate"
+node b "Pallets"
+node c "Parcels"
+node d "South gate"
+node w "Dock 4"
+node x "Dock 3"
+node y "Dock 2"
+node z "Dock 1"
+
+a -> w
+a -> z
+b -> x
+c -> y
+d -> w
+d -> z

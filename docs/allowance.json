@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "title": "Airport transfers · minutes",
+  "direction": "lr",
+  "canvas": {"width": 1148, "height": 352},
+  "selection": {"mode": "corridor", "start": "center", "original_nodes": 6, "original_edges": 10, "target": "terminal", "detour": 8, "cost_model": "edge_labels", "min_hops": 2, "max_hops": 3, "distance": 18, "shortest_paths": "2"},
+  "corridor_analysis": {
+    "next_detour": 10,
+    "nodes": [
+      {"id": "center", "from_start": 0, "to_target": 18, "previous": null, "next": 2, "extra": 0, "selected": true},
+      {"id": "depot", "from_start": 14, "to_target": 12, "previous": 0, "next": 4, "extra": 8, "selected": true},
+      {"id": "park", "from_start": 5, "to_target": 13, "previous": 0, "next": 4, "extra": 0, "selected": true},
+      {"id": "river", "from_start": 7, "to_target": 11, "previous": 0, "next": 5, "extra": 0, "selected": true},
+      {"id": "station", "from_start": 11, "to_target": 7, "previous": 2, "next": 5, "extra": 0, "selected": true},
+      {"id": "terminal", "from_start": 18, "to_target": 0, "previous": 3, "next": null, "extra": 0, "selected": true}
+    ],
+    "edges": [
+      {"from": 0, "to": 1, "cost": 14, "extra": 8, "selected": true},
+      {"from": 0, "to": 2, "cost": 5, "extra": 0, "selected": true},
+      {"from": 0, "to": 3, "cost": 7, "extra": 0, "selected": true},
+      {"from": 0, "to": 5, "cost": 28, "extra": 10, "selected": false},
+      {"from": 1, "to": 4, "cost": 5, "extra": 8, "selected": true},
+      {"from": 2, "to": 4, "cost": 6, "extra": 0, "selected": true},
+      {"from": 3, "to": 2, "cost": 10, "extra": 12, "selected": false},
+      {"from": 3, "to": 5, "cost": 11, "extra": 0, "selected": true},
+      {"from": 4, "to": 2, "cost": 8, "extra": 14, "selected": false},
+      {"from": 4, "to": 5, "cost": 7, "extra": 0, "selected": true}
+    ]
+  },
+  "highlight": {"nodes": [0, 1, 2, 3, 4, 5], "paths": [0, 1, 2, 4, 5, 7, 9]},
+  "nodes": [
+    {"id": "center", "label": "City center", "bounds": [44,183,144,52]},
+    {"id": "depot", "label": "Depot", "bounds": [330,260,126,52]},
+    {"id": "park", "label": "Park", "bounds": [668,173,112,52]},
+    {"id": "river", "label": "Riverside", "bounds": [330,158,126,52]},
+    {"id": "station", "label": "Station", "bounds": [668,264,112,52]},
+    {"id": "terminal", "label": "Airport", "bounds": [992,164,112,52]}
+  ],
+  "components": [
+    [0],
+    [1],
+    [2,4],
+    [3],
+    [5]
+  ],
+  "layers": [
+    [0],
+    [7,3,6,1],
+    [8,9,2,4],
+    [5]
+  ],
+  "paths": [
+    [0,1],
+    [0,6,2],
+    [0,3],
+    [0,7,8,5],
+    [1,4],
+    [2,4],
+    [3,2],
+    [3,9,5],
+    [4,2],
+    [4,5]
+  ],
+  "edge_labels": [
+    {"text": "14", "bounds": [241,254,36,26]},
+    {"text": "5", "bounds": [241,212,36,26]},
+    {"text": "7", "bounds": [241,170,36,26]},
+    {"text": "28", "bounds": [509,141,36,26]},
+    {"text": "5", "bounds": [509,275,36,26]},
+    {"text": "6", "bounds": [600,232,36,26]},
+    {"text": "10", "bounds": [509,225,36,26]},
+    {"text": "11", "bounds": [509,183,36,26]},
+    {"text": "8", "bounds": [812,231,36,26]},
+    {"text": "7", "bounds": [903,233,36,26]}
+  ],
+  "crossings_before": 4,
+  "crossings_after": 0,
+  "optimal": true
+}

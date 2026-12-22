@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1200" viewBox="0 0 1600 1200" role="img" aria-labelledby="sheet-title sheet-desc" font-family="DejaVu Sans Mono, monospace">
+<title id="sheet-title">River survey field day</title>
+<desc id="sheet-desc">3 independent components in 1 column. Each diagram has its own layer numbering.</desc>
+<rect width="1600" height="1200" fill="#f8faf9"/>
+<svg width="1600" height="1200" viewBox="0 0 1086 821" preserveAspectRatio="xMidYMid meet">
+<g font-family="DejaVu Sans, sans-serif" fill="#193242" font-size="24" font-weight="bold" xml:space="preserve">
+  <text x="32" y="47">River survey field day</text>
+</g>
+<path d="M32 68 H1054" stroke="#ccd9d7"/>
+<g aria-hidden="true" font-size="12" fill="#5c7876" text-anchor="end">
+</g>
+<g class="component-tile" data-component="0" transform="translate(40 83)">
+  <rect x="0.5" y="0.5" width="1005" height="221" rx="14" fill="#ffffff" stroke="#ccd9d7"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1006" height="222" viewBox="0 0 1006 222" role="img" aria-labelledby="tile-0-title tile-0-desc" font-family="DejaVu Sans Mono, monospace">
+<title id="tile-0-title">Directed graph</title>
+<desc id="tile-0-desc">3 nodes and 2 directed edges in 3 layers. Orange arcs connect nodes within a cycle.</desc>
+<defs>
+  <marker id="tile-0-arrow" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#506d7b"/></marker>
+  <marker id="tile-0-return" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#b75328"/></marker>
+</defs>
+<g aria-hidden="true" font-size="12" fill="#5c7876" text-anchor="end">
+  <text x="125" y="51" text-anchor="middle">01</text>
+  <text x="491" y="51" text-anchor="middle">02</text>
+  <text x="881" y="51" text-anchor="middle">03</text>
+</g>
+<g fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <path class="edge" data-from="a1" data-to="a2" stroke="#506d7b" marker-end="url(#tile-0-arrow)" d="M206 130 H218 C238 130 238 130 259 130 H357 C377 130 377 130 398 130 H408"/>
+  <path class="edge" data-from="a2" data-to="a3" stroke="#506d7b" marker-end="url(#tile-0-arrow)" d="M572 130 H584 C604 130 604 130 625 130 H747 C767 130 767 130 788 130 H798"/>
+</g>
+<g class="edge-label" data-from="a1" data-to="a2" text-anchor="middle" font-size="12" fill="#193242">
+  <title>Transects mapped</title>
+  <rect x="259" y="109" width="98" height="42" rx="6" stroke="#b9ced1" fill="#f1f6f6"/>
+  <text xml:space="preserve" x="308" y="126">Transects </text>
+  <text xml:space="preserve" x="308" y="142">mapped</text>
+</g>
+<g class="edge-label" data-from="a2" data-to="a3" text-anchor="middle" font-size="12" fill="#193242">
+  <title>Observers in position</title>
+  <rect x="625" y="109" width="122" height="42" rx="6" stroke="#b9ced1" fill="#f1f6f6"/>
+  <text xml:space="preserve" x="686" y="126">Observers in </text>
+  <text xml:space="preserve" x="686" y="142">position</text>
+</g>
+<g class="node" data-id="a1" text-anchor="middle" fill="#ffffff" font-size="14">
+  <title>Mark the upstream and downstream survey limits</title>
+  <rect x="44" y="74" width="162" height="112" rx="9" fill="#105e61" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="125" y="105">Mark the </text>
+  <text xml:space="preserve" x="125" y="125">upstream and </text>
+  <text xml:space="preserve" x="125" y="145">downstream </text>
+  <text xml:space="preserve" x="125" y="165">survey limits</text>
+</g>
+<g class="node" data-id="a2" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Assign observers to the marked sections</title>
+  <rect x="410" y="74" width="162" height="112" rx="9" fill="#ffffff" stroke="#758d98" stroke-width="1.4"/>
+  <text xml:space="preserve" x="491" y="105">Assign </text>
+  <text xml:space="preserve" x="491" y="125">observers to </text>
+  <text xml:space="preserve" x="491" y="145">the marked </text>
+  <text xml:space="preserve" x="491" y="165">sections</text>
+</g>
+<g class="node" data-id="a3" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Record the first sightings by species</title>
+  <rect x="800" y="74" width="162" height="112" rx="9" fill="#dcf3ea" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="881" y="105">Record the </text>
+  <text xml:space="preserve" x="881" y="125">first </text>
+  <text xml:space="preserve" x="881" y="145">sightings by </text>
+  <text xml:space="preserve" x="881" y="165">species</text>
+</g>
+</svg>
+</g>
+<g class="component-tile" data-component="1" transform="translate(24 329)">
+  <rect x="0.5" y="0.5" width="1037" height="221" rx="14" fill="#ffffff" stroke="#ccd9d7"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1038" height="222" viewBox="0 0 1038 222" role="img" aria-labelledby="tile-1-title tile-1-desc" font-family="DejaVu Sans Mono, monospace">
+<title id="tile-1-title">Directed graph</title>
+<desc id="tile-1-desc">3 nodes and 2 directed edges in 3 layers. Orange arcs connect nodes within a cycle.</desc>
+<defs>
+  <marker id="tile-1-arrow" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#506d7b"/></marker>
+  <marker id="tile-1-return" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#b75328"/></marker>
+</defs>
+<g aria-hidden="true" font-size="12" fill="#5c7876" text-anchor="end">
+  <text x="125" y="51" text-anchor="middle">01</text>
+  <text x="523" y="51" text-anchor="middle">02</text>
+  <text x="909" y="51" text-anchor="middle">03</text>
+</g>
+<g fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <path class="edge" data-from="b1" data-to="b2" stroke="#506d7b" marker-end="url(#tile-1-arrow)" d="M206 130 H218 C238 130 238 130 259 130 H389 C409 130 409 130 430 130 H440"/>
+  <path class="edge" data-from="b2" data-to="b3" stroke="#506d7b" marker-end="url(#tile-1-arrow)" d="M604 130 H616 C636 130 636 130 657 130 H771 C791 130 791 130 812 130 H822"/>
+</g>
+<g class="edge-label" data-from="b1" data-to="b2" text-anchor="middle" font-size="12" fill="#193242">
+  <title>Labels checked</title>
+  <rect x="259" y="117" width="130" height="26" rx="6" stroke="#b9ced1" fill="#f1f6f6"/>
+  <text xml:space="preserve" x="324" y="134">Labels checked</text>
+</g>
+<g class="edge-label" data-from="b2" data-to="b3" text-anchor="middle" font-size="12" fill="#193242">
+  <title>Sample time recorded</title>
+  <rect x="657" y="109" width="114" height="42" rx="6" stroke="#b9ced1" fill="#f1f6f6"/>
+  <text xml:space="preserve" x="714" y="126">Sample time </text>
+  <text xml:space="preserve" x="714" y="142">recorded</text>
+</g>
+<g class="node" data-id="b1" text-anchor="middle" fill="#ffffff" font-size="14">
+  <title>Label the bottles with the sampling locations</title>
+  <rect x="44" y="74" width="162" height="112" rx="9" fill="#105e61" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="125" y="105">Label the </text>
+  <text xml:space="preserve" x="125" y="125">bottles with </text>
+  <text xml:space="preserve" x="125" y="145">the sampling </text>
+  <text xml:space="preserve" x="125" y="165">locations</text>
+</g>
+<g class="node" data-id="b2" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Collect a water sample from each location</title>
+  <rect x="442" y="74" width="162" height="112" rx="9" fill="#ffffff" stroke="#758d98" stroke-width="1.4"/>
+  <text xml:space="preserve" x="523" y="105">Collect a </text>
+  <text xml:space="preserve" x="523" y="125">water sample </text>
+  <text xml:space="preserve" x="523" y="145">from each </text>
+  <text xml:space="preserve" x="523" y="165">location</text>
+</g>
+<g class="node" data-id="b3" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Place sealed samples in the insulated box</title>
+  <rect x="824" y="74" width="170" height="112" rx="9" fill="#dcf3ea" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="909" y="105">Place sealed </text>
+  <text xml:space="preserve" x="909" y="125">samples in </text>
+  <text xml:space="preserve" x="909" y="145">the insulated </text>
+  <text xml:space="preserve" x="909" y="165">box</text>
+</g>
+</svg>
+</g>
+<g class="component-tile" data-component="2" transform="translate(53 575)">
+  <rect x="0.5" y="0.5" width="979" height="221" rx="14" fill="#ffffff" stroke="#ccd9d7"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="222" viewBox="0 0 980 222" role="img" aria-labelledby="tile-2-title tile-2-desc" font-family="DejaVu Sans Mono, monospace">
+<title id="tile-2-title">Directed graph</title>
+<desc id="tile-2-desc">3 nodes and 2 directed edges in 3 layers. Orange arcs connect nodes within a cycle.</desc>
+<defs>
+  <marker id="tile-2-arrow" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#506d7b"/></marker>
+  <marker id="tile-2-return" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#b75328"/></marker>
+</defs>
+<g aria-hidden="true" font-size="12" fill="#5c7876" text-anchor="end">
+  <text x="125" y="51" text-anchor="middle">01</text>
+  <text x="507" y="51" text-anchor="middle">02</text>
+  <text x="860" y="51" text-anchor="middle">03</text>
+</g>
+<g fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <path class="edge" data-from="c1" data-to="c2" stroke="#506d7b" marker-end="url(#tile-2-arrow)" d="M206 130 H218 C238 130 238 130 259 130 H373 C393 130 393 130 414 130 H424"/>
+  <path class="edge" data-from="c2" data-to="c3" stroke="#506d7b" marker-end="url(#tile-2-arrow)" d="M588 130 H600 C620 130 620 130 641 130 H731 C751 130 751 130 772 130 H782"/>
+</g>
+<g class="edge-label" data-from="c1" data-to="c2" text-anchor="middle" font-size="12" fill="#193242">
+  <title>Camera level</title>
+  <rect x="259" y="117" width="114" height="26" rx="6" stroke="#b9ced1" fill="#f1f6f6"/>
+  <text xml:space="preserve" x="316" y="134">Camera level</text>
+</g>
+<g class="edge-label" data-from="c2" data-to="c3" text-anchor="middle" font-size="12" fill="#193242">
+  <title>Coverage confirmed</title>
+  <rect x="641" y="109" width="90" height="42" rx="6" stroke="#b9ced1" fill="#f1f6f6"/>
+  <text xml:space="preserve" x="686" y="126">Coverage </text>
+  <text xml:space="preserve" x="686" y="142">confirmed</text>
+</g>
+<g class="node" data-id="c1" text-anchor="middle" fill="#ffffff" font-size="14">
+  <title>Find the fixed camera positions on the bank</title>
+  <rect x="44" y="74" width="162" height="112" rx="9" fill="#105e61" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="125" y="105">Find the </text>
+  <text xml:space="preserve" x="125" y="125">fixed camera </text>
+  <text xml:space="preserve" x="125" y="145">positions on </text>
+  <text xml:space="preserve" x="125" y="165">the bank</text>
+</g>
+<g class="node" data-id="c2" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Photograph the full width of the river</title>
+  <rect x="426" y="74" width="162" height="112" rx="9" fill="#ffffff" stroke="#758d98" stroke-width="1.4"/>
+  <text xml:space="preserve" x="507" y="105">Photograph </text>
+  <text xml:space="preserve" x="507" y="125">the full </text>
+  <text xml:space="preserve" x="507" y="145">width of the </text>
+  <text xml:space="preserve" x="507" y="165">river</text>
+</g>
+<g class="node" data-id="c3" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Save the photographs with the field notes</title>
+  <rect x="784" y="74" width="152" height="112" rx="9" fill="#dcf3ea" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="860" y="105">Save the </text>
+  <text xml:space="preserve" x="860" y="125">photographs </text>
+  <text xml:space="preserve" x="860" y="145">with the </text>
+  <text xml:space="preserve" x="860" y="165">field notes</text>
+</g>
+</svg>
+</g>
+</svg>
+</svg>

@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="413" viewBox="0 0 1040 413" role="img" aria-labelledby="title desc" font-family="DejaVu Sans Mono, monospace">
+<title id="title">Opening night</title>
+<desc id="desc">9 nodes and 8 directed edges in 5 layers. Orange arcs connect nodes within a cycle.</desc>
+<defs>
+  <marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#506d7b"/></marker>
+  <marker id="return" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#b75328"/></marker>
+</defs>
+<rect width="1040" height="413" fill="#f8faf9"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#193242" font-size="24" font-weight="bold" xml:space="preserve">
+  <text x="32" y="47">Opening night</text>
+</g>
+<path d="M32 68 H1008" stroke="#ccd9d7"/>
+<g aria-hidden="true" font-size="12" fill="#5c7876" text-anchor="end">
+  <text x="100" y="110" text-anchor="middle">01</text>
+  <text x="309" y="110" text-anchor="middle">02</text>
+  <text x="520" y="110" text-anchor="middle">03</text>
+  <text x="720" y="110" text-anchor="middle">04</text>
+  <text x="929" y="110" text-anchor="middle">05</text>
+</g>
+<g fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <path class="edge" data-from="brief" data-to="drafts" stroke="#506d7b" marker-end="url(#arrow)" d="M156 159 H168 C199 159 199 159 230 159 H240"/>
+  <path class="edge" data-from="captions" data-to="proofs" stroke="#506d7b" marker-end="url(#arrow)" d="M578 187 H590 C621 187 621 215 652 215 H662"/>
+  <path class="edge" data-from="crew" data-to="opening" stroke="#506d7b" marker-end="url(#arrow)" d="M376 255 H388 C419 255 419 260 450 260 H590 C621 260 621 266 652 266 H788 C819 266 819 257 850 257 H860"/>
+  <path class="edge" data-from="drafts" data-to="captions" stroke="#506d7b" marker-end="url(#arrow)" d="M376 159 H388 C419 159 419 187 450 187 H460"/>
+  <path class="edge" data-from="proofs" data-to="opening" stroke="#506d7b" marker-end="url(#arrow)" d="M776 215 H788 C819 215 819 245 850 245 H860"/>
+  <path class="edge" data-from="rehearsal" data-to="opening" stroke="#506d7b" marker-end="url(#arrow)" d="M376 351 H388 C419 351 419 319 450 319 H590 C621 319 621 288 652 288 H788 C819 288 819 269 850 269 H860"/>
+  <path class="edge" data-from="site" data-to="crew" stroke="#506d7b" marker-end="url(#arrow)" d="M156 255 H168 C199 255 199 255 230 255 H240"/>
+  <path class="edge" data-from="sound" data-to="rehearsal" stroke="#506d7b" marker-end="url(#arrow)" d="M156 351 H168 C199 351 199 351 230 351 H240"/>
+</g>
+<g class="node" data-id="brief" text-anchor="middle" fill="#ffffff" font-size="14">
+  <title>Brief</title>
+  <rect x="44" y="133" width="112" height="52" rx="9" fill="#105e61" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="100" y="164">Brief</text>
+</g>
+<g class="node" data-id="captions" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Captions</title>
+  <rect x="462" y="161" width="116" height="52" rx="9" fill="#ffffff" stroke="#758d98" stroke-width="1.4"/>
+  <text xml:space="preserve" x="520" y="192">Captions</text>
+</g>
+<g class="node" data-id="crew" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Stage crew</title>
+  <rect x="242" y="229" width="134" height="52" rx="9" fill="#ffffff" stroke="#758d98" stroke-width="1.4"/>
+  <text xml:space="preserve" x="309" y="260">Stage crew</text>
+</g>
+<g class="node" data-id="drafts" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Drafts</title>
+  <rect x="242" y="133" width="134" height="52" rx="9" fill="#ffffff" stroke="#758d98" stroke-width="1.4"/>
+  <text xml:space="preserve" x="309" y="164">Drafts</text>
+</g>
+<g class="node" data-id="opening" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Doors open</title>
+  <rect x="862" y="231" width="134" height="52" rx="9" fill="#dcf3ea" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="929" y="262">Doors open</text>
+</g>
+<g class="node" data-id="proofs" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Proofs</title>
+  <rect x="664" y="189" width="112" height="52" rx="9" fill="#ffffff" stroke="#758d98" stroke-width="1.4"/>
+  <text xml:space="preserve" x="720" y="220">Proofs</text>
+</g>
+<g class="node" data-id="rehearsal" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Rehearsal</title>
+  <rect x="242" y="325" width="134" height="52" rx="9" fill="#ffffff" stroke="#758d98" stroke-width="1.4"/>
+  <text xml:space="preserve" x="309" y="356">Rehearsal</text>
+</g>
+<g class="node" data-id="site" text-anchor="middle" fill="#ffffff" font-size="14">
+  <title>Venue</title>
+  <rect x="44" y="229" width="112" height="52" rx="9" fill="#105e61" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="100" y="260">Venue</text>
+</g>
+<g class="node" data-id="sound" text-anchor="middle" fill="#ffffff" font-size="14">
+  <title>Sound</title>
+  <rect x="44" y="325" width="112" height="52" rx="9" fill="#105e61" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="100" y="356">Sound</text>
+</g>
+</svg>

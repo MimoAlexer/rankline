@@ -1,0 +1,18 @@
+{
+  "title": "Nightly backup",
+  "direction": "lr",
+  "nodes": [
+    {"id": "scan", "label": "List files"},
+    {"id": "copy", "label": "Copy changed files"},
+    {"id": "check", "label": "Verify archive"},
+    {"id": "store", "label": "Keep snapshot"},
+    {"id": "page", "label": "Notify operator"}
+  ],
+  "edges": [
+    ["scan", "copy"],
+    ["copy", "check"],
+    {"from": "check", "to": "copy", "label": "Retry"},
+    ["check", "store", "Passed"],
+    ["check", "page", "Retry limit"]
+  ]
+}

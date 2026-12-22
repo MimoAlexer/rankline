@@ -1,0 +1,9 @@
+title "Library dependencies"
+node core "Core"
+node parser "Parser"
+node ui "Inspector"
+node app "Command line"
+node tests "Acceptance tests"
+
+core -> parser -> app -> tests
+core -> ui -> app

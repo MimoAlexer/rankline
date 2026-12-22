@@ -1,0 +1,24 @@
+# Each help desk has its own incoming requests and three queues.
+title "Two independent help desks"
+node a0 "North switchboard"
+node a1 "North agents"
+node a2 "North finance"
+node a3 "North invoices"
+node a4 "North cases"
+node a5 "North inquiries"
+node b0 "South switchboard"
+node b1 "South agents"
+node b2 "South finance"
+node b3 "South invoices"
+node b4 "South cases"
+node b5 "South inquiries"
+a0 -> a3
+a0 -> a4
+a0 -> a5
+a1 -> a4
+a2 -> a3
+b0 -> b3
+b0 -> b4
+b0 -> b5
+b1 -> b4
+b2 -> b3

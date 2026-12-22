@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="620" viewBox="0 0 920 620" role="img" aria-labelledby="title desc" font-family="DejaVu Sans Mono, monospace">
+<title id="title">Shipping a release</title>
+<desc id="desc">10 nodes and 12 directed edges in 5 layers. Orange arcs connect nodes within a cycle.</desc>
+<defs>
+  <marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#506d7b"/></marker>
+  <marker id="return" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#b75328"/></marker>
+</defs>
+<rect width="920" height="620" fill="#f8faf9"/>
+<svg width="920" height="620" viewBox="0 0 838 715" preserveAspectRatio="xMidYMid meet">
+<g font-family="DejaVu Sans, sans-serif" fill="#193242" font-size="24" font-weight="bold" xml:space="preserve">
+  <text x="32" y="47">Shipping a release</text>
+</g>
+<path d="M32 68 H806" stroke="#ccd9d7"/>
+<g aria-hidden="true" font-size="12" fill="#5c7876" text-anchor="end">
+  <text x="47" y="133">01</text>
+  <text x="47" y="245">02</text>
+  <text x="47" y="357">03</text>
+  <text x="47" y="503">04</text>
+  <text x="47" y="649">05</text>
+</g>
+<rect class="cycle" x="326" y="427" width="268" height="144" rx="16" stroke="#e6b58f" fill="#fff2e5"/>
+<g fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <path class="edge" data-from="api" data-to="scan" stroke="#506d7b" marker-end="url(#arrow)" d="M243 155 V167 C243 185 164 185 164 203 V213"/>
+  <path class="edge" data-from="api" data-to="unit" stroke="#506d7b" marker-end="url(#arrow)" d="M271 155 V167 C271 185 351 185 351 203 V213"/>
+  <path class="edge" data-from="assets" data-to="package" stroke="#506d7b" marker-end="url(#arrow)" d="M529 267 V279 C529 297 438 297 438 315 V325"/>
+  <path class="edge" data-from="client" data-to="assets" stroke="#506d7b" marker-end="url(#arrow)" d="M612 155 V167 C612 185 529 185 529 203 V213"/>
+  <path class="edge" data-from="client" data-to="notes" stroke="#506d7b" marker-end="url(#arrow)" d="M638 155 V167 C638 185 721 185 721 203 V213"/>
+  <path class="edge" data-from="notes" data-to="publish" stroke="#506d7b" marker-end="url(#arrow)" d="M721 267 V279 C721 297 661 297 661 315 V391 C661 409 601 409 601 427 V571 C601 589 451 589 451 607 V617"/>
+  <path class="edge" data-from="package" data-to="review" stroke="#506d7b" marker-end="url(#arrow)" d="M424 379 V391 C424 409 394 409 394 427 V471"/>
+  <path class="edge" data-from="review" data-to="publish" stroke="#506d7b" marker-end="url(#arrow)" d="M394 525 V571 C394 589 437 589 437 607 V617"/>
+  <path class="edge" data-from="review" data-to="revise" stroke="#b75328" marker-end="url(#return)" d="M431 473 V451 Q431 441 441 441 H479 Q489 441 489 451 V471"/>
+  <path class="edge" data-from="revise" data-to="review" stroke="#b75328" marker-end="url(#return)" d="M489 525 V547 Q489 557 479 557 H441 Q431 557 431 547 V527"/>
+  <path class="edge" data-from="scan" data-to="publish" stroke="#506d7b" marker-end="url(#arrow)" d="M164 267 V279 C164 297 241 297 241 315 V391 C241 409 319 409 319 427 V571 C319 589 423 589 423 607 V617"/>
+  <path class="edge" data-from="unit" data-to="package" stroke="#506d7b" marker-end="url(#arrow)" d="M351 267 V279 C351 297 410 297 410 315 V325"/>
+</g>
+<g class="node" data-id="api" text-anchor="middle" fill="#ffffff" font-size="14">
+  <title>API changes</title>
+  <rect x="185" y="103" width="144" height="52" rx="9" fill="#105e61" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="257" y="134">API changes</text>
+</g>
+<g class="node" data-id="assets" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Bundle assets</title>
+  <rect x="448" y="215" width="162" height="52" rx="9" fill="#ffffff" stroke="#758d98" stroke-width="1.4"/>
+  <text xml:space="preserve" x="529" y="246">Bundle assets</text>
+</g>
+<g class="node" data-id="client" text-anchor="middle" fill="#ffffff" font-size="14">
+  <title>Web client</title>
+  <rect x="558" y="103" width="134" height="52" rx="9" fill="#105e61" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="625" y="134">Web client</text>
+</g>
+<g class="node" data-id="notes" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Release notes</title>
+  <rect x="640" y="215" width="162" height="52" rx="9" fill="#ffffff" stroke="#758d98" stroke-width="1.4"/>
+  <text xml:space="preserve" x="721" y="246">Release notes</text>
+</g>
+<g class="node" data-id="package" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Build image</title>
+  <rect x="352" y="327" width="144" height="52" rx="9" fill="#ffffff" stroke="#758d98" stroke-width="1.4"/>
+  <text xml:space="preserve" x="424" y="358">Build image</text>
+</g>
+<g class="node" data-id="publish" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Publish</title>
+  <rect x="381" y="619" width="112" height="52" rx="9" fill="#dcf3ea" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="437" y="650">Publish</text>
+</g>
+<g class="node" data-id="review" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Review</title>
+  <rect x="338" y="473" width="112" height="52" rx="9" fill="#ffffff" stroke="#758d98" stroke-width="1.4"/>
+  <text xml:space="preserve" x="394" y="504">Review</text>
+</g>
+<g class="node" data-id="revise" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Revise</title>
+  <rect x="470" y="473" width="112" height="52" rx="9" fill="#ffffff" stroke="#758d98" stroke-width="1.4"/>
+  <text xml:space="preserve" x="526" y="504">Revise</text>
+</g>
+<g class="node" data-id="scan" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Dependency scan</title>
+  <rect x="74" y="215" width="180" height="52" rx="9" fill="#ffffff" stroke="#758d98" stroke-width="1.4"/>
+  <text xml:space="preserve" x="164" y="246">Dependency scan</text>
+</g>
+<g class="node" data-id="unit" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Unit tests</title>
+  <rect x="284" y="215" width="134" height="52" rx="9" fill="#ffffff" stroke="#758d98" stroke-width="1.4"/>
+  <text xml:space="preserve" x="351" y="246">Unit tests</text>
+</g>
+</svg>
+</svg>

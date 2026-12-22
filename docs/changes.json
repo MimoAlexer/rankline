@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "equal": false,
+  "before": {"title": "Shipping a release", "direction": "tb", "nodes": 10, "edges": 12},
+  "after": {"title": "Shipping a release", "direction": "tb", "nodes": 10, "edges": 11},
+  "nodes": [
+    {"id": "review", "change": "relabeled", "before": "Review", "after": "Approval"},
+    {"id": "scan", "change": "removed", "before": "Dependency scan", "after": null},
+    {"id": "sign", "change": "added", "before": null, "after": "Sign image"}
+  ],
+  "edges": [
+    {"from": "api", "to": "scan", "change": "removed", "before": "", "after": null},
+    {"from": "package", "to": "review", "change": "removed", "before": "", "after": null},
+    {"from": "package", "to": "sign", "change": "added", "before": null, "after": ""},
+    {"from": "review", "to": "revise", "change": "relabeled", "before": "", "after": "Send back"},
+    {"from": "scan", "to": "publish", "change": "removed", "before": "", "after": null},
+    {"from": "sign", "to": "review", "change": "added", "before": null, "after": ""}
+  ]
+}

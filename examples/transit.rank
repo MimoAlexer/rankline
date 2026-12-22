@@ -1,0 +1,21 @@
+# Each directed hop is one connection, regardless of line or travel time.
+title "Crossing the city"
+node west "West Station"
+node bridge "Bridge"
+node hill "Hill Park"
+node market "Market"
+node quay "Quay"
+node gate "East Gate"
+node north "North End"
+node library "Library"
+node depot "Depot"
+node woods "Woodland"
+
+west -> bridge "Tram 7" -> market -> gate
+west -> hill "Bus 2" -> quay -> gate
+bridge -> quay
+west -> north -> library -> market
+depot -> north
+woods -> depot
+depot -> woods
+market -> bridge

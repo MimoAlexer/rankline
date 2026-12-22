@@ -1,0 +1,16 @@
+# Positive integer link costs in minutes. Two connections take 18 minutes.
+title "Airport transfers · minutes"
+direction lr
+node center "City center"
+node river "Riverside"
+node park "Park"
+node station "Station"
+node terminal "Airport"
+node depot "Depot"
+
+center -> terminal "28"
+center -> river "7" -> terminal "11"
+center -> park "5" -> station "6" -> terminal "7"
+center -> depot "14" -> station "5"
+station -> park "8"
+river -> park "10"

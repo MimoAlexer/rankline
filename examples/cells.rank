@@ -1,0 +1,25 @@
+title "Assembly cells"
+node a "Feed"
+node b "Align"
+node c "Sort"
+node x "Stamp"
+node y "Inspect"
+node z "Pack"
+node p "North"
+node q "South"
+
+# Two components with fixed member order.
+a -> b -> c -> a
+x -> y -> z -> x
+a -> x
+a -> y
+a -> z
+b -> x
+b -> y
+c -> x
+
+# A second complete two-by-two connection.
+x -> p
+x -> q
+y -> p
+y -> q

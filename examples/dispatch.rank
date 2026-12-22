@@ -1,0 +1,34 @@
+title "Regional dispatch"
+node a0 "North desk"
+node a1 "Central desk"
+node a2 "South desk"
+node b0 "Editing"
+node b1 "Production"
+node b2 "Translation"
+node hub "Daily edition"
+node z0 "Basel"
+node z1 "Bern"
+node z2 "Chur"
+node z3 "Geneva"
+node z4 "Lausanne"
+node z5 "Lucerne"
+node z6 "Lugano"
+node z7 "Zurich"
+
+a0 -> b0
+a0 -> b1
+a1 -> b0
+a1 -> b1
+a1 -> b2
+a2 -> b0
+b0 -> hub
+b1 -> hub
+b2 -> hub
+hub -> z0
+hub -> z1
+hub -> z2
+hub -> z3
+hub -> z4
+hub -> z5
+hub -> z6
+hub -> z7

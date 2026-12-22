@@ -1,0 +1,17 @@
+# Compare this updated workflow against release.rank.
+title "Shipping a release"
+node api "API changes"
+node client "Web client"
+node unit "Unit tests"
+node assets "Bundle assets"
+node package "Build image"
+node sign "Sign image"
+node review "Approval"
+node revise "Revise"
+node publish "Publish"
+node notes "Release notes"
+
+api -> unit -> package -> sign -> review -> publish
+client -> assets -> package
+review -> revise "Send back" -> review
+client -> notes -> publish

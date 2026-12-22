@@ -1,0 +1,134 @@
+{
+  "schema": 1,
+  "comparison_view": "both",
+  "arrangement": "side-by-side",
+  "canvas": {"width": 1092, "height": 753},
+  "viewport": {"width": 1024, "height": 768, "scale": [256, 273]},
+  "order_comparison": {"shared_nodes": 7, "comparable_pairs": 6, "inversions": 3, "moved_layers": [
+    {"id": "a", "before": 1, "after": 2},
+    {"id": "b", "before": 1, "after": 2},
+    {"id": "c", "before": 1, "after": 2},
+    {"id": "s", "before": 0, "after": 1},
+    {"id": "x", "before": 2, "after": 3},
+    {"id": "y", "before": 2, "after": 3},
+    {"id": "z", "before": 2, "after": 3}
+  ]},
+  "comparison": {
+    "schema": 1,
+    "equal": false,
+    "before": {"title": "Parcel routing", "direction": "tb", "nodes": 7, "edges": 6},
+    "after": {"title": "Parcel routing", "direction": "tb", "nodes": 8, "edges": 7},
+    "nodes": [
+      {"id": "root", "change": "added", "before": null, "after": "Scan barcode"}
+    ],
+    "edges": [
+      {"from": "a", "to": "x", "change": "removed", "before": "", "after": null},
+      {"from": "a", "to": "z", "change": "added", "before": null, "after": ""},
+      {"from": "c", "to": "x", "change": "added", "before": null, "after": ""},
+      {"from": "c", "to": "z", "change": "removed", "before": "", "after": null},
+      {"from": "root", "to": "s", "change": "added", "before": null, "after": ""}
+    ]
+  },
+  "panels": [
+    {
+      "view": "before",
+      "offset": [0, 100],
+      "layout": {
+        "schema": 1,
+        "title": "Parcel routing",
+        "direction": "tb",
+        "canvas": {"width": 534, "height": 495},
+        "wrap_search": {"node_columns": 9, "edge_columns": 9, "measured": 6},
+        "nodes": [
+          {"id": "a", "label": "West chute", "bounds": [74,241,112,72]},
+          {"id": "b", "label": "Center chute", "bounds": [230,241,112,72]},
+          {"id": "c", "label": "East chute", "bounds": [386,241,112,72]},
+          {"id": "s", "label": "Check in", "bounds": [228,103,116,52]},
+          {"id": "x", "label": "Bay 1", "bounds": [74,399,112,52]},
+          {"id": "y", "label": "Bay 2", "bounds": [230,399,112,52]},
+          {"id": "z", "label": "Bay 3", "bounds": [386,399,112,52]}
+        ],
+        "components": [
+          [0],
+          [1],
+          [2],
+          [3],
+          [4],
+          [5],
+          [6]
+        ],
+        "layers": [
+          [3],
+          [0,1,2],
+          [4,5,6]
+        ],
+        "paths": [
+          [0,4],
+          [1,5],
+          [2,6],
+          [3,0],
+          [3,1],
+          [3,2]
+        ],
+        "edge_labels": [
+          null, null, null, null, null, null
+        ],
+        "crossings_before": 0,
+        "crossings_after": 0,
+        "optimal": true
+      }
+    },
+    {
+      "view": "after",
+      "offset": [558, 100],
+      "layout": {
+        "schema": 1,
+        "title": "Parcel routing",
+        "direction": "tb",
+        "canvas": {"width": 534, "height": 653},
+        "wrap_search": {"node_columns": 9, "edge_columns": 9, "measured": 6},
+        "nodes": [
+          {"id": "a", "label": "West chute", "bounds": [74,399,112,72]},
+          {"id": "b", "label": "Center chute", "bounds": [230,399,112,72]},
+          {"id": "c", "label": "East chute", "bounds": [386,399,112,72]},
+          {"id": "root", "label": "Scan barcode", "bounds": [230,103,112,72]},
+          {"id": "s", "label": "Check in", "bounds": [228,261,116,52]},
+          {"id": "x", "label": "Bay 1", "bounds": [386,557,112,52]},
+          {"id": "y", "label": "Bay 2", "bounds": [230,557,112,52]},
+          {"id": "z", "label": "Bay 3", "bounds": [74,557,112,52]}
+        ],
+        "components": [
+          [0],
+          [1],
+          [2],
+          [3],
+          [4],
+          [5],
+          [6],
+          [7]
+        ],
+        "layers": [
+          [3],
+          [4],
+          [0,1,2],
+          [7,6,5]
+        ],
+        "paths": [
+          [0,7],
+          [1,6],
+          [2,5],
+          [3,4],
+          [4,0],
+          [4,1],
+          [4,2]
+        ],
+        "edge_labels": [
+          null, null, null, null, null, null, null
+        ],
+        "crossings_before": 3,
+        "crossings_after": 0,
+        "optimal": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "title": "Harbor crossing · minutes",
+  "direction": "lr",
+  "canvas": {"width": 1534, "height": 413},
+  "selection": {"mode": "route", "start": "start", "original_nodes": 9, "original_edges": 11, "target": "gallery", "cost_model": "edge_labels", "min_hops": 5, "max_hops": 5, "distance": 32, "shortest_paths": "4"},
+  "route_analysis": {"query_nodes": 8, "query_edges": 9, "required_nodes": ["start", "west", "east", "gallery"], "required_edges": [{"from": "west", "to": "east"}], "branch_nodes": ["east", "start"], "visible_nodes": [1, 2, 4, 8], "visible_paths": [10], "link_disjoint": {"count": 1, "paths": [["start", "shuttle", "west", "east", "bike", "gallery"]], "cut": [{"from": "west", "to": "east"}]}, "node_disjoint": {"count": 1, "paths": [["start", "shuttle", "west", "east", "bike", "gallery"]], "cut_nodes": ["west"], "direct_link": false}},
+  "highlight": {"nodes": [0, 1, 2, 3, 4, 5, 7, 8], "paths": [0, 1, 2, 3, 4, 6, 7, 9, 10]},
+  "nodes": [
+    {"id": "bike", "label": "Bike", "bounds": [1124,152,112,52]},
+    {"id": "east", "label": "East pier", "bounds": [856,195,126,52]},
+    {"id": "gallery", "label": "Gallery", "bounds": [1378,233,112,52]},
+    {"id": "shuttle", "label": "Shuttle", "bounds": [312,133,134,52]},
+    {"id": "start", "label": "City hall", "bounds": [44,229,126,52]},
+    {"id": "tram", "label": "Tram", "bounds": [1124,248,112,52]},
+    {"id": "tunnel", "label": "Tunnel", "bounds": [312,325,134,52]},
+    {"id": "walk", "label": "River walk", "bounds": [312,229,134,52]},
+    {"id": "west", "label": "West pier", "bounds": [588,185,126,52]}
+  ],
+  "components": [
+    [0],
+    [1],
+    [2],
+    [3],
+    [4],
+    [5],
+    [6],
+    [7],
+    [8]
+  ],
+  "layers": [
+    [4],
+    [3,7,6],
+    [8,9],
+    [1,10],
+    [0,5,11],
+    [2]
+  ],
+  "paths": [
+    [0,2],
+    [1,0],
+    [1,5],
+    [3,8],
+    [4,3],
+    [4,6],
+    [4,7],
+    [5,2],
+    [6,9,10,11,2],
+    [7,8],
+    [8,1]
+  ],
+  "edge_labels": [
+    {"text": "6", "bounds": [1289,199,36,26]},
+    {"text": "4", "bounds": [1035,183,36,26]},
+    {"text": "3", "bounds": [1035,237,36,26]},
+    {"text": "4", "bounds": [499,169,36,26]},
+    {"text": "6", "bounds": [223,188,36,26]},
+    {"text": "20", "bounds": [223,296,36,26]},
+    {"text": "7", "bounds": [223,242,36,26]},
+    {"text": "7", "bounds": [1289,253,36,26]},
+    {"text": "20", "bounds": [767,324,36,26]},
+    {"text": "3", "bounds": [499,223,36,26]},
+    {"text": "12", "bounds": [767,203,36,26]}
+  ],
+  "crossings_before": 1,
+  "crossings_after": 0,
+  "optimal": true
+}

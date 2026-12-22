@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "title": "One interchange · four routes",
+  "direction": "lr",
+  "canvas": {"width": 1060, "height": 317},
+  "selection": {"mode": "route", "start": "start", "original_nodes": 7, "original_edges": 8, "target": "end", "distance": 4, "shortest_paths": "4"},
+  "route_analysis": {"query_nodes": 7, "query_edges": 8, "required_nodes": ["start", "hub", "end"], "required_edges": [], "branch_nodes": ["hub", "start"], "visible_nodes": [0, 2, 6], "visible_paths": [], "link_disjoint": {"count": 2, "paths": [["start", "north", "hub", "hill", "end"], ["start", "south", "hub", "river", "end"]], "cut": [{"from": "start", "to": "north"}, {"from": "start", "to": "south"}]}, "node_disjoint": {"count": 1, "paths": [["start", "north", "hub", "hill", "end"]], "cut_nodes": ["hub"], "direct_link": false}},
+  "nodes": [
+    {"id": "end", "label": "Airport", "bounds": [904,181,112,52]},
+    {"id": "hill", "label": "Hill line", "bounds": [692,133,126,52]},
+    {"id": "hub", "label": "Interchange", "bounds": [462,181,144,52]},
+    {"id": "north", "label": "North line", "bounds": [242,133,134,52]},
+    {"id": "river", "label": "Riverside", "bounds": [692,229,126,52]},
+    {"id": "south", "label": "South line", "bounds": [242,229,134,52]},
+    {"id": "start", "label": "Central", "bounds": [44,181,112,52]}
+  ],
+  "components": [
+    [0],
+    [1],
+    [2],
+    [3],
+    [4],
+    [5],
+    [6]
+  ],
+  "layers": [
+    [6],
+    [3,5],
+    [2],
+    [1,4],
+    [0]
+  ],
+  "paths": [
+    [1,0],
+    [2,1],
+    [2,4],
+    [3,2],
+    [4,0],
+    [5,2],
+    [6,3],
+    [6,5]
+  ],
+  "edge_labels": [
+    null, null, null, null, null, null, null, null
+  ],
+  "crossings_before": 0,
+  "crossings_after": 0,
+  "optimal": true
+}

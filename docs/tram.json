@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "title": "Crosstown tram · minutes between stops",
+  "direction": "tb",
+  "canvas": {"width": 1854, "height": 403},
+  "cycle_span": {"before": 132, "after": 22, "components": [
+    {"component": 0, "before": 132, "after": 22, "optimal": true}
+  ]},
+  "nodes": [
+    {"id": "ash", "label": "Ash Grove", "bounds": [74,205,126,52]},
+    {"id": "birch", "label": "Birch Way", "bounds": [378,205,126,52]},
+    {"id": "city", "label": "City Hall", "bounds": [672,205,126,52]},
+    {"id": "depot", "label": "Old Depot", "bounds": [962,205,126,52]},
+    {"id": "elm", "label": "Elm Green", "bounds": [1266,205,126,52]},
+    {"id": "fair", "label": "Fairview", "bounds": [1560,205,116,52]},
+    {"id": "park", "label": "Parkside", "bounds": [1702,205,116,52]},
+    {"id": "river", "label": "River Rd", "bounds": [1418,205,116,52]},
+    {"id": "school", "label": "School Rd", "bounds": [1114,205,126,52]},
+    {"id": "theatre", "label": "Theatre", "bounds": [824,205,112,52]},
+    {"id": "union", "label": "Union Sq", "bounds": [530,205,116,52]},
+    {"id": "wharf", "label": "West Quay", "bounds": [226,205,126,52]}
+  ],
+  "components": [
+    [0,11,1,10,2,9,3,8,4,7,5,6]
+  ],
+  "layers": [
+    [0,11,1,10,2,9,3,8,4,7,5,6]
+  ],
+  "paths": [
+    [0,11],
+    [1,10],
+    [1,11],
+    [2,9],
+    [2,10],
+    [3,8],
+    [3,9],
+    [4,7],
+    [4,8],
+    [5,6],
+    [5,7],
+    [6,5],
+    [7,4],
+    [7,5],
+    [8,3],
+    [8,4],
+    [9,2],
+    [9,3],
+    [10,1],
+    [10,2],
+    [11,0],
+    [11,1]
+  ],
+  "edge_labels": [
+    {"text": "3", "bounds": [195,147,36,26]},
+    {"text": "4", "bounds": [498,147,36,26]},
+    {"text": "2", "bounds": [347,331,36,26]},
+    {"text": "5", "bounds": [792,147,36,26]},
+    {"text": "3", "bounds": [641,331,36,26]},
+    {"text": "3", "bounds": [1083,147,36,26]},
+    {"text": "2", "bounds": [932,331,36,26]},
+    {"text": "2", "bounds": [1386,147,36,26]},
+    {"text": "4", "bounds": [1235,331,36,26]},
+    {"text": "5", "bounds": [1671,147,36,26]},
+    {"text": "3", "bounds": [1529,331,36,26]},
+    {"text": "5", "bounds": [1671,289,36,26]},
+    {"text": "2", "bounds": [1386,289,36,26]},
+    {"text": "3", "bounds": [1529,105,36,26]},
+    {"text": "3", "bounds": [1083,289,36,26]},
+    {"text": "4", "bounds": [1235,105,36,26]},
+    {"text": "5", "bounds": [792,289,36,26]},
+    {"text": "2", "bounds": [932,105,36,26]},
+    {"text": "4", "bounds": [498,289,36,26]},
+    {"text": "3", "bounds": [641,105,36,26]},
+    {"text": "3", "bounds": [195,289,36,26]},
+    {"text": "2", "bounds": [347,105,36,26]}
+  ],
+  "crossings_before": 0,
+  "crossings_after": 0,
+  "optimal": true
+}

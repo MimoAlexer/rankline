@@ -1,0 +1,49 @@
+# Farms, packing sheds, distribution depots and markets
+title "Produce deliveries"
+node a "Aspen"
+node b "Birch"
+node c "Cedar"
+node d "Dune"
+node e "Elm"
+node f "Shed 1"
+node g "Shed 2"
+node h "Shed 3"
+node i "Shed 4"
+node j "Shed 5"
+node k "Depot A"
+node l "Depot B"
+node m "Depot C"
+node n "Depot D"
+node o "Depot E"
+node p "Pier"
+node q "Quay"
+node r "Ridge"
+node s "Station"
+node t "Town"
+
+a -> g
+b -> h
+c -> g
+c -> i
+d -> g
+d -> j
+e -> f
+e -> i
+
+f -> n
+f -> o
+g -> m
+g -> o
+h -> k
+h -> l
+i -> m
+j -> l
+
+k -> p
+l -> q
+l -> s
+l -> t
+m -> q
+n -> s
+n -> t
+o -> r

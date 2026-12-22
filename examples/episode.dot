@@ -1,0 +1,19 @@
+strict digraph Episode {
+    graph [label="Episode masters & archive"]
+
+    // Preserve the two original tracks and the two finished mixes.
+    {
+        { host [label="Host mic"]; sound [label="Music & effects"] }
+          -> subgraph { mono [label="Mono mix"]; stereo [label="Stereo mix"] }
+          [label="Mix"]
+    } -> store [label="Archive"]
+
+    store [label="Audio library"]
+    { mono stereo } -> review
+    review [label="Listen back"]
+    edit [label="Revise"]
+    review -> edit [label="Changes"]
+    edit -> review
+    review -> publish [label="Approved"]
+    publish [label="Publish episode"]
+}

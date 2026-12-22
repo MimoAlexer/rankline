@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "comparison_view": "both",
+  "arrangement": "side-by-side",
+  "canvas": {"width": 864, "height": 965},
+  "order_comparison": {"shared_nodes": 4, "comparable_pairs": 0, "inversions": 0, "moved_layers": [
+    {"id": "check", "before": 3, "after": 4},
+    {"id": "master", "before": 2, "after": 3}
+  ]},
+  "comparison": {
+    "schema": 1,
+    "equal": false,
+    "before": {"title": "Film restoration", "direction": "tb", "nodes": 4, "edges": 3},
+    "after": {"title": "Film restoration", "direction": "tb", "nodes": 5, "edges": 4},
+    "nodes": [
+      {"id": "grade", "change": "relabeled", "before": "Color grade", "after": "Grade HDR"},
+      {"id": "review", "change": "added", "before": null, "after": "Review"}
+    ],
+    "edges": [
+      {"from": "grade", "to": "master", "change": "removed", "before": "", "after": null},
+      {"from": "grade", "to": "review", "change": "added", "before": null, "after": "Proof"},
+      {"from": "review", "to": "master", "change": "added", "before": null, "after": "Approved"}
+    ]
+  },
+  "panels": [
+    {
+      "view": "before",
+      "offset": [0, 122],
+      "layout": {
+        "schema": 1,
+        "title": "Film restoration",
+        "direction": "tb",
+        "canvas": {"width": 420, "height": 613},
+        "selection": {"mode": "changes", "original_nodes": 17, "original_edges": 19, "hops": 1, "seeds": ["grade", "master"], "anchor": null},
+        "nodes": [
+          {"id": "check", "label": "Quality check", "bounds": [148,517,162,52]},
+          {"id": "grade", "label": "Color grade", "bounds": [157,241,144,52]},
+          {"id": "master", "label": "Master", "bounds": [173,379,112,52]},
+          {"id": "repair", "label": "Repair frames", "bounds": [148,103,162,52]}
+        ],
+        "components": [
+          [0],
+          [1],
+          [2],
+          [3]
+        ],
+        "layers": [
+          [3],
+          [1],
+          [2],
+          [0]
+        ],
+        "paths": [
+          [1,2],
+          [2,0],
+          [3,1]
+        ],
+        "edge_labels": [
+          null, null, null
+        ],
+        "crossings_before": 0,
+        "crossings_after": 0,
+        "optimal": true
+      }
+    },
+    {
+      "view": "after",
+      "offset": [444, 122],
+      "layout": {
+        "schema": 1,
+        "title": "Film restoration",
+        "direction": "tb",
+        "canvas": {"width": 420, "height": 843},
+        "selection": {"mode": "changes", "original_nodes": 18, "original_edges": 20, "hops": 1, "seeds": ["grade", "master", "review"], "anchor": null},
+        "nodes": [
+          {"id": "check", "label": "Quality check", "bounds": [148,747,162,52]},
+          {"id": "grade", "label": "Grade HDR", "bounds": [166,241,126,52]},
+          {"id": "master", "label": "Master", "bounds": [173,609,112,52]},
+          {"id": "repair", "label": "Repair frames", "bounds": [148,103,162,52]},
+          {"id": "review", "label": "Review", "bounds": [173,425,112,52]}
+        ],
+        "components": [
+          [0],
+          [1],
+          [2],
+          [3],
+          [4]
+        ],
+        "layers": [
+          [3],
+          [1],
+          [4],
+          [2],
+          [0]
+        ],
+        "paths": [
+          [1,4],
+          [2,0],
+          [3,1],
+          [4,2]
+        ],
+        "edge_labels": [
+          {"text": "Proof", "bounds": [200,346,58,26]}, null, null,
+          {"text": "Approved", "bounds": [188,530,82,26]}
+        ],
+        "crossings_before": 0,
+        "crossings_after": 0,
+        "optimal": true
+      }
+    }
+  ]
+}

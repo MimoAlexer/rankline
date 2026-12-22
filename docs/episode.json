@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "title": "Episode masters & archive",
+  "direction": "tb",
+  "canvas": {"width": 633, "height": 845},
+  "crossing_details": {
+    "boundaries": [
+      {"before": 3, "after": 3, "example": [3,8]},
+      {"before": 1, "after": 1, "example": [5,11]},
+      {"before": 0, "after": 0, "example": null}
+    ],
+    "edges": [
+      {"before": 0, "after": 0},
+      {"before": 0, "after": 0},
+      {"before": 1, "after": 1},
+      {"before": 2, "after": 2},
+      {"before": 0, "after": 0},
+      {"before": 1, "after": 1},
+      {"before": 0, "after": 0},
+      {"before": 0, "after": 0},
+      {"before": 2, "after": 2},
+      {"before": 1, "after": 1},
+      {"before": 0, "after": 0},
+      {"before": 1, "after": 1},
+      {"before": 0, "after": 0}
+    ],
+    "pairs": {"limit": 12, "offset": 0, "remaining": 0, "items": [
+      {"boundary": 0, "edges": [2,8]},
+      {"boundary": 0, "edges": [3,8]},
+      {"boundary": 0, "edges": [3,9]},
+      {"boundary": 1, "edges": [5,11]}
+    ]}
+  },
+  "nodes": [
+    {"id": "edit", "label": "Revise", "bounds": [74,505,112,52]},
+    {"id": "host", "label": "Host mic", "bounds": [247,103,116,52]},
+    {"id": "mono", "label": "Mono mix", "bounds": [197,287,116,52]},
+    {"id": "publish", "label": "Publish episode", "bounds": [229,749,180,52]},
+    {"id": "review", "label": "Listen back", "bounds": [247,505,144,52]},
+    {"id": "sound", "label": "Music & effects", "bounds": [407,103,180,52]},
+    {"id": "stereo", "label": "Stereo mix", "bounds": [357,287,134,52]},
+    {"id": "store", "label": "Audio library", "bounds": [435,505,162,52]}
+  ],
+  "components": [
+    [0,4],
+    [1],
+    [2],
+    [3],
+    [5],
+    [6],
+    [7]
+  ],
+  "layers": [
+    [1,5],
+    [2,6,8,9],
+    [0,4,7],
+    [3]
+  ],
+  "paths": [
+    [0,4],
+    [1,2],
+    [1,6],
+    [1,8,7],
+    [2,4],
+    [2,7],
+    [4,0],
+    [4,3],
+    [5,2],
+    [5,6],
+    [5,9,7],
+    [6,4],
+    [6,7]
+  ],
+  "edge_labels": [
+    null,
+    {"text": "Mix", "bounds": [193,208,42,26]},
+    {"text": "Mix", "bounds": [251,208,42,26]},
+    {"text": "Archive", "bounds": [367,208,74,26]}, null,
+    {"text": "Archive", "bounds": [354,392,74,26]},
+    {"text": "Changes", "bounds": [182,589,74,26]},
+    {"text": "Approved", "bounds": [278,670,82,26]},
+    {"text": "Mix", "bounds": [309,208,42,26]},
+    {"text": "Mix", "bounds": [457,208,42,26]},
+    {"text": "Archive", "bounds": [515,208,74,26]}, null,
+    {"text": "Archive", "bounds": [444,392,74,26]}
+  ],
+  "crossings_before": 4,
+  "crossings_after": 4,
+  "optimal": true
+}

@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="652" height="865" viewBox="0 0 652 865" role="img" aria-labelledby="title desc" font-family="DejaVu Sans Mono, monospace">
+<title id="title">Package dependencies</title>
+<desc id="desc">7 nodes and 15 directed edges in 5 layers. Orange arcs connect nodes within a cycle.</desc>
+<defs>
+  <marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#506d7b"/></marker>
+  <marker id="return" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#b75328"/></marker>
+</defs>
+<rect width="652" height="865" fill="#f8faf9"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#193242" font-size="24" font-weight="bold" xml:space="preserve">
+  <text x="32" y="47">Package dependencies</text>
+</g>
+<path d="M32 68 H620" stroke="#ccd9d7"/>
+<g aria-hidden="true" font-size="12" fill="#5c7876" text-anchor="end">
+  <text x="47" y="133">01</text>
+  <text x="47" y="271">02</text>
+  <text x="47" y="489">03</text>
+  <text x="47" y="661">04</text>
+  <text x="47" y="799">05</text>
+</g>
+<rect class="cycle" x="256" y="413" width="332" height="144" rx="16" stroke="#e6b58f" fill="#fff2e5"/>
+<g fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <path class="edge" data-from="client" data-to="server" stroke="#b75328" marker-end="url(#return)" d="M409 459 V437 Q409 427 419 427 H473 Q483 427 483 437 V457"/>
+  <path class="edge" data-from="client" data-to="ship" stroke="#506d7b" marker-end="url(#arrow)" d="M353 511 V557 C353 588 284 588 284 619 V695 C284 726 363 726 363 757 V767"/>
+  <path class="edge" data-from="mock" data-to="ship" stroke="#506d7b" marker-end="url(#arrow)" d="M132 511 V557 C132 588 257 588 257 619 V695 C257 726 351 726 351 757 V767"/>
+  <path class="edge" data-from="mock" data-to="suite" stroke="#506d7b" marker-end="url(#arrow)" d="M160 511 V557 C160 588 379 588 379 619 V629"/>
+  <path class="edge" data-from="model" data-to="client" stroke="#506d7b" marker-end="url(#arrow)" d="M311 293 V305 C311 325 323 325 323 346 V372 C323 392 336 392 336 413 V457"/>
+  <path class="edge" data-from="model" data-to="mock" stroke="#506d7b" marker-end="url(#arrow)" d="M277 293 V305 C277 325 211 325 211 346 V372 C211 392 146 392 146 413 V457"/>
+  <path class="edge" data-from="model" data-to="suite" stroke="#506d7b" marker-end="url(#arrow)" d="M294 293 V305 C294 325 268 325 268 346 V372 C268 392 243 392 243 413 V557 C243 588 399 588 399 619 V629"/>
+  <path class="edge" data-from="server" data-to="client" stroke="#b75328" marker-end="url(#return)" d="M483 511 V533 Q483 543 473 543 H419 Q409 543 409 533 V513"/>
+  <path class="edge" data-from="server" data-to="suite" stroke="#506d7b" marker-end="url(#arrow)" d="M520 511 V557 C520 588 417 588 417 619 V629"/>
+  <path class="edge" data-from="spec" data-to="client" stroke="#506d7b" marker-end="url(#arrow)" d="M430 155 V167 C430 198 395 198 395 229 V305 C395 325 382 325 382 346 V372 C382 392 370 392 370 413 V457"/>
+  <path class="edge" data-from="spec" data-to="model" stroke="#506d7b" marker-end="url(#arrow)" d="M418 155 V167 C418 198 294 198 294 229 V239"/>
+  <path class="edge" data-from="spec" data-to="server" stroke="#506d7b" marker-end="url(#arrow)" d="M442 155 V167 C442 198 478 198 478 229 V305 C478 325 492 325 492 346 V372 C492 392 520 392 520 413 V457"/>
+  <path class="edge" data-from="spec" data-to="ship" stroke="#506d7b" marker-end="url(#arrow)" d="M454 155 V167 C454 198 515 198 515 229 V305 C515 325 543 325 543 346 V372 C543 392 601 392 601 413 V557 C601 588 532 588 532 619 V695 C532 726 387 726 387 757 V767"/>
+  <path class="edge" data-from="spec" data-to="suite" stroke="#506d7b" marker-end="url(#arrow)" d="M466 155 V167 C466 198 530 198 530 229 V305 C530 325 594 325 594 346 V372 C594 392 616 392 616 413 V557 C616 588 437 588 437 619 V629"/>
+  <path class="edge" data-from="suite" data-to="ship" stroke="#506d7b" marker-end="url(#arrow)" d="M408 683 V695 C408 726 375 726 375 757 V767"/>
+</g>
+<g class="edge-label" data-from="spec" data-to="ship" text-anchor="middle" font-size="12" fill="#193242">
+  <title>Trace ID</title>
+  <rect x="502" y="346" width="82" height="26" rx="6" stroke="#b9ced1" fill="#f1f6f6"/>
+  <text xml:space="preserve" x="543" y="363">Trace ID</text>
+</g>
+<g class="node" data-id="client" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Client library</title>
+  <rect x="268" y="459" width="170" height="52" rx="9" fill="#ffffff" stroke="#758d98" stroke-width="1.4"/>
+  <text xml:space="preserve" x="353" y="490">Client library</text>
+</g>
+<g class="node" data-id="mock" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Test double</title>
+  <rect x="74" y="459" width="144" height="52" rx="9" fill="#ffffff" stroke="#758d98" stroke-width="1.4"/>
+  <text xml:space="preserve" x="146" y="490">Test double</text>
+</g>
+<g class="node" data-id="model" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Data model</title>
+  <rect x="227" y="241" width="134" height="52" rx="9" fill="#ffffff" stroke="#758d98" stroke-width="1.4"/>
+  <text xml:space="preserve" x="294" y="272">Data model</text>
+</g>
+<g class="node" data-id="server" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Service</title>
+  <rect x="464" y="459" width="112" height="52" rx="9" fill="#ffffff" stroke="#758d98" stroke-width="1.4"/>
+  <text xml:space="preserve" x="520" y="490">Service</text>
+</g>
+<g class="node" data-id="ship" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Release</title>
+  <rect x="313" y="769" width="112" height="52" rx="9" fill="#dcf3ea" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="369" y="800">Release</text>
+</g>
+<g class="node" data-id="spec" text-anchor="middle" fill="#ffffff" font-size="14">
+  <title>API schema</title>
+  <rect x="375" y="103" width="134" height="52" rx="9" fill="#105e61" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="442" y="134">API schema</text>
+</g>
+<g class="node" data-id="suite" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Integration tests</title>
+  <rect x="309" y="631" width="198" height="52" rx="9" fill="#ffffff" stroke="#758d98" stroke-width="1.4"/>
+  <text xml:space="preserve" x="408" y="662">Integration tests</text>
+</g>
+</svg>

@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="506" height="975" viewBox="0 0 506 975" role="img" aria-labelledby="title desc" font-family="DejaVu Sans Mono, monospace">
+<title id="title">Preparing the exhibition</title>
+<desc id="desc">8 nodes and 9 directed edges in 6 layers. Summary boxes represent 1 cyclic group. Longest dependency chains have 5 component hops.</desc>
+<defs>
+  <marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#506d7b"/></marker>
+  <marker id="return" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#b75328"/></marker>
+</defs>
+<rect width="506" height="975" fill="#f8faf9"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#193242" font-size="24" font-weight="bold" xml:space="preserve">
+  <text x="32" y="47">Preparing the exhibition</text>
+</g>
+<path d="M32 68 H474" stroke="#ccd9d7"/>
+<g aria-hidden="true" font-size="12" fill="#5c7876" text-anchor="end">
+  <text x="47" y="133">01</text>
+  <text x="47" y="271">02</text>
+  <text x="47" y="475">03</text>
+  <text x="47" y="633">04</text>
+  <text x="47" y="771">05</text>
+  <text x="47" y="909">06</text>
+</g>
+<g fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <path class="edge" data-from="brief" data-to="budget" stroke="#506d7b" marker-end="url(#arrow)" d="M247 155 V167 C247 198 168 198 168 229 V239"/>
+  <path class="edge" data-from="brief" data-to="loans" stroke="#506d7b" marker-end="url(#arrow)" d="M279 155 V167 C279 198 358 198 358 229 V239"/>
+  <path class="edge" data-from="budget" data-to="design" stroke="#506d7b" marker-end="url(#arrow)" d="M168 293 V305 C168 325 207 325 207 346 V372 C207 392 246 392 246 413 V423"/>
+  <path class="edge" data-from="design" data-to="labels" stroke="#506d7b" marker-end="url(#arrow)" d="M246 517 V529 C246 560 183 560 183 591 V601"/>
+  <path class="edge" data-from="design" data-to="lighting" stroke="#506d7b" marker-end="url(#arrow)" d="M282 517 V529 C282 560 348 560 348 591 V601"/>
+  <path class="edge" data-from="install" data-to="open" stroke="#506d7b" marker-end="url(#arrow)" d="M266 793 V805 C266 836 267 836 267 867 V877"/>
+  <path class="edge" data-from="labels" data-to="install" stroke="#506d7b" marker-end="url(#arrow)" d="M183 655 V667 C183 698 251 698 251 729 V739"/>
+  <path class="edge" data-from="lighting" data-to="install" stroke="#506d7b" marker-end="url(#arrow)" d="M348 655 V667 C348 698 281 698 281 729 V739"/>
+  <path class="edge" data-from="loans" data-to="design" stroke="#506d7b" marker-end="url(#arrow)" d="M358 293 V305 C358 325 320 325 320 346 V372 C320 392 282 392 282 413 V423"/>
+</g>
+<g class="edge-label" data-from="budget" data-to="design" text-anchor="middle" font-size="12" fill="#193242">
+  <title>2 links</title>
+  <rect x="170" y="346" width="74" height="26" rx="6" stroke="#b9ced1" fill="#f1f6f6"/>
+  <text xml:space="preserve" x="207" y="363">2 links</text>
+</g>
+<g class="node" data-id="brief" text-anchor="middle" fill="#ffffff" font-size="14">
+  <title>Project brief</title>
+  <rect x="182" y="103" width="162" height="52" rx="9" fill="#105e61" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="263" y="134">Project brief</text>
+</g>
+<g class="node" data-id="budget" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Budget</title>
+  <rect x="112" y="241" width="112" height="52" rx="9" fill="#ffffff" stroke="#758d98" stroke-width="1.4"/>
+  <text xml:space="preserve" x="168" y="272">Budget</text>
+</g>
+<g class="node" data-id="design" text-anchor="middle" data-members="2" fill="#8d391d" font-size="14">
+  <title>Cycle (2 nodes)
+Gallery design
+Review</title>
+  <rect x="174" y="425" width="180" height="92" rx="9" fill="#fff2e5" stroke="#e6b58f" stroke-width="1.4"/>
+  <text xml:space="preserve" x="264" y="456">Cycle (2 nodes)</text>
+  <text xml:space="preserve" x="264" y="476">Gallery design</text>
+  <text xml:space="preserve" x="264" y="496">Review</text>
+</g>
+<g class="node" data-id="install" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Installation</title>
+  <rect x="190" y="741" width="152" height="52" rx="9" fill="#ffffff" stroke="#758d98" stroke-width="1.4"/>
+  <text xml:space="preserve" x="266" y="772">Installation</text>
+</g>
+<g class="node" data-id="labels" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Wall text</title>
+  <rect x="120" y="603" width="126" height="52" rx="9" fill="#ffffff" stroke="#758d98" stroke-width="1.4"/>
+  <text xml:space="preserve" x="183" y="634">Wall text</text>
+</g>
+<g class="node" data-id="lighting" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Lighting</title>
+  <rect x="290" y="603" width="116" height="52" rx="9" fill="#ffffff" stroke="#758d98" stroke-width="1.4"/>
+  <text xml:space="preserve" x="348" y="634">Lighting</text>
+</g>
+<g class="node" data-id="loans" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Loan agreements</title>
+  <rect x="268" y="241" width="180" height="52" rx="9" fill="#ffffff" stroke="#758d98" stroke-width="1.4"/>
+  <text xml:space="preserve" x="358" y="272">Loan agreements</text>
+</g>
+<g class="node" data-id="open" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Opening</title>
+  <rect x="211" y="879" width="112" height="52" rx="9" fill="#dcf3ea" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="267" y="910">Opening</text>
+</g>
+</svg>

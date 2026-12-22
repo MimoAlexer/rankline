@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "title": "Regional dispatch",
+  "direction": "lr",
+  "canvas": {"width": 920, "height": 893},
+  "search": {"budget": 474, "reserved": 474, "work": 474, "exact_runs": 1, "parts": 0, "sections": 2, "proof": "global"},
+  "crossing_details": {
+    "boundaries": [
+      {"before": 4, "after": 1, "example": [1,2]},
+      {"before": 0, "after": 0, "example": null},
+      {"before": 0, "after": 0, "example": null}
+    ],
+    "edges": [
+      {"before": 0, "after": 0},
+      {"before": 2, "after": 1},
+      {"before": 1, "after": 1},
+      {"before": 1, "after": 0},
+      {"before": 1, "after": 0},
+      {"before": 3, "after": 0},
+      {"before": 0, "after": 0},
+      {"before": 0, "after": 0},
+      {"before": 0, "after": 0},
+      {"before": 0, "after": 0},
+      {"before": 0, "after": 0},
+      {"before": 0, "after": 0},
+      {"before": 0, "after": 0},
+      {"before": 0, "after": 0},
+      {"before": 0, "after": 0},
+      {"before": 0, "after": 0},
+      {"before": 0, "after": 0}
+    ]
+  },
+  "nodes": [
+    {"id": "a0", "label": "North desk", "bounds": [44,410,152,52]},
+    {"id": "a1", "label": "Central desk", "bounds": [44,506,152,52]},
+    {"id": "a2", "label": "South desk", "bounds": [44,314,152,52]},
+    {"id": "b0", "label": "Editing", "bounds": [282,362,144,52]},
+    {"id": "b1", "label": "Production", "bounds": [282,458,144,52]},
+    {"id": "b2", "label": "Translation", "bounds": [282,554,144,52]},
+    {"id": "hub", "label": "Daily edition", "bounds": [512,442,162,100]},
+    {"id": "z0", "label": "Basel", "bounds": [760,133,116,52]},
+    {"id": "z1", "label": "Bern", "bounds": [760,229,116,52]},
+    {"id": "z2", "label": "Chur", "bounds": [760,325,116,52]},
+    {"id": "z3", "label": "Geneva", "bounds": [760,421,116,52]},
+    {"id": "z4", "label": "Lausanne", "bounds": [760,517,116,52]},
+    {"id": "z5", "label": "Lucerne", "bounds": [760,613,116,52]},
+    {"id": "z6", "label": "Lugano", "bounds": [760,709,116,52]},
+    {"id": "z7", "label": "Zurich", "bounds": [760,805,116,52]}
+  ],
+  "components": [
+    [0],
+    [1],
+    [2],
+    [3],
+    [4],
+    [5],
+    [6],
+    [7],
+    [8],
+    [9],
+    [10],
+    [11],
+    [12],
+    [13],
+    [14]
+  ],
+  "layers": [
+    [2,0,1],
+    [3,4,5],
+    [6],
+    [7,8,9,10,11,12,13,14]
+  ],
+  "paths": [
+    [0,3],
+    [0,4],
+    [1,3],
+    [1,4],
+    [1,5],
+    [2,3],
+    [3,6],
+    [4,6],
+    [5,6],
+    [6,7],
+    [6,8],
+    [6,9],
+    [6,10],
+    [6,11],
+    [6,12],
+    [6,13],
+    [6,14]
+  ],
+  "edge_labels": [
+    null, null, null, null, null, null, null, null,
+    null, null, null, null, null, null, null, null,
+    null
+  ],
+  "crossings_before": 4,
+  "crossings_after": 1,
+  "optimal": true
+}

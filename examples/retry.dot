@@ -1,0 +1,16 @@
+strict digraph delivery {
+    graph [label="Message delivery", rankdir=LR];
+    node [shape=box];
+
+    inbox [label="Read queue"]
+    "HTTP target" [label="Post request"]
+    wait [label="Backoff"]
+    done [label="Acknowledge"]
+    dead [label="Dead letter"]
+
+    inbox -> "HTTP target"
+    "HTTP target" -> wait [label="Retryable"]
+    wait -> "HTTP target" [label="Retry"]
+    "HTTP target" -> done [label="2xx"]
+    wait -> dead [label="Out of attempts"]
+}

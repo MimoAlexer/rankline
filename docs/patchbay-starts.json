@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "title": "Audio patch bay",
+  "direction": "lr",
+  "canvas": {"width": 420, "height": 605},
+  "sifting": {"radius": 12, "trials": 640, "moves": 19, "crossings_before": 16, "crossings_removed": 5, "starts": 8, "winner": 3, "runs": [{"crossings_before": 16, "crossings_after": 16, "trials": 80, "moves": 0}, {"crossings_before": 36, "crossings_after": 14, "trials": 80, "moves": 2}, {"crossings_before": 36, "crossings_after": 11, "trials": 80, "moves": 5}, {"crossings_before": 11, "crossings_after": 11, "trials": 80, "moves": 0}, {"crossings_before": 20, "crossings_after": 11, "trials": 80, "moves": 2}, {"crossings_before": 17, "crossings_after": 12, "trials": 80, "moves": 1}, {"crossings_before": 25, "crossings_after": 11, "trials": 80, "moves": 6}, {"crossings_before": 28, "crossings_after": 24, "trials": 80, "moves": 3}]},
+  "search": {"budget": 0, "reserved": 0, "work": 0, "exact_runs": 0, "parts": 0, "proof": null},
+  "nodes": [
+    {"id": "a", "label": "Drums", "bounds": [44,229,112,52]},
+    {"id": "b", "label": "Guitar", "bounds": [44,421,112,52]},
+    {"id": "c", "label": "Bass", "bounds": [44,325,112,52]},
+    {"id": "d", "label": "Voice", "bounds": [44,517,112,52]},
+    {"id": "e", "label": "Keys", "bounds": [44,133,112,52]},
+    {"id": "k", "label": "Monitor 1", "bounds": [242,517,134,52]},
+    {"id": "l", "label": "Monitor 2", "bounds": [242,325,134,52]},
+    {"id": "m", "label": "Recording", "bounds": [242,421,134,52]},
+    {"id": "n", "label": "House mix", "bounds": [242,229,134,52]},
+    {"id": "o", "label": "Livestream", "bounds": [242,133,134,52]}
+  ],
+  "components": [
+    [0],
+    [1],
+    [2],
+    [3],
+    [4],
+    [5],
+    [6],
+    [7],
+    [8],
+    [9]
+  ],
+  "layers": [
+    [4,0,2,1,3],
+    [9,8,6,7,5]
+  ],
+  "paths": [
+    [0,7],
+    [0,8],
+    [0,9],
+    [1,5],
+    [1,6],
+    [1,7],
+    [2,6],
+    [2,7],
+    [2,8],
+    [2,9],
+    [3,5],
+    [3,7],
+    [4,6],
+    [4,9]
+  ],
+  "edge_labels": [
+    null, null, null, null, null, null, null, null,
+    null, null, null, null, null, null
+  ],
+  "crossings_before": 36,
+  "crossings_after": 11,
+  "optimal": false
+}

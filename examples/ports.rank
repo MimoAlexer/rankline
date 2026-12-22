@@ -1,0 +1,30 @@
+title "Telemetry router"
+node gps "Position"
+node imu "Orientation"
+node fuel "Fuel level"
+node speed "Wheel speed"
+node temp "Temperature"
+node voltage "Battery"
+node router "Router"
+node sync "Clock sync"
+node audit "Event log"
+node display "Dashboard"
+node health "Diagnostics"
+node map "Map"
+node record "Recorder"
+node status "Status lamp"
+
+gps -> router
+imu -> router
+fuel -> router
+speed -> router
+temp -> router
+voltage -> router
+router -> sync "Clock" -> router "Correction"
+router -> router
+router -> audit
+router -> display
+router -> health
+router -> map
+router -> record
+router -> status

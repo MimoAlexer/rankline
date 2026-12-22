@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="509" viewBox="0 0 420 509" role="img" aria-labelledby="title desc" font-family="DejaVu Sans Mono, monospace">
+<title id="title">Dock assignments</title>
+<desc id="desc">8 nodes and 6 directed edges in 2 layers. Orange arcs connect nodes within a cycle. 5 interlayer crossings. Heavier arrows mark the edges involved.</desc>
+<defs>
+  <marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#506d7b"/></marker>
+  <marker id="return" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#b75328"/></marker>
+  <marker id="crossing" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#b21f60"/></marker>
+</defs>
+<rect width="420" height="509" fill="#f8faf9"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#193242" font-size="24" font-weight="bold" xml:space="preserve">
+  <text x="32" y="47">Dock assignments</text>
+</g>
+<path d="M32 68 H388" stroke="#ccd9d7"/>
+<g aria-hidden="true" font-size="12" fill="#5c7876" text-anchor="end">
+  <text x="111" y="110" text-anchor="middle">01</text>
+  <text x="320" y="110" text-anchor="middle">02</text>
+</g>
+<g fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <path class="edge" data-from="a" data-to="w" stroke="#b21f60" data-crossings="3" stroke-width="2.8" marker-end="url(#crossing)" d="M178 165 H190 C221 165 221 441 252 441 H262"><title>a → w (3 crossings)</title></path>
+  <path class="edge" data-from="a" data-to="z" stroke="#506d7b" data-crossings="0" marker-end="url(#arrow)" d="M178 153 H190 C221 153 221 153 252 153 H262"><title>a → z (0 crossings)</title></path>
+  <path class="edge" data-from="b" data-to="x" stroke="#b21f60" data-crossings="2" stroke-width="2.8" marker-end="url(#crossing)" d="M178 351 H190 C221 351 221 351 252 351 H262"><title>b → x (2 crossings)</title></path>
+  <path class="edge" data-from="c" data-to="y" stroke="#b21f60" data-crossings="2" stroke-width="2.8" marker-end="url(#crossing)" d="M178 255 H190 C221 255 221 255 252 255 H262"><title>c → y (2 crossings)</title></path>
+  <path class="edge" data-from="d" data-to="w" stroke="#506d7b" data-crossings="0" marker-end="url(#arrow)" d="M178 453 H190 C221 453 221 453 252 453 H262"><title>d → w (0 crossings)</title></path>
+  <path class="edge" data-from="d" data-to="z" stroke="#b21f60" data-crossings="3" stroke-width="2.8" marker-end="url(#crossing)" d="M178 441 H190 C221 441 221 165 252 165 H262"><title>d → z (3 crossings)</title></path>
+</g>
+<g class="node" data-id="a" text-anchor="middle" fill="#ffffff" font-size="14">
+  <title>North gate</title>
+  <rect x="44" y="133" width="134" height="52" rx="9" fill="#105e61" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="111" y="164">North gate</text>
+</g>
+<g class="node" data-id="b" text-anchor="middle" fill="#ffffff" font-size="14">
+  <title>Pallets</title>
+  <rect x="44" y="325" width="134" height="52" rx="9" fill="#105e61" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="111" y="356">Pallets</text>
+</g>
+<g class="node" data-id="c" text-anchor="middle" fill="#ffffff" font-size="14">
+  <title>Parcels</title>
+  <rect x="44" y="229" width="134" height="52" rx="9" fill="#105e61" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="111" y="260">Parcels</text>
+</g>
+<g class="node" data-id="d" text-anchor="middle" fill="#ffffff" font-size="14">
+  <title>South gate</title>
+  <rect x="44" y="421" width="134" height="52" rx="9" fill="#105e61" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="111" y="452">South gate</text>
+</g>
+<g class="node" data-id="w" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Dock 4</title>
+  <rect x="264" y="421" width="112" height="52" rx="9" fill="#dcf3ea" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="320" y="452">Dock 4</text>
+</g>
+<g class="node" data-id="x" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Dock 3</title>
+  <rect x="264" y="325" width="112" height="52" rx="9" fill="#dcf3ea" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="320" y="356">Dock 3</text>
+</g>
+<g class="node" data-id="y" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Dock 2</title>
+  <rect x="264" y="229" width="112" height="52" rx="9" fill="#dcf3ea" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="320" y="260">Dock 2</text>
+</g>
+<g class="node" data-id="z" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Dock 1</title>
+  <rect x="264" y="133" width="112" height="52" rx="9" fill="#dcf3ea" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="320" y="164">Dock 1</text>
+</g>
+</svg>

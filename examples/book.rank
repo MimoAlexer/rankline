@@ -1,0 +1,19 @@
+# Cover design and the barcode need to be ready for the press.
+title "Book production"
+direction lr
+node a "Outline"
+node b "Draft"
+node c "Review"
+node d "Copyedit"
+node e "Layout"
+node press "Print"
+node photo "Photo"
+node art "Artwork"
+node cover "Cover"
+node isbn "ISBN"
+node barcode "Barcode"
+
+a -> b -> c -> d -> e -> press
+photo -> cover -> press
+art -> cover
+isbn -> barcode -> press

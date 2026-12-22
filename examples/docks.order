@@ -1,0 +1,6 @@
+# Both queues sit between the gates. Their relative order is free.
+a < b < d
+a < c < d
+
+# Docks stay in physical order.
+z < y < x < w

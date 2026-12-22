@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "title": "Instrument routing",
+  "direction": "tb",
+  "canvas": {"width": 916, "height": 337},
+  "precedence": [
+    [0,1],
+    [8,9]
+  ],
+  "initial_layers": [
+    [0,1,2,3,4],
+    [5,6,7,8,9]
+  ],
+  "crossing_details": {
+    "boundaries": [
+      {"before": 10, "after": 1, "example": [0,1]}
+    ],
+    "edges": [
+      {"before": 4, "after": 1},
+      {"before": 4, "after": 1},
+      {"before": 4, "after": 0},
+      {"before": 4, "after": 0},
+      {"before": 4, "after": 0}
+    ]
+  },
+  "nodes": [
+    {"id": "a", "label": "Piano", "bounds": [88,103,112,52]},
+    {"id": "b", "label": "Guitar", "bounds": [244,103,112,52]},
+    {"id": "c", "label": "Cello", "bounds": [421,103,112,52]},
+    {"id": "d", "label": "Drums", "bounds": [591,103,112,52]},
+    {"id": "e", "label": "Voice", "bounds": [761,103,112,52]},
+    {"id": "u", "label": "Channel 1", "bounds": [754,241,126,52]},
+    {"id": "v", "label": "Channel 2", "bounds": [584,241,126,52]},
+    {"id": "w", "label": "Channel 3", "bounds": [414,241,126,52]},
+    {"id": "x", "label": "Channel 4", "bounds": [74,241,126,52]},
+    {"id": "y", "label": "Channel 5", "bounds": [244,241,126,52]}
+  ],
+  "components": [
+    [0],
+    [1],
+    [2],
+    [3],
+    [4],
+    [5],
+    [6],
+    [7],
+    [8],
+    [9]
+  ],
+  "layers": [
+    [0,1,2,3,4],
+    [8,9,7,6,5]
+  ],
+  "paths": [
+    [0,9],
+    [1,8],
+    [2,7],
+    [3,6],
+    [4,5]
+  ],
+  "edge_labels": [
+    null, null, null, null, null
+  ],
+  "crossings_before": 10,
+  "crossings_after": 1,
+  "optimal": true
+}

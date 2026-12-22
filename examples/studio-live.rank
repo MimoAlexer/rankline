@@ -1,0 +1,13 @@
+# Same paths as biclique.rank, now annotated with each feed's role.
+title "Broadcast channels"
+node a "Studio A"
+node b "Studio B"
+node x "Local"
+node y "National"
+node z "Remote"
+a -> x "Live"
+a -> y "Backup"
+a -> z "Backup"
+b -> x "Backup"
+b -> y "Live"
+b -> z "Live"

@@ -1,0 +1,14 @@
+# Rankline node order
+
+# Layer 1
+ash < wharf
+wharf < birch
+birch < union
+union < city
+city < theatre
+theatre < depot
+depot < school
+school < elm
+elm < river
+river < fair
+fair < park

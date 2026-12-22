@@ -1,0 +1,22 @@
+title "River survey field day"
+
+# Field notes
+node a1 "Mark the upstream and downstream survey limits"
+node a2 "Assign observers to the marked sections"
+node a3 "Record the first sightings by species"
+a1 -> a2 "Transects mapped"
+a2 -> a3 "Observers in position"
+
+# Water samples
+node b1 "Label the bottles with the sampling locations"
+node b2 "Collect a water sample from each location"
+node b3 "Place sealed samples in the insulated box"
+b1 -> b2 "Labels checked"
+b2 -> b3 "Sample time recorded"
+
+# Photographs
+node c1 "Find the fixed camera positions on the bank"
+node c2 "Photograph the full width of the river"
+node c3 "Save the photographs with the field notes"
+c1 -> c2 "Camera level"
+c2 -> c3 "Coverage confirmed"

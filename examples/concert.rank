@@ -1,0 +1,9 @@
+title "Concert logistics"
+node pack "Arrange transport for fragile instruments"
+node book "Confirm rehearsal room availability"
+node check "Check the backstage equipment inventory"
+node start "Open rehearsal to visiting musicians"
+
+pack -> check "Delivery recorded and signed"
+book -> check "Access confirmed"
+check -> start "Equipment ready"

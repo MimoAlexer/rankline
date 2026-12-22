@@ -1,0 +1,25 @@
+title "Audio patch bay"
+node a "Drums"
+node b "Guitar"
+node c "Bass"
+node d "Voice"
+node e "Keys"
+node k "Monitor 1"
+node l "Monitor 2"
+node m "Recording"
+node n "House mix"
+node o "Livestream"
+a -> m
+a -> n
+a -> o
+b -> k
+b -> l
+b -> m
+c -> l
+c -> m
+c -> n
+c -> o
+d -> k
+d -> m
+e -> l
+e -> o

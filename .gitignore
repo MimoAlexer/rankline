@@ -1,0 +1,4 @@
+/build/
+/rankline
+__pycache__/
+*.pyc

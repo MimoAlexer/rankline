@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "title": "Shipping a release",
+  "direction": "tb",
+  "canvas": {"width": 880, "height": 819},
+  "checks": {
+    "passed": false,
+    "acyclic_required": true,
+    "max_crossings": 0,
+    "cycles": [
+      {"component": 6, "witness": [6,7,6]}
+    ]
+  },
+  "nodes": [
+    {"id": "api", "label": "API changes", "bounds": [192,103,144,52]},
+    {"id": "assets", "label": "Bundle assets", "bounds": [476,241,162,52]},
+    {"id": "client", "label": "Web client", "bounds": [593,103,134,52]},
+    {"id": "notes", "label": "Release notes", "bounds": [682,241,162,52]},
+    {"id": "package", "label": "Build image", "bounds": [373,379,144,52]},
+    {"id": "publish", "label": "Publish", "bounds": [402,723,112,52]},
+    {"id": "review", "label": "Review", "bounds": [358,551,112,52]},
+    {"id": "revise", "label": "Revise", "bounds": [496,551,112,52]},
+    {"id": "scan", "label": "Dependency scan", "bounds": [74,241,180,52]},
+    {"id": "unit", "label": "Unit tests", "bounds": [298,241,134,52]}
+  ],
+  "components": [
+    [0],
+    [1],
+    [2],
+    [3],
+    [4],
+    [5],
+    [6,7],
+    [8],
+    [9]
+  ],
+  "layers": [
+    [0,2],
+    [8,9,1,3],
+    [12,4,10],
+    [13,6,7,11],
+    [5]
+  ],
+  "paths": [
+    [0,8],
+    [0,9],
+    [1,4],
+    [2,1],
+    [2,3],
+    [3,10,11,5],
+    [4,6],
+    [6,5],
+    [6,7],
+    [7,6],
+    [8,12,13,5],
+    [9,4]
+  ],
+  "edge_labels": [
+    null, null, null, null, null, null, null, null,
+    null, null, null, null
+  ],
+  "crossings_before": 6,
+  "crossings_after": 0,
+  "optimal": true
+}

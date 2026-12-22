@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="605" viewBox="0 0 420 605" role="img" aria-labelledby="title desc" font-family="DejaVu Sans Mono, monospace">
+<title id="title">Audio patch bay</title>
+<desc id="desc">10 nodes and 14 directed edges in 2 layers. Orange arcs connect nodes within a cycle.</desc>
+<defs>
+  <marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#506d7b"/></marker>
+  <marker id="return" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#b75328"/></marker>
+</defs>
+<rect width="420" height="605" fill="#f8faf9"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#193242" font-size="24" font-weight="bold" xml:space="preserve">
+  <text x="32" y="47">Audio patch bay</text>
+</g>
+<path d="M32 68 H388" stroke="#ccd9d7"/>
+<g aria-hidden="true" font-size="12" fill="#5c7876" text-anchor="end">
+  <text x="100" y="110" text-anchor="middle">01</text>
+  <text x="309" y="110" text-anchor="middle">02</text>
+</g>
+<g fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <path class="edge" data-from="a" data-to="m" stroke="#506d7b" marker-end="url(#arrow)" d="M156 267 H168 C199 267 199 429 230 429 H240"/>
+  <path class="edge" data-from="a" data-to="n" stroke="#506d7b" marker-end="url(#arrow)" d="M156 255 H168 C199 255 199 249 230 249 H240"/>
+  <path class="edge" data-from="a" data-to="o" stroke="#506d7b" marker-end="url(#arrow)" d="M156 243 H168 C199 243 199 159 230 159 H240"/>
+  <path class="edge" data-from="b" data-to="k" stroke="#506d7b" marker-end="url(#arrow)" d="M156 459 H168 C199 459 199 537 230 537 H240"/>
+  <path class="edge" data-from="b" data-to="l" stroke="#506d7b" marker-end="url(#arrow)" d="M156 435 H168 C199 435 199 363 230 363 H240"/>
+  <path class="edge" data-from="b" data-to="m" stroke="#506d7b" marker-end="url(#arrow)" d="M156 447 H168 C199 447 199 453 230 453 H240"/>
+  <path class="edge" data-from="c" data-to="l" stroke="#506d7b" marker-end="url(#arrow)" d="M156 357 H168 C199 357 199 351 230 351 H240"/>
+  <path class="edge" data-from="c" data-to="m" stroke="#506d7b" marker-end="url(#arrow)" d="M156 369 H168 C199 369 199 441 230 441 H240"/>
+  <path class="edge" data-from="c" data-to="n" stroke="#506d7b" marker-end="url(#arrow)" d="M156 345 H168 C199 345 199 261 230 261 H240"/>
+  <path class="edge" data-from="c" data-to="o" stroke="#506d7b" marker-end="url(#arrow)" d="M156 333 H168 C199 333 199 171 230 171 H240"/>
+  <path class="edge" data-from="d" data-to="k" stroke="#506d7b" marker-end="url(#arrow)" d="M156 549 H168 C199 549 199 549 230 549 H240"/>
+  <path class="edge" data-from="d" data-to="m" stroke="#506d7b" marker-end="url(#arrow)" d="M156 537 H168 C199 537 199 465 230 465 H240"/>
+  <path class="edge" data-from="e" data-to="l" stroke="#506d7b" marker-end="url(#arrow)" d="M156 165 H168 C199 165 199 339 230 339 H240"/>
+  <path class="edge" data-from="e" data-to="o" stroke="#506d7b" marker-end="url(#arrow)" d="M156 153 H168 C199 153 199 147 230 147 H240"/>
+</g>
+<g class="node" data-id="a" text-anchor="middle" fill="#ffffff" font-size="14">
+  <title>Drums</title>
+  <rect x="44" y="229" width="112" height="52" rx="9" fill="#105e61" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="100" y="260">Drums</text>
+</g>
+<g class="node" data-id="b" text-anchor="middle" fill="#ffffff" font-size="14">
+  <title>Guitar</title>
+  <rect x="44" y="421" width="112" height="52" rx="9" fill="#105e61" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="100" y="452">Guitar</text>
+</g>
+<g class="node" data-id="c" text-anchor="middle" fill="#ffffff" font-size="14">
+  <title>Bass</title>
+  <rect x="44" y="325" width="112" height="52" rx="9" fill="#105e61" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="100" y="356">Bass</text>
+</g>
+<g class="node" data-id="d" text-anchor="middle" fill="#ffffff" font-size="14">
+  <title>Voice</title>
+  <rect x="44" y="517" width="112" height="52" rx="9" fill="#105e61" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="100" y="548">Voice</text>
+</g>
+<g class="node" data-id="e" text-anchor="middle" fill="#ffffff" font-size="14">
+  <title>Keys</title>
+  <rect x="44" y="133" width="112" height="52" rx="9" fill="#105e61" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="100" y="164">Keys</text>
+</g>
+<g class="node" data-id="k" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Monitor 1</title>
+  <rect x="242" y="517" width="134" height="52" rx="9" fill="#dcf3ea" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="309" y="548">Monitor 1</text>
+</g>
+<g class="node" data-id="l" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Monitor 2</title>
+  <rect x="242" y="325" width="134" height="52" rx="9" fill="#dcf3ea" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="309" y="356">Monitor 2</text>
+</g>
+<g class="node" data-id="m" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Recording</title>
+  <rect x="242" y="421" width="134" height="52" rx="9" fill="#dcf3ea" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="309" y="452">Recording</text>
+</g>
+<g class="node" data-id="n" text-anchor="middle" fill="#193242" font-size="14">
+  <title>House mix</title>
+  <rect x="242" y="229" width="134" height="52" rx="9" fill="#dcf3ea" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="309" y="260">House mix</text>
+</g>
+<g class="node" data-id="o" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Livestream</title>
+  <rect x="242" y="133" width="134" height="52" rx="9" fill="#dcf3ea" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="309" y="164">Livestream</text>
+</g>
+</svg>

@@ -1,0 +1,117 @@
+{
+  "schema": 1,
+  "title": "Festival relay",
+  "direction": "lr",
+  "canvas": {"width": 912, "height": 893},
+  "precedence": [
+    [7,6]
+  ],
+  "initial_layers": [
+    [0,1,2],
+    [3,4,5],
+    [7,6],
+    [8,9,10,11,12,13,14,15]
+  ],
+  "search": {"budget": 498, "reserved": 498, "work": 498, "exact_runs": 1, "parts": 0, "sections": 2, "proof": "global"},
+  "crossing_details": {
+    "boundaries": [
+      {"before": 4, "after": 1, "example": [1,2]},
+      {"before": 3, "after": 3, "example": [6,9]},
+      {"before": 0, "after": 0, "example": null}
+    ],
+    "edges": [
+      {"before": 0, "after": 0},
+      {"before": 2, "after": 1},
+      {"before": 1, "after": 1},
+      {"before": 1, "after": 0},
+      {"before": 1, "after": 0},
+      {"before": 3, "after": 0},
+      {"before": 2, "after": 2},
+      {"before": 0, "after": 0},
+      {"before": 1, "after": 1},
+      {"before": 1, "after": 1},
+      {"before": 0, "after": 0},
+      {"before": 2, "after": 2},
+      {"before": 0, "after": 0},
+      {"before": 0, "after": 0},
+      {"before": 0, "after": 0},
+      {"before": 0, "after": 0},
+      {"before": 0, "after": 0},
+      {"before": 0, "after": 0},
+      {"before": 0, "after": 0},
+      {"before": 0, "after": 0}
+    ]
+  },
+  "nodes": [
+    {"id": "a0", "label": "Concert hall", "bounds": [44,409,152,52]},
+    {"id": "a1", "label": "Main stage", "bounds": [44,505,152,52]},
+    {"id": "a2", "label": "Courtyard", "bounds": [44,313,152,52]},
+    {"id": "b0", "label": "Live mix", "bounds": [282,361,144,52]},
+    {"id": "b1", "label": "Commentary", "bounds": [282,457,144,52]},
+    {"id": "b2", "label": "Audio guide", "bounds": [282,553,144,52]},
+    {"id": "m", "label": "East feed", "bounds": [512,573,126,52]},
+    {"id": "n", "label": "West feed", "bounds": [512,354,126,52]},
+    {"id": "z0", "label": "West lobby", "bounds": [724,133,144,52]},
+    {"id": "z1", "label": "West plaza", "bounds": [724,229,144,52]},
+    {"id": "z2", "label": "West lounge", "bounds": [724,325,144,52]},
+    {"id": "z3", "label": "West cinema", "bounds": [724,421,144,52]},
+    {"id": "z4", "label": "East lobby", "bounds": [724,517,144,52]},
+    {"id": "z5", "label": "East plaza", "bounds": [724,613,144,52]},
+    {"id": "z6", "label": "East lounge", "bounds": [724,709,144,52]},
+    {"id": "z7", "label": "East cinema", "bounds": [724,805,144,52]}
+  ],
+  "components": [
+    [0],
+    [1],
+    [2],
+    [3],
+    [4],
+    [5],
+    [6],
+    [7],
+    [8],
+    [9],
+    [10],
+    [11],
+    [12],
+    [13],
+    [14],
+    [15]
+  ],
+  "layers": [
+    [2,0,1],
+    [3,4,5],
+    [7,6],
+    [8,9,10,11,12,13,14,15]
+  ],
+  "paths": [
+    [0,3],
+    [0,4],
+    [1,3],
+    [1,4],
+    [1,5],
+    [2,3],
+    [3,6],
+    [3,7],
+    [4,6],
+    [4,7],
+    [5,6],
+    [5,7],
+    [6,12],
+    [6,13],
+    [6,14],
+    [6,15],
+    [7,8],
+    [7,9],
+    [7,10],
+    [7,11]
+  ],
+  "edge_labels": [
+    null, null, null, null, null, null, null, null,
+    null, null, null, null, null, null, null, null,
+    null, null, null, null
+  ],
+  "crossings_before": 7,
+  "crossings_after": 4,
+  "optimal": true
+}

@@ -1,0 +1,17 @@
+# Numeric stop codes, spaces and Unicode names need quotes.
+direction lr
+title "Interchange & onward trains"
+# Fictional stops and timings.
+node "01" "Tram 01"
+node "02" "Tram 02"
+node "Central station" "Central station\nPlatform 4"
+node "Brückenfeld"
+node "Belle-Rivière"
+node "St. Orin"
+node "Brückenfeld North"
+
+"01" -> "Central station" "Every 8 min"
+"02" -> "Central station" "Every 10 min"
+"Central station" -> "Brückenfeld" "Walk < 5 min"
+"Brückenfeld" -> "Belle-Rivière"
+"Brückenfeld" -> "Brückenfeld North" -> "St. Orin"

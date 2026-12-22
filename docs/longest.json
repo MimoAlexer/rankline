@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "title": "Preparing the exhibition",
+  "direction": "tb",
+  "canvas": {"width": 506, "height": 975},
+  "selection": {"mode": "longest", "original_nodes": 12, "original_edges": 17, "component_hops": 5, "longest_paths": "4"},
+  "overview": {
+    "nodes": [
+      {"id": "brief", "label": "Project brief"},
+      {"id": "budget", "label": "Budget"},
+      {"id": "design", "label": "Gallery design"},
+      {"id": "install", "label": "Installation"},
+      {"id": "labels", "label": "Wall text"},
+      {"id": "lighting", "label": "Lighting"},
+      {"id": "loans", "label": "Loan agreements"},
+      {"id": "open", "label": "Opening"},
+      {"id": "review", "label": "Review"}
+    ],
+    "components": [
+      [0],
+      [1],
+      [2,8],
+      [3],
+      [4],
+      [5],
+      [6],
+      [7]
+    ],
+    "edges": [
+      {"from": 0, "to": 1, "label": null, "path": 0},
+      {"from": 0, "to": 6, "label": null, "path": 1},
+      {"from": 1, "to": 2, "label": null, "path": 2},
+      {"from": 1, "to": 8, "label": null, "path": 2},
+      {"from": 2, "to": 5, "label": null, "path": 4},
+      {"from": 2, "to": 8, "label": "Draft", "path": null},
+      {"from": 3, "to": 7, "label": null, "path": 5},
+      {"from": 4, "to": 3, "label": null, "path": 6},
+      {"from": 5, "to": 3, "label": null, "path": 7},
+      {"from": 6, "to": 2, "label": null, "path": 8},
+      {"from": 8, "to": 2, "label": "Revisions", "path": null},
+      {"from": 8, "to": 4, "label": null, "path": 3}
+    ]
+  },
+  "nodes": [
+    {"id": "brief", "label": "Project brief", "bounds": [182,103,162,52]},
+    {"id": "budget", "label": "Budget", "bounds": [112,241,112,52]},
+    {"id": "design", "label": "Cycle (2 nodes)\nGallery design\nReview", "bounds": [174,425,180,92]},
+    {"id": "install", "label": "Installation", "bounds": [190,741,152,52]},
+    {"id": "labels", "label": "Wall text", "bounds": [120,603,126,52]},
+    {"id": "lighting", "label": "Lighting", "bounds": [290,603,116,52]},
+    {"id": "loans", "label": "Loan agreements", "bounds": [268,241,180,52]},
+    {"id": "open", "label": "Opening", "bounds": [211,879,112,52]}
+  ],
+  "components": [
+    [0],
+    [1],
+    [2],
+    [3],
+    [4],
+    [5],
+    [6],
+    [7]
+  ],
+  "layers": [
+    [0],
+    [1,6],
+    [2],
+    [4,5],
+    [3],
+    [7]
+  ],
+  "paths": [
+    [0,1],
+    [0,6],
+    [1,2],
+    [2,4],
+    [2,5],
+    [3,7],
+    [4,3],
+    [5,3],
+    [6,2]
+  ],
+  "edge_labels": [
+    null, null,
+    {"text": "2 links", "bounds": [170,346,74,26]}, null, null, null, null, null,
+    null
+  ],
+  "crossings_before": 0,
+  "crossings_after": 0,
+  "optimal": true
+}

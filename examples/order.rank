@@ -1,0 +1,12 @@
+title "Order processing"
+node request "Request"
+node check "Validate"
+node reserve "Reserve"
+node paid "Payment"
+node pack "Pack"
+node cancel "Cancel"
+node ship "Dispatch"
+request -> check -> reserve -> paid -> pack -> ship
+check -> cancel
+reserve -> cancel
+paid -> reserve

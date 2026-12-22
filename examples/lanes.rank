@@ -1,0 +1,12 @@
+title "Parcel routing"
+node s "Check in"
+node a "West chute"
+node b "Center chute"
+node c "East chute"
+node x "Bay 1"
+node y "Bay 2"
+node z "Bay 3"
+
+s -> a -> x
+s -> b -> y
+s -> c -> z

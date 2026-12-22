@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "title": "Express and connecting lines",
+  "direction": "lr",
+  "canvas": {"width": 708, "height": 342},
+  "selection": {"mode": "route", "start": "start", "original_nodes": 4, "original_edges": 5, "target": "end", "cost_model": "edge_labels", "min_hops": 1, "max_hops": 2, "distance": 18, "shortest_paths": "3"},
+  "route_analysis": {"query_nodes": 4, "query_edges": 5, "required_nodes": ["start", "end"], "required_edges": [], "branch_nodes": ["start"], "visible_nodes": [1, 2], "visible_paths": [], "link_disjoint": {"count": 3, "paths": [["start", "bus", "end"], ["start", "end"], ["start", "tram", "end"]], "cut": [{"from": "start", "to": "bus"}, {"from": "start", "to": "end"}, {"from": "start", "to": "tram"}]}, "node_disjoint": {"count": 3, "paths": [["start", "bus", "end"], ["start", "end"], ["start", "tram", "end"]], "cut_nodes": ["bus", "tram"], "direct_link": true}},
+  "nodes": [
+    {"id": "bus", "label": "Bus", "bounds": [298,133,112,52]},
+    {"id": "end", "label": "Airport", "bounds": [552,214,112,52]},
+    {"id": "start", "label": "Central", "bounds": [44,214,112,52]},
+    {"id": "tram", "label": "Tram", "bounds": [298,229,112,52]}
+  ],
+  "components": [
+    [0],
+    [1],
+    [2],
+    [3]
+  ],
+  "layers": [
+    [2],
+    [0,3,4],
+    [1]
+  ],
+  "paths": [
+    [0,1],
+    [2,0],
+    [2,4,1],
+    [2,3],
+    [3,1]
+  ],
+  "edge_labels": [
+    {"text": "8", "bounds": [463,180,36,26]},
+    {"text": "10", "bounds": [209,180,36,26]},
+    {"text": "18", "bounds": [209,271,36,26]},
+    {"text": "6", "bounds": [209,229,36,26]},
+    {"text": "12", "bounds": [463,234,36,26]}
+  ],
+  "crossings_before": 0,
+  "crossings_after": 0,
+  "optimal": true
+}

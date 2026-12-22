@@ -1,0 +1,16 @@
+# The afternoon programme omits the sound rehearsal.
+title "Afternoon matinee"
+direction lr
+
+node brief "Brief"
+node drafts "Drafts"
+node captions "Captions"
+node proofs "Proofs"
+node site "Venue"
+node crew "Stage crew"
+node opening "Doors open"
+node screen "Screen"
+
+brief -> drafts -> captions -> proofs -> opening
+site -> crew -> opening
+site -> screen -> opening

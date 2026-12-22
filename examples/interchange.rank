@@ -1,0 +1,13 @@
+# Four four-link choices through a shared transfer. Links carry unit costs.
+title "One interchange · four routes"
+direction lr
+node start "Central"
+node north "North line"
+node south "South line"
+node hub "Interchange"
+node river "Riverside"
+node hill "Hill line"
+node end "Airport"
+
+start -> north -> hub -> river -> end
+start -> south -> hub -> hill -> end

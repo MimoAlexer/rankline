@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "title": "Package dependencies",
+  "direction": "tb",
+  "canvas": {"width": 606, "height": 819},
+  "reduction": {
+    "input_edges": 15,
+    "keep_labeled": false,
+    "retained_labeled": 0,
+    "removed": [
+      {"from": 0, "to": 4, "via_component": 5, "label": null},
+      {"from": 1, "to": 4, "via_component": 5, "label": null},
+      {"from": 2, "to": 6, "via_component": 0, "label": null},
+      {"from": 5, "to": 0, "via_component": 2, "label": null},
+      {"from": 5, "to": 3, "via_component": 2, "label": null},
+      {"from": 5, "to": 4, "via_component": 2, "label": "Trace ID"},
+      {"from": 5, "to": 6, "via_component": 2, "label": null}
+    ]
+  },
+  "nodes": [
+    {"id": "client", "label": "Client library", "bounds": [74,413,170,52]},
+    {"id": "mock", "label": "Test double", "bounds": [426,413,144,52]},
+    {"id": "model", "label": "Data model", "bounds": [261,241,134,52]},
+    {"id": "server", "label": "Service", "bounds": [270,413,112,52]},
+    {"id": "ship", "label": "Release", "bounds": [352,723,112,52]},
+    {"id": "spec", "label": "API schema", "bounds": [261,103,134,52]},
+    {"id": "suite", "label": "Integration tests", "bounds": [311,585,198,52]}
+  ],
+  "components": [
+    [0,3],
+    [1],
+    [2],
+    [4],
+    [5],
+    [6]
+  ],
+  "layers": [
+    [5],
+    [2],
+    [0,3,1],
+    [6],
+    [4]
+  ],
+  "paths": [
+    [0,3],
+    [1,6],
+    [2,0],
+    [2,1],
+    [3,0],
+    [3,6],
+    [5,2],
+    [6,4]
+  ],
+  "edge_labels": [
+    null, null, null, null, null, null, null, null
+  ],
+  "crossings_before": 0,
+  "crossings_after": 0,
+  "optimal": true
+}

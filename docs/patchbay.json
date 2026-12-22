@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "title": "Audio patch bay",
+  "direction": "lr",
+  "canvas": {"width": 420, "height": 605},
+  "search": {"budget": 345600, "reserved": 345600, "work": 345600, "exact_runs": 1, "parts": 0, "proof": "global"},
+  "nodes": [
+    {"id": "a", "label": "Drums", "bounds": [44,421,112,52]},
+    {"id": "b", "label": "Guitar", "bounds": [44,229,112,52]},
+    {"id": "c", "label": "Bass", "bounds": [44,325,112,52]},
+    {"id": "d", "label": "Voice", "bounds": [44,133,112,52]},
+    {"id": "e", "label": "Keys", "bounds": [44,517,112,52]},
+    {"id": "k", "label": "Monitor 1", "bounds": [242,133,134,52]},
+    {"id": "l", "label": "Monitor 2", "bounds": [242,325,134,52]},
+    {"id": "m", "label": "Recording", "bounds": [242,229,134,52]},
+    {"id": "n", "label": "House mix", "bounds": [242,421,134,52]},
+    {"id": "o", "label": "Livestream", "bounds": [242,517,134,52]}
+  ],
+  "components": [
+    [0],
+    [1],
+    [2],
+    [3],
+    [4],
+    [5],
+    [6],
+    [7],
+    [8],
+    [9]
+  ],
+  "layers": [
+    [3,1,2,0,4],
+    [5,7,6,8,9]
+  ],
+  "paths": [
+    [0,7],
+    [0,8],
+    [0,9],
+    [1,5],
+    [1,6],
+    [1,7],
+    [2,6],
+    [2,7],
+    [2,8],
+    [2,9],
+    [3,5],
+    [3,7],
+    [4,6],
+    [4,9]
+  ],
+  "edge_labels": [
+    null, null, null, null, null, null, null, null,
+    null, null, null, null, null, null
+  ],
+  "crossings_before": 36,
+  "crossings_after": 11,
+  "optimal": true
+}

@@ -1,0 +1,21 @@
+# The second show drops Drums and Channel 2, adds a flute and a sixth
+# channel, and routes Cello through an effects box before Channel 3.
+title "Second show"
+direction lr
+node a "Piano"
+node b "Guitar"
+node c "Cello"
+node e "Voice"
+node f "Flute"
+node u "Channel 1"
+node w "Channel 3"
+node x "Channel 4"
+node y "Channel 5"
+node z "Channel 6"
+node fx "Reverb"
+
+a -> y
+b -> x
+c -> fx -> w
+e -> u
+f -> z

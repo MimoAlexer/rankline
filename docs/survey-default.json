@@ -1,0 +1,117 @@
+{
+  "schema": 1,
+  "title": "River survey field day",
+  "packing": {"columns": 1, "rows": 3, "automatic": true, "gap": 24, "header": 59, "minimum_width": 482},
+  "canvas": {"width": 1660, "height": 785},
+  "viewport": {"width": 1600, "height": 1200, "scale": [80, 83]},
+  "crossings_before": 0,
+  "crossings_after": 0,
+  "optimal": true,
+  "tiles": [
+    {
+      "offset": [24, 83],
+      "layout": {
+        "schema": 1,
+        "title": "",
+        "direction": "lr",
+        "canvas": {"width": 1612, "height": 210},
+        "nodes": [
+          {"id": "a1", "label": "Mark the upstream and downstream survey limits", "bounds": [44,88,342,72]},
+          {"id": "a2", "label": "Assign observers to the marked sections", "bounds": [638,88,324,72]},
+          {"id": "a3", "label": "Record the first sightings by species", "bounds": [1254,88,314,72]}
+        ],
+        "components": [
+          [0],
+          [1],
+          [2]
+        ],
+        "layers": [
+          [0],
+          [1],
+          [2]
+        ],
+        "paths": [
+          [0,1],
+          [1,2]
+        ],
+        "edge_labels": [
+          {"text": "Transects mapped", "bounds": [439,111,146,26]},
+          {"text": "Observers in position", "bounds": [1015,111,186,26]}
+        ],
+        "crossings_before": 0,
+        "crossings_after": 0,
+        "optimal": true
+      }
+    },
+    {
+      "offset": [63, 317],
+      "layout": {
+        "schema": 1,
+        "title": "",
+        "direction": "lr",
+        "canvas": {"width": 1534, "height": 210},
+        "nodes": [
+          {"id": "b1", "label": "Label the bottles with the sampling locations", "bounds": [44,88,288,72]},
+          {"id": "b2", "label": "Collect a water sample from each location", "bounds": [568,88,342,72]},
+          {"id": "b3", "label": "Place sealed samples in the insulated box", "bounds": [1194,88,296,72]}
+        ],
+        "components": [
+          [0],
+          [1],
+          [2]
+        ],
+        "layers": [
+          [0],
+          [1],
+          [2]
+        ],
+        "paths": [
+          [0,1],
+          [1,2]
+        ],
+        "edge_labels": [
+          {"text": "Labels checked", "bounds": [385,111,130,26]},
+          {"text": "Sample time recorded", "bounds": [963,111,178,26]}
+        ],
+        "crossings_before": 0,
+        "crossings_after": 0,
+        "optimal": true
+      }
+    },
+    {
+      "offset": [48, 551],
+      "layout": {
+        "schema": 1,
+        "title": "",
+        "direction": "lr",
+        "canvas": {"width": 1564, "height": 210},
+        "nodes": [
+          {"id": "c1", "label": "Find the fixed camera positions on the bank", "bounds": [44,88,332,72]},
+          {"id": "c2", "label": "Photograph the full width of the river", "bounds": [596,88,342,72]},
+          {"id": "c3", "label": "Save the photographs with the field notes", "bounds": [1206,88,314,72]}
+        ],
+        "components": [
+          [0],
+          [1],
+          [2]
+        ],
+        "layers": [
+          [0],
+          [1],
+          [2]
+        ],
+        "paths": [
+          [0,1],
+          [1,2]
+        ],
+        "edge_labels": [
+          {"text": "Camera level", "bounds": [429,111,114,26]},
+          {"text": "Coverage confirmed", "bounds": [991,111,162,26]}
+        ],
+        "crossings_before": 0,
+        "crossings_after": 0,
+        "optimal": true
+      }
+    }
+  ]
+}

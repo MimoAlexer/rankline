@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "title": "Concert logistics",
+  "direction": "lr",
+  "canvas": {"width": 1228, "height": 377},
+  "geometry": {
+    "title_lines": ["Concert logistics"],
+    "node_lines": [
+      ["Confirm rehearsal ", "room availability"],
+      ["Check the ", "backstage ", "equipment inventory"],
+      ["Arrange transport ", "for fragile ", "instruments"],
+      ["Open rehearsal to ", "visiting musicians"]
+    ],
+    "panels": [],
+    "edges": [
+      {"kind": "forward", "from_port": [250,169], "to_port": [518,223], "d": "M250 169 H262 C282 169 282 196 303 196 H465 C485 196 485 223 506 223 H516", "label_lines": ["Access confirmed"]},
+      {"kind": "forward", "from_port": [734,232], "to_port": [978,232], "d": "M734 232 H746 C766 232 766 232 787 232 H925 C945 232 945 232 966 232 H976", "label_lines": ["Equipment ready"]},
+      {"kind": "forward", "from_port": [250,295], "to_port": [518,241], "d": "M250 295 H262 C282 295 282 268 303 268 H465 C485 268 485 241 506 241 H516", "label_lines": ["Delivery recorded ", "and signed"]}
+    ]
+  },
+  "nodes": [
+    {"id": "book", "label": "Confirm rehearsal room availability", "bounds": [44,133,206,72]},
+    {"id": "check", "label": "Check the backstage equipment inventory", "bounds": [518,186,216,92]},
+    {"id": "pack", "label": "Arrange transport for fragile instruments", "bounds": [44,249,206,92]},
+    {"id": "start", "label": "Open rehearsal to visiting musicians", "bounds": [978,196,206,72]}
+  ],
+  "components": [
+    [0],
+    [1],
+    [2],
+    [3]
+  ],
+  "layers": [
+    [0,2],
+    [1],
+    [3]
+  ],
+  "paths": [
+    [0,1],
+    [1,3],
+    [2,1]
+  ],
+  "edge_labels": [
+    {"text": "Access confirmed", "bounds": [311,183,146,26]},
+    {"text": "Equipment ready", "bounds": [787,219,138,26]},
+    {"text": "Delivery recorded and signed", "bounds": [303,247,162,42]}
+  ],
+  "crossings_before": 0,
+  "crossings_after": 0,
+  "optimal": true
+}

@@ -1,0 +1,18 @@
+title "Invoice review"
+node inbox "Receive invoice"
+node audit "Check amount"
+node pay "Schedule payment"
+node hold "Hold"
+node revise "Revise"
+node sign "Sign off"
+node archive "File receipt"
+
+inbox -> audit
+audit -> pay "Under €500"
+audit -> sign "€500 or more"
+sign -> revise "Needs changes"
+revise -> sign "Resubmit"
+sign -> pay "Approved"
+audit -> hold "Missing PO"
+hold -> hold "Await reply"
+pay -> archive "Paid"

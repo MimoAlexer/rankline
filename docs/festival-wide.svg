@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc" font-family="DejaVu Sans Mono, monospace">
+<title id="title">Festival setup</title>
+<desc id="desc">20 nodes and 14 directed edges in 2 layers. Orange arcs connect nodes within a cycle.</desc>
+<defs>
+  <marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#506d7b"/></marker>
+  <marker id="return" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#b75328"/></marker>
+</defs>
+<rect width="1280" height="720" fill="#f8faf9"/>
+<svg width="1280" height="720" viewBox="0 0 1852 337" preserveAspectRatio="xMidYMid meet">
+<g font-family="DejaVu Sans, sans-serif" fill="#193242" font-size="24" font-weight="bold" xml:space="preserve">
+  <text x="32" y="47">Festival setup</text>
+</g>
+<path d="M32 68 H1820" stroke="#ccd9d7"/>
+<g aria-hidden="true" font-size="12" fill="#5c7876" text-anchor="end">
+  <text x="47" y="133">01</text>
+  <text x="47" y="271">02</text>
+</g>
+<g fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <path class="edge" data-from="audio_a" data-to="audio_d" stroke="#506d7b" marker-end="url(#arrow)" d="M132 155 V167 C132 198 151 198 151 229 V239"/>
+  <path class="edge" data-from="audio_b" data-to="audio_c" stroke="#506d7b" marker-end="url(#arrow)" d="M309 155 V167 C309 198 347 198 347 229 V239"/>
+  <path class="edge" data-from="audio_b" data-to="audio_d" stroke="#506d7b" marker-end="url(#arrow)" d="M285 155 V167 C285 198 177 198 177 229 V239"/>
+  <path class="edge" data-from="badge_a" data-to="badge_c" stroke="#506d7b" marker-end="url(#arrow)" d="M471 155 V167 C471 198 532 198 532 229 V239"/>
+  <path class="edge" data-from="badge_b" data-to="badge_c" stroke="#506d7b" marker-end="url(#arrow)" d="M654 155 V167 C654 198 558 198 558 229 V239"/>
+  <path class="edge" data-from="crew_a" data-to="crew_b" stroke="#506d7b" marker-end="url(#arrow)" d="M835 155 V167 C835 198 719 198 719 229 V239"/>
+  <path class="edge" data-from="crew_a" data-to="crew_c" stroke="#506d7b" marker-end="url(#arrow)" d="M867 155 V167 C867 198 884 198 884 229 V239"/>
+  <path class="edge" data-from="food_a" data-to="food_d" stroke="#506d7b" marker-end="url(#arrow)" d="M1043 155 V167 C1043 198 1040 198 1040 229 V239"/>
+  <path class="edge" data-from="food_b" data-to="food_c" stroke="#506d7b" marker-end="url(#arrow)" d="M1229 155 V167 C1229 198 1231 198 1231 229 V239"/>
+  <path class="edge" data-from="food_b" data-to="food_d" stroke="#506d7b" marker-end="url(#arrow)" d="M1205 155 V167 C1205 198 1066 198 1066 229 V239"/>
+  <path class="edge" data-from="lights_a" data-to="lights_c" stroke="#506d7b" marker-end="url(#arrow)" d="M1391 155 V167 C1391 198 1396 198 1396 229 V239"/>
+  <path class="edge" data-from="lights_b" data-to="lights_c" stroke="#506d7b" marker-end="url(#arrow)" d="M1565 155 V167 C1565 198 1422 198 1422 229 V239"/>
+  <path class="edge" data-from="shuttle_a" data-to="shuttle_b" stroke="#506d7b" marker-end="url(#arrow)" d="M1730 155 V167 C1730 198 1583 198 1583 229 V239"/>
+  <path class="edge" data-from="shuttle_a" data-to="shuttle_c" stroke="#506d7b" marker-end="url(#arrow)" d="M1758 155 V167 C1758 198 1753 198 1753 229 V239"/>
+</g>
+<g class="node" data-id="audio_a" text-anchor="middle" fill="#ffffff" font-size="14">
+  <title>Monitors</title>
+  <rect x="74" y="103" width="116" height="52" rx="9" fill="#105e61" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="132" y="134">Monitors</text>
+</g>
+<g class="node" data-id="audio_b" text-anchor="middle" fill="#ffffff" font-size="14">
+  <title>Mic check</title>
+  <rect x="234" y="103" width="126" height="52" rx="9" fill="#105e61" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="297" y="134">Mic check</text>
+</g>
+<g class="node" data-id="audio_c" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Backup feed</title>
+  <rect x="275" y="241" width="144" height="52" rx="9" fill="#dcf3ea" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="347" y="272">Backup feed</text>
+</g>
+<g class="node" data-id="audio_d" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Sound desk</title>
+  <rect x="97" y="241" width="134" height="52" rx="9" fill="#dcf3ea" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="164" y="272">Sound desk</text>
+</g>
+<g class="node" data-id="badge_a" text-anchor="middle" fill="#ffffff" font-size="14">
+  <title>Guest list</title>
+  <rect x="404" y="103" width="134" height="52" rx="9" fill="#105e61" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="471" y="134">Guest list</text>
+</g>
+<g class="node" data-id="badge_b" text-anchor="middle" fill="#ffffff" font-size="14">
+  <title>Ticket scan</title>
+  <rect x="582" y="103" width="144" height="52" rx="9" fill="#105e61" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="654" y="134">Ticket scan</text>
+</g>
+<g class="node" data-id="badge_c" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Wristbands</title>
+  <rect x="478" y="241" width="134" height="52" rx="9" fill="#dcf3ea" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="545" y="272">Wristbands</text>
+</g>
+<g class="node" data-id="crew_a" text-anchor="middle" fill="#ffffff" font-size="14">
+  <title>Crew check-in</title>
+  <rect x="770" y="103" width="162" height="52" rx="9" fill="#105e61" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="851" y="134">Crew check-in</text>
+</g>
+<g class="node" data-id="crew_b" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Radio kit</title>
+  <rect x="656" y="241" width="126" height="52" rx="9" fill="#dcf3ea" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="719" y="272">Radio kit</text>
+</g>
+<g class="node" data-id="crew_c" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Briefing</title>
+  <rect x="826" y="241" width="116" height="52" rx="9" fill="#dcf3ea" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="884" y="272">Briefing</text>
+</g>
+<g class="node" data-id="food_a" text-anchor="middle" fill="#ffffff" font-size="14">
+  <title>Cold store</title>
+  <rect x="976" y="103" width="134" height="52" rx="9" fill="#105e61" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="1043" y="134">Cold store</text>
+</g>
+<g class="node" data-id="food_b" text-anchor="middle" fill="#ffffff" font-size="14">
+  <title>Hot meals</title>
+  <rect x="1154" y="103" width="126" height="52" rx="9" fill="#105e61" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="1217" y="134">Hot meals</text>
+</g>
+<g class="node" data-id="food_c" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Staff tent</title>
+  <rect x="1164" y="241" width="134" height="52" rx="9" fill="#dcf3ea" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="1231" y="272">Staff tent</text>
+</g>
+<g class="node" data-id="food_d" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Guest tent</title>
+  <rect x="986" y="241" width="134" height="52" rx="9" fill="#dcf3ea" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="1053" y="272">Guest tent</text>
+</g>
+<g class="node" data-id="lights_a" text-anchor="middle" fill="#ffffff" font-size="14">
+  <title>Power test</title>
+  <rect x="1324" y="103" width="134" height="52" rx="9" fill="#105e61" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="1391" y="134">Power test</text>
+</g>
+<g class="node" data-id="lights_b" text-anchor="middle" fill="#ffffff" font-size="14">
+  <title>Rig check</title>
+  <rect x="1502" y="103" width="126" height="52" rx="9" fill="#105e61" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="1565" y="134">Rig check</text>
+</g>
+<g class="node" data-id="lights_c" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Light cues</title>
+  <rect x="1342" y="241" width="134" height="52" rx="9" fill="#dcf3ea" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="1409" y="272">Light cues</text>
+</g>
+<g class="node" data-id="shuttle_a" text-anchor="middle" fill="#ffffff" font-size="14">
+  <title>Parking lot</title>
+  <rect x="1672" y="103" width="144" height="52" rx="9" fill="#105e61" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="1744" y="134">Parking lot</text>
+</g>
+<g class="node" data-id="shuttle_b" text-anchor="middle" fill="#193242" font-size="14">
+  <title>East gate</title>
+  <rect x="1520" y="241" width="126" height="52" rx="9" fill="#dcf3ea" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="1583" y="272">East gate</text>
+</g>
+<g class="node" data-id="shuttle_c" text-anchor="middle" fill="#193242" font-size="14">
+  <title>West gate</title>
+  <rect x="1690" y="241" width="126" height="52" rx="9" fill="#dcf3ea" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="1753" y="272">West gate</text>
+</g>
+</svg>
+</svg>

@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1450" height="317" viewBox="0 0 1450 317" role="img" aria-labelledby="title desc" font-family="DejaVu Sans Mono, monospace">
+<title id="title">Interchange &amp; onward trains</title>
+<desc id="desc">7 nodes and 6 directed edges in 5 layers. Orange arcs connect nodes within a cycle.</desc>
+<defs>
+  <marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#506d7b"/></marker>
+  <marker id="return" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#b75328"/></marker>
+</defs>
+<rect width="1450" height="317" fill="#f8faf9"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#193242" font-size="24" font-weight="bold" xml:space="preserve">
+  <text x="32" y="47">Interchange &amp; onward trains</text>
+</g>
+<path d="M32 68 H1418" stroke="#ccd9d7"/>
+<g aria-hidden="true" font-size="12" fill="#5c7876" text-anchor="end">
+  <text x="100" y="110" text-anchor="middle">01</text>
+  <text x="466" y="110" text-anchor="middle">02</text>
+  <text x="848" y="110" text-anchor="middle">03</text>
+  <text x="1105" y="110" text-anchor="middle">04</text>
+  <text x="1348" y="110" text-anchor="middle">05</text>
+</g>
+<g fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <path class="edge" data-from="01" data-to="Central station" stroke="#506d7b" marker-end="url(#arrow)" d="M156 159 H168 C188 159 188 179 209 179 H323 C343 179 343 200 364 200 H374"/>
+  <path class="edge" data-from="02" data-to="Central station" stroke="#506d7b" marker-end="url(#arrow)" d="M156 255 H168 C188 255 188 234 209 234 H323 C343 234 343 214 364 214 H374"/>
+  <path class="edge" data-from="Brückenfeld" data-to="Belle-Rivière" stroke="#506d7b" marker-end="url(#arrow)" d="M920 201 H932 C963 201 963 159 994 159 H1004"/>
+  <path class="edge" data-from="Brückenfeld" data-to="Brückenfeld North" stroke="#506d7b" marker-end="url(#arrow)" d="M920 213 H932 C963 213 963 255 994 255 H1004"/>
+  <path class="edge" data-from="Brückenfeld North" data-to="St. Orin" stroke="#506d7b" marker-end="url(#arrow)" d="M1204 255 H1216 C1247 255 1247 255 1278 255 H1288"/>
+  <path class="edge" data-from="Central station" data-to="Brückenfeld" stroke="#506d7b" marker-end="url(#arrow)" d="M556 207 H568 C588 207 588 207 609 207 H723 C743 207 743 207 764 207 H774"/>
+</g>
+<g class="edge-label" data-from="01" data-to="Central station" text-anchor="middle" font-size="12" fill="#193242">
+  <title>Every 8 min</title>
+  <rect x="213" y="166" width="106" height="26" rx="6" stroke="#b9ced1" fill="#f1f6f6"/>
+  <text xml:space="preserve" x="266" y="183">Every 8 min</text>
+</g>
+<g class="edge-label" data-from="02" data-to="Central station" text-anchor="middle" font-size="12" fill="#193242">
+  <title>Every 10 min</title>
+  <rect x="209" y="221" width="114" height="26" rx="6" stroke="#b9ced1" fill="#f1f6f6"/>
+  <text xml:space="preserve" x="266" y="238">Every 10 min</text>
+</g>
+<g class="edge-label" data-from="Central station" data-to="Brückenfeld" text-anchor="middle" font-size="12" fill="#193242">
+  <title>Walk &lt; 5 min</title>
+  <rect x="609" y="194" width="114" height="26" rx="6" stroke="#b9ced1" fill="#f1f6f6"/>
+  <text xml:space="preserve" x="666" y="211">Walk &lt; 5 min</text>
+</g>
+<g class="node" data-id="01" text-anchor="middle" fill="#ffffff" font-size="14">
+  <title>Tram 01</title>
+  <rect x="44" y="133" width="112" height="52" rx="9" fill="#105e61" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="100" y="164">Tram 01</text>
+</g>
+<g class="node" data-id="02" text-anchor="middle" fill="#ffffff" font-size="14">
+  <title>Tram 02</title>
+  <rect x="44" y="229" width="112" height="52" rx="9" fill="#105e61" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="100" y="260">Tram 02</text>
+</g>
+<g class="node" data-id="Belle-Rivière" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Belle-Rivière</title>
+  <rect x="1006" y="133" width="198" height="52" rx="9" fill="#dcf3ea" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="1105" y="164">Belle-Rivière</text>
+</g>
+<g class="node" data-id="Brückenfeld" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Brückenfeld</title>
+  <rect x="776" y="181" width="144" height="52" rx="9" fill="#ffffff" stroke="#758d98" stroke-width="1.4"/>
+  <text xml:space="preserve" x="848" y="212">Brückenfeld</text>
+</g>
+<g class="node" data-id="Brückenfeld North" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Brückenfeld North</title>
+  <rect x="1006" y="229" width="198" height="52" rx="9" fill="#ffffff" stroke="#758d98" stroke-width="1.4"/>
+  <text xml:space="preserve" x="1105" y="260">Brückenfeld North</text>
+</g>
+<g class="node" data-id="Central station" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Central station
+Platform 4</title>
+  <rect x="376" y="171" width="180" height="72" rx="9" fill="#ffffff" stroke="#758d98" stroke-width="1.4"/>
+  <text xml:space="preserve" x="466" y="202">Central station</text>
+  <text xml:space="preserve" x="466" y="222">Platform 4</text>
+</g>
+<g class="node" data-id="St. Orin" text-anchor="middle" fill="#193242" font-size="14">
+  <title>St. Orin</title>
+  <rect x="1290" y="229" width="116" height="52" rx="9" fill="#dcf3ea" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="1348" y="260">St. Orin</text>
+</g>
+</svg>

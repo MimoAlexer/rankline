@@ -1,0 +1,19 @@
+# Four minimum-time options share one crossing. A slower tunnel avoids it.
+title "Harbor crossing · minutes"
+direction lr
+node start "City hall"
+node shuttle "Shuttle"
+node walk "River walk"
+node west "West pier"
+node east "East pier"
+node bike "Bike"
+node tram "Tram"
+node gallery "Gallery"
+node tunnel "Tunnel"
+
+start -> shuttle "6" -> west "4"
+start -> walk "7" -> west "3"
+west -> east "12"
+east -> bike "4" -> gallery "6"
+east -> tram "3" -> gallery "7"
+start -> tunnel "20" -> gallery "20"

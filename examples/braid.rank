@@ -1,0 +1,18 @@
+# Five matched pairs. Initial alphabetical order inverts all ten pairs.
+title "Instrument routing"
+node a "Piano"
+node b "Guitar"
+node c "Cello"
+node d "Drums"
+node e "Voice"
+node u "Channel 1"
+node v "Channel 2"
+node w "Channel 3"
+node x "Channel 4"
+node y "Channel 5"
+
+a -> y
+b -> x
+c -> w
+d -> v
+e -> u

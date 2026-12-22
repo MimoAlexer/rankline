@@ -1,0 +1,4 @@
+# Keep the channel strip in numerical order. Only the first two instruments
+# have a fixed relative position on stage.
+u < v < w < x < y
+a < b   # Piano before Guitar

@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "title": "Crossing the city",
+  "direction": "tb",
+  "canvas": {"width": 560, "height": 1117},
+  "selection": {"mode": "corridor", "start": "west", "original_nodes": 10, "original_edges": 14, "target": "gate", "detour": null, "distance": 3, "shortest_paths": "3"},
+  "highlight": {"nodes": [0, 2, 3, 4, 5, 6, 7, 8], "paths": [0, 1, 4, 5, 6, 7, 8, 9, 10, 11, 12]},
+  "nodes": [
+    {"id": "bridge", "label": "Bridge", "bounds": [170,711,112,52]},
+    {"id": "depot", "label": "Depot", "bounds": [270,137,112,52]},
+    {"id": "gate", "label": "East Gate", "bounds": [210,1021,126,52]},
+    {"id": "hill", "label": "Hill Park", "bounds": [74,355,126,52]},
+    {"id": "library", "label": "Library", "bounds": [282,539,112,52]},
+    {"id": "market", "label": "Market", "bounds": [308,711,112,52]},
+    {"id": "north", "label": "North End", "bounds": [250,355,126,52]},
+    {"id": "quay", "label": "Quay", "bounds": [162,883,112,52]},
+    {"id": "west", "label": "West Station", "bounds": [74,137,152,52]},
+    {"id": "woods", "label": "Woodland", "bounds": [408,137,116,52]}
+  ],
+  "components": [
+    [0,5],
+    [1,9],
+    [2],
+    [3],
+    [4],
+    [6],
+    [7],
+    [8]
+  ],
+  "layers": [
+    [8,1,9],
+    [3,13,6],
+    [10,14,4],
+    [11,0,5],
+    [7,12],
+    [2]
+  ],
+  "paths": [
+    [0,5],
+    [0,7],
+    [1,6],
+    [1,9],
+    [3,10,11,7],
+    [4,5],
+    [5,0],
+    [5,12,2],
+    [6,4],
+    [7,2],
+    [8,13,14,0],
+    [8,3],
+    [8,6],
+    [9,1]
+  ],
+  "edge_labels": [
+    null, null, null, null, null, null, null, null,
+    null, null,
+    {"text": "Tram 7", "bounds": [192,460,66,26]},
+    {"text": "Bus 2", "bounds": [104,276,58,26]}, null, null
+  ],
+  "crossings_before": 5,
+  "crossings_after": 0,
+  "optimal": true
+}

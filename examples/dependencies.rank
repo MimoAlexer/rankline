@@ -1,0 +1,23 @@
+# The client and service form a version negotiation loop.
+title "Package dependencies"
+node spec "API schema"
+node model "Data model"
+node client "Client library"
+node mock "Test double"
+node server "Service"
+node suite "Integration tests"
+node ship "Release"
+
+spec -> model -> client -> server
+model -> mock -> suite
+server -> client
+server -> suite -> ship
+
+# Shortcuts in the dependency manifest
+spec -> client
+spec -> server
+spec -> suite
+model -> suite
+client -> ship
+mock -> ship
+spec -> ship "Trace ID"

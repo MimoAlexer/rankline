@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="514" height="805" viewBox="0 0 514 805" role="img" aria-labelledby="title desc" font-family="DejaVu Sans Mono, monospace">
+<title id="title">Request processing</title>
+<desc id="desc">5 nodes and 6 directed edges in 4 layers. Summary boxes represent 3 cyclic groups.</desc>
+<defs>
+  <marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#506d7b"/></marker>
+  <marker id="return" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#b75328"/></marker>
+</defs>
+<rect width="514" height="805" fill="#f8faf9"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#193242" font-size="24" font-weight="bold" xml:space="preserve">
+  <text x="32" y="47">Request processing</text>
+</g>
+<path d="M32 68 H482" stroke="#ccd9d7"/>
+<g aria-hidden="true" font-size="12" fill="#5c7876" text-anchor="end">
+  <text x="47" y="133">01</text>
+  <text x="47" y="311">02</text>
+  <text x="47" y="545">03</text>
+  <text x="47" y="739">04</text>
+</g>
+<g fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <path class="edge" data-from="api" data-to="index" stroke="#506d7b" marker-end="url(#arrow)" d="M263 155 V167 C263 198 164 198 164 229 V239"/>
+  <path class="edge" data-from="api" data-to="queue" stroke="#506d7b" marker-end="url(#arrow)" d="M289 155 V167 C289 198 388 198 388 229 V239"/>
+  <path class="edge" data-from="index" data-to="store" stroke="#506d7b" marker-end="url(#arrow)" d="M164 373 V385 C164 405 210 405 210 426 V452 C210 472 257 472 257 493 V503"/>
+  <path class="edge" data-from="queue" data-to="send" stroke="#506d7b" marker-end="url(#arrow)" d="M406 373 V385 C406 405 389 405 389 426 V452 C389 472 373 472 373 493 V589 C373 609 352 609 352 630 V656 C352 676 331 676 331 697 V707"/>
+  <path class="edge" data-from="queue" data-to="store" stroke="#506d7b" marker-end="url(#arrow)" d="M370 373 V385 C370 405 328 405 328 426 V452 C328 472 287 472 287 493 V503"/>
+  <path class="edge" data-from="store" data-to="send" stroke="#506d7b" marker-end="url(#arrow)" d="M272 577 V589 C272 609 290 609 290 630 V656 C290 676 309 676 309 697 V707"/>
+</g>
+<g class="edge-label" data-from="index" data-to="store" text-anchor="middle" font-size="12" fill="#193242">
+  <title>2 links</title>
+  <rect x="173" y="426" width="74" height="26" rx="6" stroke="#b9ced1" fill="#f1f6f6"/>
+  <text xml:space="preserve" x="210" y="443">2 links</text>
+</g>
+<g class="edge-label" data-from="queue" data-to="store" text-anchor="middle" font-size="12" fill="#193242">
+  <title>Save</title>
+  <rect x="303" y="426" width="50" height="26" rx="6" stroke="#b9ced1" fill="#f1f6f6"/>
+  <text xml:space="preserve" x="328" y="443">Save</text>
+</g>
+<g class="edge-label" data-from="store" data-to="send" text-anchor="middle" font-size="12" fill="#193242">
+  <title>Ready</title>
+  <rect x="261" y="630" width="58" height="26" rx="6" stroke="#b9ced1" fill="#f1f6f6"/>
+  <text xml:space="preserve" x="290" y="647">Ready</text>
+</g>
+<g class="node" data-id="api" text-anchor="middle" fill="#ffffff" font-size="14">
+  <title>Public API</title>
+  <rect x="209" y="103" width="134" height="52" rx="9" fill="#105e61" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="276" y="134">Public API</text>
+</g>
+<g class="node" data-id="index" text-anchor="middle" data-members="3" fill="#8d391d" font-size="14">
+  <title>Cycle (3 nodes)
+Index
+Reader
+Search</title>
+  <rect x="74" y="241" width="180" height="132" rx="9" fill="#fff2e5" stroke="#e6b58f" stroke-width="1.4"/>
+  <text xml:space="preserve" x="164" y="282">Cycle (3 nodes)</text>
+  <text xml:space="preserve" x="164" y="302">Index</text>
+  <text xml:space="preserve" x="164" y="322">Reader</text>
+  <text xml:space="preserve" x="164" y="342">Search</text>
+</g>
+<g class="node" data-id="queue" text-anchor="middle" data-members="4" fill="#8d391d" font-size="14">
+  <title>Cycle (4 nodes)
+Work queue
+Retry timer
+Worker
++ 1 more</title>
+  <rect x="298" y="241" width="180" height="132" rx="9" fill="#fff2e5" stroke="#e6b58f" stroke-width="1.4"/>
+  <text xml:space="preserve" x="388" y="272">Cycle (4 nodes)</text>
+  <text xml:space="preserve" x="388" y="292">Work queue</text>
+  <text xml:space="preserve" x="388" y="312">Retry timer</text>
+  <text xml:space="preserve" x="388" y="332">Worker</text>
+  <text xml:space="preserve" x="388" y="352">+ 1 more</text>
+</g>
+<g class="node" data-id="send" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Delivery</title>
+  <rect x="262" y="709" width="116" height="52" rx="9" fill="#dcf3ea" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="320" y="740">Delivery</text>
+</g>
+<g class="node" data-id="store" text-anchor="middle" data-members="1" fill="#8d391d" font-size="14">
+  <title>Self-loop
+Object store</title>
+  <rect x="196" y="505" width="152" height="72" rx="9" fill="#fff2e5" stroke="#e6b58f" stroke-width="1.4"/>
+  <text xml:space="preserve" x="272" y="536">Self-loop</text>
+  <text xml:space="preserve" x="272" y="556">Object store</text>
+</g>
+</svg>

@@ -1,0 +1,13 @@
+# Air shipments bypass inspection and sorting.
+title "Overnight freight"
+direction lr
+node air "Air cargo"
+node dock "Truck dock"
+node scan "Scan"
+node sort "Sort"
+node west "West depot"
+node yard "Rail yard"
+
+air -> west "Express"
+dock -> scan -> sort -> west
+sort -> yard

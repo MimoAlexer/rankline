@@ -1,0 +1,15 @@
+kind,from,to,label,direction
+graph,,,Incident handoff,lr
+node,alert,,Receive alert,
+node,triage,,"Triage, verify",
+node,assign,,Assign owner,
+node,resolve,,Apply fix,
+node,close,,Close ticket,
+node,watch,,Monitor,
+edge,alert,triage,,
+edge,triage,assign,"Confirmed
+incident",
+edge,triage,watch,"Mark ""watch""",
+edge,assign,resolve,,
+edge,watch,close,Clear,
+edge,resolve,close,Resolved,

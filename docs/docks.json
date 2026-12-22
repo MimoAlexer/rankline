@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "title": "Dock assignments",
+  "direction": "lr",
+  "canvas": {"width": 420, "height": 509},
+  "precedence": [
+    [0,1],
+    [0,2],
+    [1,3],
+    [2,3],
+    [5,4],
+    [6,5],
+    [7,6]
+  ],
+  "initial_layers": [
+    [0,1,2,3],
+    [7,6,5,4]
+  ],
+  "search": {"budget": 0, "reserved": 0, "work": 0, "exact_runs": 0, "parts": 0, "proof": "lower_bound"},
+  "lower_bound": {"rectangles": 1, "fixed_pairs": 0, "overlap": 0, "order_pairs": 5, "order_overlap": 1, "order_bonus": 4, "total": 5, "gap": 0, "boundaries": [
+    {"rectangles": 1, "fixed_pairs": 0, "overlap": 0, "order_pairs": 5, "order_overlap": 1, "order_bonus": 4, "total": 5}
+  ]},
+  "crossing_details": {
+    "boundaries": [
+      {"before": 6, "after": 5, "example": [0,3]}
+    ],
+    "edges": [
+      {"before": 3, "after": 3},
+      {"before": 0, "after": 0},
+      {"before": 3, "after": 2},
+      {"before": 3, "after": 2},
+      {"before": 0, "after": 0},
+      {"before": 3, "after": 3}
+    ]
+  },
+  "nodes": [
+    {"id": "a", "label": "North gate", "bounds": [44,133,134,52]},
+    {"id": "b", "label": "Pallets", "bounds": [44,325,134,52]},
+    {"id": "c", "label": "Parcels", "bounds": [44,229,134,52]},
+    {"id": "d", "label": "South gate", "bounds": [44,421,134,52]},
+    {"id": "w", "label": "Dock 4", "bounds": [264,421,112,52]},
+    {"id": "x", "label": "Dock 3", "bounds": [264,325,112,52]},
+    {"id": "y", "label": "Dock 2", "bounds": [264,229,112,52]},
+    {"id": "z", "label": "Dock 1", "bounds": [264,133,112,52]}
+  ],
+  "components": [
+    [0],
+    [1],
+    [2],
+    [3],
+    [4],
+    [5],
+    [6],
+    [7]
+  ],
+  "layers": [
+    [0,2,1,3],
+    [7,6,5,4]
+  ],
+  "paths": [
+    [0,4],
+    [0,7],
+    [1,5],
+    [2,6],
+    [3,4],
+    [3,7]
+  ],
+  "edge_labels": [
+    null, null, null, null, null, null
+  ],
+  "crossings_before": 6,
+  "crossings_after": 5,
+  "optimal": true
+}

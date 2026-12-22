@@ -1,0 +1,21 @@
+title "Request processing"
+node api "Public API"
+node index "Index"
+node queue "Work queue"
+node read "Reader"
+node retry "Retry timer"
+node search "Search"
+node send "Delivery"
+node store "Object store"
+node worker "Worker"
+node write "Writer"
+
+api -> read -> search -> index -> read
+api -> write -> queue -> worker -> retry -> queue
+worker -> write
+search -> store "Fetch"
+index -> store "Lookup"
+write -> store "Save"
+store -> store "Refresh"
+worker -> send
+store -> send "Ready"

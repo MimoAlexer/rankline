@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "title": "Invoice review",
+  "direction": "tb",
+  "canvas": {"width": 792, "height": 1009},
+  "geometry": {
+    "title_lines": ["Invoice review"],
+    "node_lines": [
+      ["File receipt"],
+      ["Check amount"],
+      ["Hold"],
+      ["Receive invoice"],
+      ["Schedule payment"],
+      ["Revise"],
+      ["Sign off"]
+    ],
+    "panels": [
+      {"component": 2, "bounds": [62,473,296,136]},
+      {"component": 5, "bounds": [378,413,365,196]}
+    ],
+    "edges": [
+      {"kind": "forward", "from_port": [524,293], "to_port": [210,485], "d": "M524 293 V305 C524 325 367 325 367 346 V372 C367 392 210 392 210 413 V483", "label_lines": ["Missing PO"]},
+      {"kind": "forward", "from_port": [564,293], "to_port": [680,729], "d": "M564 293 V305 C564 325 695 325 695 346 V372 C695 392 756 392 756 413 V609 C756 629 718 629 718 650 V676 C718 696 680 696 680 717 V727", "label_lines": ["Under €500"]},
+      {"kind": "forward", "from_port": [544,293], "to_port": [673,485], "d": "M544 293 V305 C544 325 573 325 573 346 V372 C573 392 673 392 673 413 V483", "label_lines": ["€500 or more"]},
+      {"kind": "loop", "from_port": [142,537], "to_port": [278,537], "d": "M142 537 V572 Q142 582 152 582 H268 Q278 582 278 572 V539", "label_lines": ["Await reply"]},
+      {"kind": "forward", "from_port": [544,155], "to_port": [544,241], "d": "M544 155 V167 C544 198 544 198 544 229 V239", "label_lines": []},
+      {"kind": "forward", "from_port": [662,781], "to_port": [662,913], "d": "M662 781 V793 C662 813 662 813 662 834 V860 C662 880 662 880 662 901 V911", "label_lines": ["Paid"]},
+      {"kind": "feedback", "from_port": [483,485], "to_port": [635,485], "d": "M483 485 V450 Q483 440 493 440 H625 Q635 440 635 450 V483", "label_lines": ["Resubmit"]},
+      {"kind": "forward", "from_port": [673,537], "to_port": [644,729], "d": "M673 537 V609 C673 629 658 629 658 650 V676 C658 696 644 696 644 717 V727", "label_lines": ["Approved"]},
+      {"kind": "feedback", "from_port": [635,537], "to_port": [483,537], "d": "M635 537 V572 Q635 582 625 582 H493 Q483 582 483 572 V539", "label_lines": ["Needs changes"]}
+    ]
+  },
+  "nodes": [
+    {"id": "archive", "label": "File receipt", "bounds": [586,913,152,52]},
+    {"id": "audit", "label": "Check amount", "bounds": [468,241,152,52]},
+    {"id": "hold", "label": "Hold", "bounds": [74,485,272,52]},
+    {"id": "inbox", "label": "Receive invoice", "bounds": [454,103,180,52]},
+    {"id": "pay", "label": "Schedule payment", "bounds": [568,729,188,52]},
+    {"id": "revise", "label": "Revise", "bounds": [390,485,112,52]},
+    {"id": "sign", "label": "Sign off", "bounds": [615,485,116,52]}
+  ],
+  "components": [
+    [0],
+    [1],
+    [2],
+    [3],
+    [4],
+    [5,6]
+  ],
+  "layers": [
+    [3],
+    [1],
+    [2,5,6,7],
+    [4],
+    [0]
+  ],
+  "paths": [
+    [1,2],
+    [1,7,4],
+    [1,6],
+    [2,2],
+    [3,1],
+    [4,0],
+    [5,6],
+    [6,4],
+    [6,5]
+  ],
+  "edge_labels": [
+    {"text": "Missing PO", "bounds": [318,346,98,26]},
+    {"text": "Under €500", "bounds": [646,346,98,26]},
+    {"text": "€500 or more", "bounds": [516,346,114,26]},
+    {"text": "Await reply", "bounds": [157,569,106,26]}, null,
+    {"text": "Paid", "bounds": [637,834,50,26]},
+    {"text": "Resubmit", "bounds": [518,427,82,26]},
+    {"text": "Approved", "bounds": [617,650,82,26]},
+    {"text": "Needs changes", "bounds": [498,569,122,26]}
+  ],
+  "crossings_before": 0,
+  "crossings_after": 0,
+  "optimal": true
+}

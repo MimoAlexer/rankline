@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="573" height="701" viewBox="0 0 573 701" role="img" aria-labelledby="title desc" font-family="DejaVu Sans Mono, monospace">
+<title id="title">Two independent help desks</title>
+<desc id="desc">12 nodes and 10 directed edges in 2 layers. Orange arcs connect nodes within a cycle.</desc>
+<defs>
+  <marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#506d7b"/></marker>
+  <marker id="return" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#b75328"/></marker>
+</defs>
+<rect width="573" height="701" fill="#f8faf9"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#193242" font-size="24" font-weight="bold" xml:space="preserve">
+  <text x="32" y="47">Two independent help desks</text>
+</g>
+<path d="M32 68 H541" stroke="#ccd9d7"/>
+<g aria-hidden="true" font-size="12" fill="#5c7876" text-anchor="end">
+  <text x="153" y="110" text-anchor="middle">01</text>
+  <text x="428" y="110" text-anchor="middle">02</text>
+</g>
+<g fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <path class="edge" data-from="a0" data-to="a3" stroke="#506d7b" marker-end="url(#arrow)" d="M252 243 H264 C295 243 295 165 326 165 H336"/>
+  <path class="edge" data-from="a0" data-to="a4" stroke="#506d7b" marker-end="url(#arrow)" d="M252 267 H264 C295 267 295 345 326 345 H336"/>
+  <path class="edge" data-from="a0" data-to="a5" stroke="#506d7b" marker-end="url(#arrow)" d="M252 255 H264 C295 255 295 255 326 255 H336"/>
+  <path class="edge" data-from="a1" data-to="a4" stroke="#506d7b" marker-end="url(#arrow)" d="M252 351 H264 C295 351 295 357 326 357 H336"/>
+  <path class="edge" data-from="a2" data-to="a3" stroke="#506d7b" marker-end="url(#arrow)" d="M252 159 H264 C295 159 295 153 326 153 H336"/>
+  <path class="edge" data-from="b0" data-to="b3" stroke="#506d7b" marker-end="url(#arrow)" d="M252 531 H264 C295 531 295 453 326 453 H336"/>
+  <path class="edge" data-from="b0" data-to="b4" stroke="#506d7b" marker-end="url(#arrow)" d="M252 555 H264 C295 555 295 633 326 633 H336"/>
+  <path class="edge" data-from="b0" data-to="b5" stroke="#506d7b" marker-end="url(#arrow)" d="M252 543 H264 C295 543 295 543 326 543 H336"/>
+  <path class="edge" data-from="b1" data-to="b4" stroke="#506d7b" marker-end="url(#arrow)" d="M252 639 H264 C295 639 295 645 326 645 H336"/>
+  <path class="edge" data-from="b2" data-to="b3" stroke="#506d7b" marker-end="url(#arrow)" d="M252 447 H264 C295 447 295 441 326 441 H336"/>
+</g>
+<g class="node" data-id="a0" text-anchor="middle" fill="#ffffff" font-size="14">
+  <title>North switchboard</title>
+  <rect x="54" y="229" width="198" height="52" rx="9" fill="#105e61" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="153" y="260">North switchboard</text>
+</g>
+<g class="node" data-id="a1" text-anchor="middle" fill="#ffffff" font-size="14">
+  <title>North agents</title>
+  <rect x="54" y="325" width="198" height="52" rx="9" fill="#105e61" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="153" y="356">North agents</text>
+</g>
+<g class="node" data-id="a2" text-anchor="middle" fill="#ffffff" font-size="14">
+  <title>North finance</title>
+  <rect x="54" y="133" width="198" height="52" rx="9" fill="#105e61" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="153" y="164">North finance</text>
+</g>
+<g class="node" data-id="a3" text-anchor="middle" fill="#193242" font-size="14">
+  <title>North invoices</title>
+  <rect x="338" y="133" width="180" height="52" rx="9" fill="#dcf3ea" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="428" y="164">North invoices</text>
+</g>
+<g class="node" data-id="a4" text-anchor="middle" fill="#193242" font-size="14">
+  <title>North cases</title>
+  <rect x="338" y="325" width="180" height="52" rx="9" fill="#dcf3ea" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="428" y="356">North cases</text>
+</g>
+<g class="node" data-id="a5" text-anchor="middle" fill="#193242" font-size="14">
+  <title>North inquiries</title>
+  <rect x="338" y="229" width="180" height="52" rx="9" fill="#dcf3ea" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="428" y="260">North inquiries</text>
+</g>
+<g class="node" data-id="b0" text-anchor="middle" fill="#ffffff" font-size="14">
+  <title>South switchboard</title>
+  <rect x="54" y="517" width="198" height="52" rx="9" fill="#105e61" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="153" y="548">South switchboard</text>
+</g>
+<g class="node" data-id="b1" text-anchor="middle" fill="#ffffff" font-size="14">
+  <title>South agents</title>
+  <rect x="54" y="613" width="198" height="52" rx="9" fill="#105e61" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="153" y="644">South agents</text>
+</g>
+<g class="node" data-id="b2" text-anchor="middle" fill="#ffffff" font-size="14">
+  <title>South finance</title>
+  <rect x="54" y="421" width="198" height="52" rx="9" fill="#105e61" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="153" y="452">South finance</text>
+</g>
+<g class="node" data-id="b3" text-anchor="middle" fill="#193242" font-size="14">
+  <title>South invoices</title>
+  <rect x="338" y="421" width="180" height="52" rx="9" fill="#dcf3ea" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="428" y="452">South invoices</text>
+</g>
+<g class="node" data-id="b4" text-anchor="middle" fill="#193242" font-size="14">
+  <title>South cases</title>
+  <rect x="338" y="613" width="180" height="52" rx="9" fill="#dcf3ea" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="428" y="644">South cases</text>
+</g>
+<g class="node" data-id="b5" text-anchor="middle" fill="#193242" font-size="14">
+  <title>South inquiries</title>
+  <rect x="338" y="517" width="180" height="52" rx="9" fill="#dcf3ea" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="428" y="548">South inquiries</text>
+</g>
+</svg>

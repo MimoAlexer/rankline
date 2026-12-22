@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1524" height="419" viewBox="0 0 1524 419" role="img" aria-labelledby="title desc" font-family="DejaVu Sans Mono, monospace">
+<title id="title">Preparing the exhibition</title>
+<desc id="desc">11 nodes and 14 directed edges in 6 layers. Summary boxes represent 1 cyclic group. Longest dependency chains have 5 component hops. Highlighted 8 nodes and 9 directed links within the complete drawing.</desc>
+<defs>
+  <marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#a5c4d3"/></marker>
+  <marker id="return" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#ffa56d"/></marker>
+  <marker id="highlight" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#82c0ff"/></marker>
+</defs>
+<rect width="1524" height="419" fill="#101b25"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#e5f2ef" font-size="24" font-weight="bold" xml:space="preserve">
+  <text x="32" y="47">Preparing the exhibition</text>
+</g>
+<path d="M32 68 H1492" stroke="#3c5867"/>
+<g aria-hidden="true" font-size="12" fill="#9bb8bd" text-anchor="end">
+  <text x="125" y="110" text-anchor="middle">01</text>
+  <text x="382" y="110" text-anchor="middle">02</text>
+  <text x="742" y="110" text-anchor="middle">03</text>
+  <text x="981" y="110" text-anchor="middle">04</text>
+  <text x="1206" y="110" text-anchor="middle">05</text>
+  <text x="1424" y="110" text-anchor="middle">06</text>
+</g>
+<g fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <path class="edge" data-from="brief" data-to="budget" stroke="#82c0ff" data-highlight="true" stroke-width="3.2" marker-end="url(#highlight)" d="M206 243 H218 C249 243 249 159 280 159 H290"/>
+  <path class="edge" data-from="brief" data-to="install" stroke="#a5c4d3" data-highlight="false" opacity="0.43" marker-end="url(#arrow)" d="M206 267 H218 C249 267 249 306 280 306 H484 C504 306 504 306 525 306 H599 C619 306 619 306 640 306 H844 C875 306 875 331 906 331 H1056 C1087 331 1087 266 1118 266 H1128"/>
+  <path class="edge" data-from="brief" data-to="loans" stroke="#82c0ff" data-highlight="true" stroke-width="3.2" marker-end="url(#highlight)" d="M206 255 H218 C249 255 249 255 280 255 H290"/>
+  <path class="edge" data-from="brief" data-to="media" stroke="#a5c4d3" data-highlight="false" opacity="0.43" marker-end="url(#arrow)" d="M206 279 H218 C249 279 249 357 280 357 H290"/>
+  <path class="edge" data-from="budget" data-to="design" stroke="#82c0ff" data-highlight="true" stroke-width="3.2" marker-end="url(#highlight)" d="M472 165 H484 C504 165 504 187 525 187 H599 C619 187 619 210 640 210 H650"/>
+  <path class="edge" data-from="budget" data-to="open" stroke="#a5c4d3" data-highlight="false" opacity="0.43" marker-end="url(#arrow)" d="M472 153 H484 C504 153 504 149 525 149 H599 C619 149 619 146 640 146 H844 C875 146 875 133 906 133 H1056 C1087 133 1087 192 1118 192 H1294 C1325 192 1325 239 1356 239 H1366"/>
+  <path class="edge" data-from="design" data-to="labels" stroke="#82c0ff" data-highlight="true" stroke-width="3.2" marker-end="url(#highlight)" d="M832 210 H844 C875 210 875 184 906 184 H916"/>
+  <path class="edge" data-from="design" data-to="lighting" stroke="#82c0ff" data-highlight="true" stroke-width="3.2" marker-end="url(#highlight)" d="M832 228 H844 C875 228 875 280 906 280 H916"/>
+  <path class="edge" data-from="install" data-to="open" stroke="#82c0ff" data-highlight="true" stroke-width="3.2" marker-end="url(#highlight)" d="M1282 254 H1294 C1325 254 1325 251 1356 251 H1366"/>
+  <path class="edge" data-from="labels" data-to="install" stroke="#82c0ff" data-highlight="true" stroke-width="3.2" marker-end="url(#highlight)" d="M1044 184 H1056 C1087 184 1087 242 1118 242 H1128"/>
+  <path class="edge" data-from="lighting" data-to="install" stroke="#82c0ff" data-highlight="true" stroke-width="3.2" marker-end="url(#highlight)" d="M1044 280 H1056 C1087 280 1087 254 1118 254 H1128"/>
+  <path class="edge" data-from="loans" data-to="design" stroke="#82c0ff" data-highlight="true" stroke-width="3.2" marker-end="url(#highlight)" d="M472 255 H484 C504 255 504 241 525 241 H599 C619 241 619 228 640 228 H650"/>
+  <path class="edge" data-from="media" data-to="web" stroke="#a5c4d3" data-highlight="false" opacity="0.43" marker-end="url(#arrow)" d="M472 357 H484 C504 357 504 357 525 357 H599 C619 357 619 357 640 357 H650"/>
+  <path class="edge" data-from="web" data-to="open" stroke="#a5c4d3" data-highlight="false" opacity="0.43" marker-end="url(#arrow)" d="M832 357 H844 C875 357 875 346 906 346 H1056 C1087 346 1087 305 1118 305 H1294 C1325 305 1325 263 1356 263 H1366"/>
+</g>
+<g class="edge-label" data-from="budget" data-to="design" data-highlight="true" text-anchor="middle" font-size="12" fill="#eff7ff">
+  <title>2 links</title>
+  <rect x="525" y="174" width="74" height="26" rx="6" stroke="#82c0ff" fill="#16365c"/>
+  <text xml:space="preserve" x="562" y="191">2 links</text>
+</g>
+<g class="node" data-id="brief" text-anchor="middle" data-highlight="true" fill="#eff7ff" font-size="14">
+  <title>Project brief</title>
+  <rect x="44" y="235" width="162" height="52" rx="9" fill="#16365c" stroke="#82c0ff" stroke-width="3"/>
+  <text xml:space="preserve" x="125" y="266">Project brief</text>
+</g>
+<g class="node" data-id="budget" text-anchor="middle" data-highlight="true" fill="#eff7ff" font-size="14">
+  <title>Budget</title>
+  <rect x="292" y="133" width="180" height="52" rx="9" fill="#16365c" stroke="#82c0ff" stroke-width="3"/>
+  <text xml:space="preserve" x="382" y="164">Budget</text>
+</g>
+<g class="node" data-id="design" text-anchor="middle" data-highlight="true" data-members="2" fill="#eff7ff" font-size="14">
+  <title>Cycle (2 nodes)
+Gallery design
+Review</title>
+  <rect x="652" y="173" width="180" height="92" rx="9" fill="#16365c" stroke="#82c0ff" stroke-width="3"/>
+  <text xml:space="preserve" x="742" y="204">Cycle (2 nodes)</text>
+  <text xml:space="preserve" x="742" y="224">Gallery design</text>
+  <text xml:space="preserve" x="742" y="244">Review</text>
+</g>
+<g class="node" data-id="install" text-anchor="middle" data-highlight="true" fill="#eff7ff" font-size="14">
+  <title>Installation</title>
+  <rect x="1130" y="228" width="152" height="52" rx="9" fill="#16365c" stroke="#82c0ff" stroke-width="3"/>
+  <text xml:space="preserve" x="1206" y="259">Installation</text>
+</g>
+<g class="node" data-id="labels" text-anchor="middle" data-highlight="true" fill="#eff7ff" font-size="14">
+  <title>Wall text</title>
+  <rect x="918" y="158" width="126" height="52" rx="9" fill="#16365c" stroke="#82c0ff" stroke-width="3"/>
+  <text xml:space="preserve" x="981" y="189">Wall text</text>
+</g>
+<g class="node" data-id="lighting" text-anchor="middle" data-highlight="true" fill="#eff7ff" font-size="14">
+  <title>Lighting</title>
+  <rect x="918" y="254" width="126" height="52" rx="9" fill="#16365c" stroke="#82c0ff" stroke-width="3"/>
+  <text xml:space="preserve" x="981" y="285">Lighting</text>
+</g>
+<g class="node" data-id="loans" text-anchor="middle" data-highlight="true" fill="#eff7ff" font-size="14">
+  <title>Loan agreements</title>
+  <rect x="292" y="229" width="180" height="52" rx="9" fill="#16365c" stroke="#82c0ff" stroke-width="3"/>
+  <text xml:space="preserve" x="382" y="260">Loan agreements</text>
+</g>
+<g class="node" data-id="media" text-anchor="middle" data-highlight="false" fill="#abc0cd" font-size="14">
+  <title>Press kit</title>
+  <rect x="292" y="331" width="180" height="52" rx="9" fill="#172733" stroke="#496173" stroke-width="1.4"/>
+  <text xml:space="preserve" x="382" y="362">Press kit</text>
+</g>
+<g class="node" data-id="notes" text-anchor="middle" data-highlight="false" fill="#abc0cd" font-size="14">
+  <title>Meeting notes</title>
+  <rect x="44" y="331" width="162" height="52" rx="9" fill="#172733" stroke="#496173" stroke-width="1.4"/>
+  <text xml:space="preserve" x="125" y="362">Meeting notes</text>
+</g>
+<g class="node" data-id="open" text-anchor="middle" data-highlight="true" fill="#eff7ff" font-size="14">
+  <title>Opening</title>
+  <rect x="1368" y="225" width="112" height="52" rx="9" fill="#16365c" stroke="#82c0ff" stroke-width="3"/>
+  <text xml:space="preserve" x="1424" y="256">Opening</text>
+</g>
+<g class="node" data-id="web" text-anchor="middle" data-highlight="false" fill="#abc0cd" font-size="14">
+  <title>Web listing</title>
+  <rect x="652" y="331" width="180" height="52" rx="9" fill="#172733" stroke="#496173" stroke-width="1.4"/>
+  <text xml:space="preserve" x="742" y="362">Web listing</text>
+</g>
+</svg>

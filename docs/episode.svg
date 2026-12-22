@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="633" height="845" viewBox="0 0 633 845" role="img" aria-labelledby="title desc" font-family="DejaVu Sans Mono, monospace">
+<title id="title">Episode masters &amp; archive</title>
+<desc id="desc">8 nodes and 13 directed edges in 4 layers. Orange arcs connect nodes within a cycle. Gaps indicate 4 crossings from offset 0.</desc>
+<defs>
+  <marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#506d7b"/></marker>
+  <marker id="return" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#b75328"/></marker>
+<clipPath id="gap-2" clipPathUnits="userSpaceOnUse">
+  <path clip-rule="evenodd" fill-rule="evenodd" d="M0 0 H633 V845 H0 Z M305.714 243.504 H317.714 V255.504 H305.714 Z"/>
+</clipPath>
+<clipPath id="gap-3" clipPathUnits="userSpaceOnUse">
+  <path clip-rule="evenodd" fill-rule="evenodd" d="M0 0 H633 V845 H0 Z M370.617 184.849 H372.000 V196.849 H370.617 Z M372.000 184.849 H382.617 V196.849 H372.000 Z M452.170 247.790 H456.000 V259.790 H452.170 Z M456.000 247.790 H464.170 V259.790 H456.000 Z"/>
+</clipPath>
+<clipPath id="gap-5" clipPathUnits="userSpaceOnUse">
+  <path clip-rule="evenodd" fill-rule="evenodd" d="M0 0 H633 V845 H0 Z M354.401 370.864 H366.401 V382.864 H354.401 Z"/>
+</clipPath>
+</defs>
+<rect width="633" height="845" fill="#f8faf9"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#193242" font-size="24" font-weight="bold" xml:space="preserve">
+  <text x="32" y="47">Episode masters &amp; archive</text>
+</g>
+<path d="M32 68 H601" stroke="#ccd9d7"/>
+<g aria-hidden="true" font-size="12" fill="#5c7876" text-anchor="end">
+  <text x="47" y="133">01</text>
+  <text x="47" y="317">02</text>
+  <text x="47" y="535">03</text>
+  <text x="47" y="779">04</text>
+</g>
+<rect class="cycle" x="62" y="459" width="341" height="170" rx="16" stroke="#e6b58f" fill="#fff2e5"/>
+<g fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <path class="edge" data-from="edit" data-to="review" stroke="#b75328" marker-end="url(#return)" d="M167 505 V483 Q167 473 177 473 H261 Q271 473 271 483 V503"/>
+  <path class="edge" data-from="host" data-to="mono" stroke="#506d7b" marker-end="url(#arrow)" d="M290 155 V167 C290 187 214 187 214 208 V234 C214 254 244 254 244 275 V285"/>
+  <path class="edge" data-from="host" data-to="stereo" stroke="#506d7b" clip-path="url(#gap-2)" marker-end="url(#arrow)" d="M305 155 V167 C305 187 272 187 272 208 V234 C272 254 411 254 411 275 V285"/>
+  <path class="edge" data-from="host" data-to="store" stroke="#506d7b" clip-path="url(#gap-3)" marker-end="url(#arrow)" d="M320 155 V167 C320 187 404 187 404 208 V234 C404 254 516 254 516 275 V351 C516 371 528 371 528 392 V418 C528 438 524 438 524 459 V503"/>
+  <path class="edge" data-from="mono" data-to="review" stroke="#506d7b" marker-end="url(#arrow)" d="M244 339 V351 C244 371 274 371 274 392 V418 C274 438 305 438 305 459 V503"/>
+  <path class="edge" data-from="mono" data-to="store" stroke="#506d7b" clip-path="url(#gap-5)" marker-end="url(#arrow)" d="M266 339 V351 C266 371 391 371 391 392 V418 C391 438 492 438 492 459 V503"/>
+  <path class="edge" data-from="review" data-to="edit" stroke="#b75328" marker-end="url(#return)" d="M271 557 V592 Q271 602 261 602 H177 Q167 602 167 592 V559"/>
+  <path class="edge" data-from="review" data-to="publish" stroke="#506d7b" marker-end="url(#arrow)" d="M319 557 V629 C319 649 319 649 319 670 V696 C319 716 319 716 319 737 V747"/>
+  <path class="edge" data-from="sound" data-to="mono" stroke="#506d7b" marker-end="url(#arrow)" d="M473 155 V167 C473 187 330 187 330 208 V234 C330 254 266 254 266 275 V285"/>
+  <path class="edge" data-from="sound" data-to="stereo" stroke="#506d7b" marker-end="url(#arrow)" d="M497 155 V167 C497 187 478 187 478 208 V234 C478 254 437 254 437 275 V285"/>
+  <path class="edge" data-from="sound" data-to="store" stroke="#506d7b" marker-end="url(#arrow)" d="M521 155 V167 C521 187 552 187 552 208 V234 C552 254 531 254 531 275 V351 C531 371 535 371 535 392 V418 C535 438 540 438 540 459 V503"/>
+  <path class="edge" data-from="stereo" data-to="review" stroke="#506d7b" marker-end="url(#arrow)" d="M411 339 V351 C411 371 344 371 344 392 V418 C344 438 333 438 333 459 V503"/>
+  <path class="edge" data-from="stereo" data-to="store" stroke="#506d7b" marker-end="url(#arrow)" d="M437 339 V351 C437 371 481 371 481 392 V418 C481 438 508 438 508 459 V503"/>
+</g>
+<g class="edge-label" data-from="host" data-to="mono" text-anchor="middle" font-size="12" fill="#193242">
+  <title>Mix</title>
+  <rect x="193" y="208" width="42" height="26" rx="6" stroke="#b9ced1" fill="#f1f6f6"/>
+  <text xml:space="preserve" x="214" y="225">Mix</text>
+</g>
+<g class="edge-label" data-from="host" data-to="stereo" text-anchor="middle" font-size="12" fill="#193242">
+  <title>Mix</title>
+  <rect x="251" y="208" width="42" height="26" rx="6" stroke="#b9ced1" fill="#f1f6f6"/>
+  <text xml:space="preserve" x="272" y="225">Mix</text>
+</g>
+<g class="edge-label" data-from="host" data-to="store" text-anchor="middle" font-size="12" fill="#193242">
+  <title>Archive</title>
+  <rect x="367" y="208" width="74" height="26" rx="6" stroke="#b9ced1" fill="#f1f6f6"/>
+  <text xml:space="preserve" x="404" y="225">Archive</text>
+</g>
+<g class="edge-label" data-from="mono" data-to="store" text-anchor="middle" font-size="12" fill="#193242">
+  <title>Archive</title>
+  <rect x="354" y="392" width="74" height="26" rx="6" stroke="#b9ced1" fill="#f1f6f6"/>
+  <text xml:space="preserve" x="391" y="409">Archive</text>
+</g>
+<g class="edge-label" data-from="review" data-to="edit" text-anchor="middle" font-size="12" fill="#8d391d">
+  <title>Changes</title>
+  <rect x="182" y="589" width="74" height="26" rx="6" stroke="#e6b58f" fill="#fffaf4"/>
+  <text xml:space="preserve" x="219" y="606">Changes</text>
+</g>
+<g class="edge-label" data-from="review" data-to="publish" text-anchor="middle" font-size="12" fill="#193242">
+  <title>Approved</title>
+  <rect x="278" y="670" width="82" height="26" rx="6" stroke="#b9ced1" fill="#f1f6f6"/>
+  <text xml:space="preserve" x="319" y="687">Approved</text>
+</g>
+<g class="edge-label" data-from="sound" data-to="mono" text-anchor="middle" font-size="12" fill="#193242">
+  <title>Mix</title>
+  <rect x="309" y="208" width="42" height="26" rx="6" stroke="#b9ced1" fill="#f1f6f6"/>
+  <text xml:space="preserve" x="330" y="225">Mix</text>
+</g>
+<g class="edge-label" data-from="sound" data-to="stereo" text-anchor="middle" font-size="12" fill="#193242">
+  <title>Mix</title>
+  <rect x="457" y="208" width="42" height="26" rx="6" stroke="#b9ced1" fill="#f1f6f6"/>
+  <text xml:space="preserve" x="478" y="225">Mix</text>
+</g>
+<g class="edge-label" data-from="sound" data-to="store" text-anchor="middle" font-size="12" fill="#193242">
+  <title>Archive</title>
+  <rect x="515" y="208" width="74" height="26" rx="6" stroke="#b9ced1" fill="#f1f6f6"/>
+  <text xml:space="preserve" x="552" y="225">Archive</text>
+</g>
+<g class="edge-label" data-from="stereo" data-to="store" text-anchor="middle" font-size="12" fill="#193242">
+  <title>Archive</title>
+  <rect x="444" y="392" width="74" height="26" rx="6" stroke="#b9ced1" fill="#f1f6f6"/>
+  <text xml:space="preserve" x="481" y="409">Archive</text>
+</g>
+<g class="node" data-id="edit" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Revise</title>
+  <rect x="74" y="505" width="112" height="52" rx="9" fill="#ffffff" stroke="#758d98" stroke-width="1.4"/>
+  <text xml:space="preserve" x="130" y="536">Revise</text>
+</g>
+<g class="node" data-id="host" text-anchor="middle" fill="#ffffff" font-size="14">
+  <title>Host mic</title>
+  <rect x="247" y="103" width="116" height="52" rx="9" fill="#105e61" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="305" y="134">Host mic</text>
+</g>
+<g class="node" data-id="mono" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Mono mix</title>
+  <rect x="197" y="287" width="116" height="52" rx="9" fill="#ffffff" stroke="#758d98" stroke-width="1.4"/>
+  <text xml:space="preserve" x="255" y="318">Mono mix</text>
+</g>
+<g class="node" data-id="publish" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Publish episode</title>
+  <rect x="229" y="749" width="180" height="52" rx="9" fill="#dcf3ea" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="319" y="780">Publish episode</text>
+</g>
+<g class="node" data-id="review" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Listen back</title>
+  <rect x="247" y="505" width="144" height="52" rx="9" fill="#ffffff" stroke="#758d98" stroke-width="1.4"/>
+  <text xml:space="preserve" x="319" y="536">Listen back</text>
+</g>
+<g class="node" data-id="sound" text-anchor="middle" fill="#ffffff" font-size="14">
+  <title>Music &amp; effects</title>
+  <rect x="407" y="103" width="180" height="52" rx="9" fill="#105e61" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="497" y="134">Music &amp; effects</text>
+</g>
+<g class="node" data-id="stereo" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Stereo mix</title>
+  <rect x="357" y="287" width="134" height="52" rx="9" fill="#ffffff" stroke="#758d98" stroke-width="1.4"/>
+  <text xml:space="preserve" x="424" y="318">Stereo mix</text>
+</g>
+<g class="node" data-id="store" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Audio library</title>
+  <rect x="435" y="505" width="162" height="52" rx="9" fill="#dcf3ea" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="516" y="536">Audio library</text>
+</g>
+</svg>

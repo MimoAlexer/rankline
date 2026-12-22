@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "title": "Opening night",
+  "direction": "lr",
+  "canvas": {"width": 1040, "height": 413},
+  "precedence": [
+    [5,6],
+    [6,2]
+  ],
+  "initial_layers": [
+    [0,7,8],
+    [3,9,11],
+    [1,10,12],
+    [5,6,2],
+    [4]
+  ],
+  "layer_groups": [
+    [2,5,6]
+  ],
+  "nodes": [
+    {"id": "brief", "label": "Brief", "bounds": [44,133,112,52]},
+    {"id": "captions", "label": "Captions", "bounds": [440,134,116,52]},
+    {"id": "crew", "label": "Stage crew", "bounds": [642,325,134,52]},
+    {"id": "drafts", "label": "Drafts", "bounds": [242,133,112,52]},
+    {"id": "opening", "label": "Doors open", "bounds": [862,229,134,52]},
+    {"id": "proofs", "label": "Proofs", "bounds": [642,133,134,52]},
+    {"id": "rehearsal", "label": "Rehearsal", "bounds": [642,229,134,52]},
+    {"id": "site", "label": "Venue", "bounds": [44,325,112,52]},
+    {"id": "sound", "label": "Sound", "bounds": [44,229,112,52]}
+  ],
+  "components": [
+    [0],
+    [1],
+    [2],
+    [3],
+    [4],
+    [5],
+    [6],
+    [7],
+    [8]
+  ],
+  "layers": [
+    [0,8,7],
+    [3,11,9],
+    [1,12,10],
+    [5,6,2],
+    [4]
+  ],
+  "paths": [
+    [0,3],
+    [1,5],
+    [2,4],
+    [3,1],
+    [5,4],
+    [6,4],
+    [7,9,10,2],
+    [8,11,12,6]
+  ],
+  "edge_labels": [
+    null, null, null, null, null, null, null, null
+  ],
+  "crossings_before": 1,
+  "crossings_after": 0,
+  "optimal": true
+}

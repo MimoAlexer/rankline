@@ -1,0 +1,13 @@
+# Two sources, three destinations and three unavoidable crossings.
+title "Broadcast channels"
+node a "Studio A"
+node b "Studio B"
+node x "Local"
+node y "National"
+node z "Remote"
+a -> x
+a -> y
+a -> z
+b -> x
+b -> y
+b -> z

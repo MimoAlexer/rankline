@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="631" height="865" viewBox="0 0 631 865" role="img" aria-labelledby="title desc" font-family="DejaVu Sans Mono, monospace">
+<title id="title">Package dependencies</title>
+<desc id="desc">7 nodes and 9 directed edges in 5 layers. Orange arcs connect nodes within a cycle.</desc>
+<defs>
+  <marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#506d7b"/></marker>
+  <marker id="return" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#b75328"/></marker>
+</defs>
+<rect width="631" height="865" fill="#f8faf9"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#193242" font-size="24" font-weight="bold" xml:space="preserve">
+  <text x="32" y="47">Package dependencies</text>
+</g>
+<path d="M32 68 H599" stroke="#ccd9d7"/>
+<g aria-hidden="true" font-size="12" fill="#5c7876" text-anchor="end">
+  <text x="47" y="133">01</text>
+  <text x="47" y="271">02</text>
+  <text x="47" y="489">03</text>
+  <text x="47" y="661">04</text>
+  <text x="47" y="799">05</text>
+</g>
+<rect class="cycle" x="62" y="413" width="332" height="144" rx="16" stroke="#e6b58f" fill="#fff2e5"/>
+<g fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <path class="edge" data-from="client" data-to="server" stroke="#b75328" marker-end="url(#return)" d="M215 459 V437 Q215 427 225 427 H279 Q289 427 289 437 V457"/>
+  <path class="edge" data-from="mock" data-to="suite" stroke="#506d7b" marker-end="url(#arrow)" d="M498 511 V557 C498 588 443 588 443 619 V629"/>
+  <path class="edge" data-from="model" data-to="client" stroke="#506d7b" marker-end="url(#arrow)" d="M349 293 V305 C349 325 254 325 254 346 V372 C254 392 159 392 159 413 V457"/>
+  <path class="edge" data-from="model" data-to="mock" stroke="#506d7b" marker-end="url(#arrow)" d="M375 293 V305 C375 325 436 325 436 346 V372 C436 392 498 392 498 413 V457"/>
+  <path class="edge" data-from="server" data-to="client" stroke="#b75328" marker-end="url(#return)" d="M289 511 V533 Q289 543 279 543 H225 Q215 543 215 533 V513"/>
+  <path class="edge" data-from="server" data-to="suite" stroke="#506d7b" marker-end="url(#arrow)" d="M326 511 V557 C326 588 405 588 405 619 V629"/>
+  <path class="edge" data-from="spec" data-to="model" stroke="#506d7b" marker-end="url(#arrow)" d="M424 155 V167 C424 198 362 198 362 229 V239"/>
+  <path class="edge" data-from="spec" data-to="ship" stroke="#506d7b" marker-end="url(#arrow)" d="M450 155 V167 C450 198 512 198 512 229 V305 C512 325 546 325 546 346 V372 C546 392 595 392 595 413 V557 C595 588 548 588 548 619 V695 C548 726 490 726 490 757 V767"/>
+  <path class="edge" data-from="suite" data-to="ship" stroke="#506d7b" marker-end="url(#arrow)" d="M424 683 V695 C424 726 468 726 468 757 V767"/>
+</g>
+<g class="edge-label" data-from="spec" data-to="ship" text-anchor="middle" font-size="12" fill="#193242">
+  <title>Trace ID</title>
+  <rect x="505" y="346" width="82" height="26" rx="6" stroke="#b9ced1" fill="#f1f6f6"/>
+  <text xml:space="preserve" x="546" y="363">Trace ID</text>
+</g>
+<g class="node" data-id="client" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Client library</title>
+  <rect x="74" y="459" width="170" height="52" rx="9" fill="#ffffff" stroke="#758d98" stroke-width="1.4"/>
+  <text xml:space="preserve" x="159" y="490">Client library</text>
+</g>
+<g class="node" data-id="mock" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Test double</title>
+  <rect x="426" y="459" width="144" height="52" rx="9" fill="#ffffff" stroke="#758d98" stroke-width="1.4"/>
+  <text xml:space="preserve" x="498" y="490">Test double</text>
+</g>
+<g class="node" data-id="model" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Data model</title>
+  <rect x="295" y="241" width="134" height="52" rx="9" fill="#ffffff" stroke="#758d98" stroke-width="1.4"/>
+  <text xml:space="preserve" x="362" y="272">Data model</text>
+</g>
+<g class="node" data-id="server" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Service</title>
+  <rect x="270" y="459" width="112" height="52" rx="9" fill="#ffffff" stroke="#758d98" stroke-width="1.4"/>
+  <text xml:space="preserve" x="326" y="490">Service</text>
+</g>
+<g class="node" data-id="ship" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Release</title>
+  <rect x="423" y="769" width="112" height="52" rx="9" fill="#dcf3ea" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="479" y="800">Release</text>
+</g>
+<g class="node" data-id="spec" text-anchor="middle" fill="#ffffff" font-size="14">
+  <title>API schema</title>
+  <rect x="370" y="103" width="134" height="52" rx="9" fill="#105e61" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="437" y="134">API schema</text>
+</g>
+<g class="node" data-id="suite" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Integration tests</title>
+  <rect x="325" y="631" width="198" height="52" rx="9" fill="#ffffff" stroke="#758d98" stroke-width="1.4"/>
+  <text xml:space="preserve" x="424" y="662">Integration tests</text>
+</g>
+</svg>

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="932" height="317" viewBox="0 0 932 317" role="img" aria-labelledby="title desc" font-family="DejaVu Sans Mono, monospace">
+<title id="title">Overnight freight</title>
+<desc id="desc">6 nodes and 5 directed edges in 4 layers. Orange arcs connect nodes within a cycle.</desc>
+<defs>
+  <marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#506d7b"/></marker>
+  <marker id="return" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#b75328"/></marker>
+</defs>
+<rect width="932" height="317" fill="#f8faf9"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#193242" font-size="24" font-weight="bold" xml:space="preserve">
+  <text x="32" y="47">Overnight freight</text>
+</g>
+<path d="M32 68 H900" stroke="#ccd9d7"/>
+<g aria-hidden="true" font-size="12" fill="#5c7876" text-anchor="end">
+  <text x="111" y="110" text-anchor="middle">01</text>
+  <text x="320" y="110" text-anchor="middle">02</text>
+  <text x="612" y="110" text-anchor="middle">03</text>
+  <text x="821" y="110" text-anchor="middle">04</text>
+</g>
+<g fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <path class="edge" data-from="air" data-to="west" stroke="#506d7b" marker-end="url(#arrow)" d="M178 159 H190 C221 159 221 159 252 159 H388 C408 159 408 159 429 159 H503 C523 159 523 159 544 159 H680 C711 159 711 153 742 153 H752"/>
+  <path class="edge" data-from="dock" data-to="scan" stroke="#506d7b" marker-end="url(#arrow)" d="M178 255 H190 C221 255 221 235 252 235 H262"/>
+  <path class="edge" data-from="scan" data-to="sort" stroke="#506d7b" marker-end="url(#arrow)" d="M376 235 H388 C408 235 408 225 429 225 H503 C523 225 523 216 544 216 H554"/>
+  <path class="edge" data-from="sort" data-to="west" stroke="#506d7b" marker-end="url(#arrow)" d="M668 210 H680 C711 210 711 165 742 165 H752"/>
+  <path class="edge" data-from="sort" data-to="yard" stroke="#506d7b" marker-end="url(#arrow)" d="M668 222 H680 C711 222 711 255 742 255 H752"/>
+</g>
+<g class="edge-label" data-from="air" data-to="west" text-anchor="middle" font-size="12" fill="#193242">
+  <title>Express</title>
+  <rect x="429" y="146" width="74" height="26" rx="6" stroke="#b9ced1" fill="#f1f6f6"/>
+  <text xml:space="preserve" x="466" y="163">Express</text>
+</g>
+<g class="node" data-id="air" text-anchor="middle" fill="#ffffff" font-size="14">
+  <title>Air cargo</title>
+  <rect x="44" y="133" width="134" height="52" rx="9" fill="#105e61" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="111" y="164">Air cargo</text>
+</g>
+<g class="node" data-id="dock" text-anchor="middle" fill="#ffffff" font-size="14">
+  <title>Truck dock</title>
+  <rect x="44" y="229" width="134" height="52" rx="9" fill="#105e61" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="111" y="260">Truck dock</text>
+</g>
+<g class="node" data-id="scan" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Scan</title>
+  <rect x="264" y="209" width="112" height="52" rx="9" fill="#ffffff" stroke="#758d98" stroke-width="1.4"/>
+  <text xml:space="preserve" x="320" y="240">Scan</text>
+</g>
+<g class="node" data-id="sort" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Sort</title>
+  <rect x="556" y="190" width="112" height="52" rx="9" fill="#ffffff" stroke="#758d98" stroke-width="1.4"/>
+  <text xml:space="preserve" x="612" y="221">Sort</text>
+</g>
+<g class="node" data-id="west" text-anchor="middle" fill="#193242" font-size="14">
+  <title>West depot</title>
+  <rect x="754" y="133" width="134" height="52" rx="9" fill="#dcf3ea" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="821" y="164">West depot</text>
+</g>
+<g class="node" data-id="yard" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Rail yard</title>
+  <rect x="754" y="229" width="134" height="52" rx="9" fill="#dcf3ea" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="821" y="260">Rail yard</text>
+</g>
+</svg>

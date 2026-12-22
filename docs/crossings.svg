@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="538" height="337" viewBox="0 0 538 337" role="img" aria-labelledby="title desc" font-family="DejaVu Sans Mono, monospace">
+<title id="title">Broadcast channels</title>
+<desc id="desc">5 nodes and 6 directed edges in 2 layers. Orange arcs connect nodes within a cycle. 3 interlayer crossings. Heavier arrows mark the edges involved.</desc>
+<defs>
+  <marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#506d7b"/></marker>
+  <marker id="return" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#b75328"/></marker>
+  <marker id="crossing" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#b21f60"/></marker>
+</defs>
+<rect width="538" height="337" fill="#f8faf9"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#193242" font-size="24" font-weight="bold" xml:space="preserve">
+  <text x="32" y="47">Broadcast channels</text>
+</g>
+<path d="M32 68 H506" stroke="#ccd9d7"/>
+<g aria-hidden="true" font-size="12" fill="#5c7876" text-anchor="end">
+  <text x="47" y="133">01</text>
+  <text x="47" y="271">02</text>
+</g>
+<g fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <path class="edge" data-from="a" data-to="x" stroke="#506d7b" data-crossings="0" marker-end="url(#arrow)" d="M193 155 V167 C193 198 119 198 119 229 V239"><title>a → x (0 crossings)</title></path>
+  <path class="edge" data-from="a" data-to="y" stroke="#b21f60" data-crossings="1" stroke-width="2.8" marker-end="url(#crossing)" d="M208 155 V167 C208 198 277 198 277 229 V239"><title>a → y (1 crossing)</title></path>
+  <path class="edge" data-from="a" data-to="z" stroke="#b21f60" data-crossings="2" stroke-width="2.8" marker-end="url(#crossing)" d="M223 155 V167 C223 198 435 198 435 229 V239"><title>a → z (2 crossings)</title></path>
+  <path class="edge" data-from="b" data-to="x" stroke="#b21f60" data-crossings="2" stroke-width="2.8" marker-end="url(#crossing)" d="M353 155 V167 C353 198 141 198 141 229 V239"><title>b → x (2 crossings)</title></path>
+  <path class="edge" data-from="b" data-to="y" stroke="#b21f60" data-crossings="1" stroke-width="2.8" marker-end="url(#crossing)" d="M368 155 V167 C368 198 299 198 299 229 V239"><title>b → y (1 crossing)</title></path>
+  <path class="edge" data-from="b" data-to="z" stroke="#506d7b" data-crossings="0" marker-end="url(#arrow)" d="M383 155 V167 C383 198 457 198 457 229 V239"><title>b → z (0 crossings)</title></path>
+</g>
+<g class="node" data-id="a" text-anchor="middle" fill="#ffffff" font-size="14">
+  <title>Studio A</title>
+  <rect x="150" y="103" width="116" height="52" rx="9" fill="#105e61" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="208" y="134">Studio A</text>
+</g>
+<g class="node" data-id="b" text-anchor="middle" fill="#ffffff" font-size="14">
+  <title>Studio B</title>
+  <rect x="310" y="103" width="116" height="52" rx="9" fill="#105e61" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="368" y="134">Studio B</text>
+</g>
+<g class="node" data-id="x" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Local</title>
+  <rect x="74" y="241" width="112" height="52" rx="9" fill="#dcf3ea" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="130" y="272">Local</text>
+</g>
+<g class="node" data-id="y" text-anchor="middle" fill="#193242" font-size="14">
+  <title>National</title>
+  <rect x="230" y="241" width="116" height="52" rx="9" fill="#dcf3ea" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="288" y="272">National</text>
+</g>
+<g class="node" data-id="z" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Remote</title>
+  <rect x="390" y="241" width="112" height="52" rx="9" fill="#dcf3ea" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="446" y="272">Remote</text>
+</g>
+</svg>

@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "title": "Overnight freight",
+  "direction": "lr",
+  "canvas": {"width": 932, "height": 317},
+  "crossing_details": {
+    "boundaries": [
+      {"before": 1, "after": 1, "example": [0,1]},
+      {"before": 0, "after": 0, "example": null},
+      {"before": 1, "after": 1, "example": [4,0]}
+    ],
+    "edges": [
+      {"before": 2, "after": 2},
+      {"before": 1, "after": 1},
+      {"before": 0, "after": 0},
+      {"before": 0, "after": 0},
+      {"before": 1, "after": 1}
+    ]
+  },
+  "checks": {
+    "passed": false,
+    "acyclic_required": false,
+    "max_crossings": 2,
+    "max_edge_crossings": 1,
+    "edge_peak": {"index": 0, "count": 2},
+    "max_boundary_crossings": 1,
+    "boundary_peak": {"index": 0, "count": 1},
+    "cycles": []
+  },
+  "nodes": [
+    {"id": "air", "label": "Air cargo", "bounds": [44,133,134,52]},
+    {"id": "dock", "label": "Truck dock", "bounds": [44,229,134,52]},
+    {"id": "scan", "label": "Scan", "bounds": [264,149,112,52]},
+    {"id": "sort", "label": "Sort", "bounds": [556,143,112,52]},
+    {"id": "west", "label": "West depot", "bounds": [754,133,134,52]},
+    {"id": "yard", "label": "Rail yard", "bounds": [754,229,134,52]}
+  ],
+  "components": [
+    [0],
+    [1],
+    [2],
+    [3],
+    [4],
+    [5]
+  ],
+  "layers": [
+    [0,1],
+    [2,6],
+    [3,7],
+    [4,5]
+  ],
+  "paths": [
+    [0,6,7,4],
+    [1,2],
+    [2,3],
+    [3,4],
+    [3,5]
+  ],
+  "edge_labels": [
+    {"text": "Express", "bounds": [429,210,74,26]}, null, null, null, null
+  ],
+  "crossings_before": 2,
+  "crossings_after": 2,
+  "optimal": false
+}

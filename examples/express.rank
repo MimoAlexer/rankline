@@ -1,0 +1,11 @@
+# The direct express and two connections all cost 18 minutes.
+title "Express and connecting lines"
+direction lr
+node start "Central"
+node tram "Tram"
+node bus "Bus"
+node end "Airport"
+
+start -> end "18"
+start -> tram "6" -> end "12"
+start -> bus "10" -> end "8"

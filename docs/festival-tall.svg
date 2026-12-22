@@ -1,0 +1,230 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1280" viewBox="0 0 720 1280" role="img" aria-labelledby="sheet-title sheet-desc" font-family="DejaVu Sans Mono, monospace">
+<title id="sheet-title">Festival setup</title>
+<desc id="sheet-desc">6 independent components in 2 columns. Each diagram has its own layer numbering.</desc>
+<rect width="720" height="1280" fill="#101b25"/>
+<svg width="720" height="1280" viewBox="0 0 936 989" preserveAspectRatio="xMidYMid meet">
+<g font-family="DejaVu Sans, sans-serif" fill="#e5f2ef" font-size="24" font-weight="bold" xml:space="preserve">
+  <text x="32" y="47">Festival setup</text>
+</g>
+<path d="M32 68 H904" stroke="#3c5867"/>
+<g aria-hidden="true" font-size="12" fill="#9bb8bd" text-anchor="end">
+</g>
+<g class="component-tile" data-component="0" transform="translate(24 83)">
+  <rect x="0.5" y="0.5" width="431" height="277" rx="14" fill="#173040" stroke="#3c5867"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="278" viewBox="0 0 432 278" role="img" aria-labelledby="tile-0-title tile-0-desc" font-family="DejaVu Sans Mono, monospace">
+<title id="tile-0-title">Directed graph</title>
+<desc id="tile-0-desc">4 nodes and 3 directed edges in 2 layers. Orange arcs connect nodes within a cycle.</desc>
+<defs>
+  <marker id="tile-0-arrow" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#a5c4d3"/></marker>
+  <marker id="tile-0-return" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#ffa56d"/></marker>
+</defs>
+<g aria-hidden="true" font-size="12" fill="#9bb8bd" text-anchor="end">
+  <text x="47" y="74">01</text>
+  <text x="47" y="212">02</text>
+</g>
+<g fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <path class="edge" data-from="audio_a" data-to="audio_d" stroke="#a5c4d3" marker-end="url(#tile-0-arrow)" d="M132 96 V108 C132 139 128 139 128 170 V180"/>
+  <path class="edge" data-from="audio_b" data-to="audio_c" stroke="#a5c4d3" marker-end="url(#tile-0-arrow)" d="M309 96 V108 C309 139 324 139 324 170 V180"/>
+  <path class="edge" data-from="audio_b" data-to="audio_d" stroke="#a5c4d3" marker-end="url(#tile-0-arrow)" d="M285 96 V108 C285 139 154 139 154 170 V180"/>
+</g>
+<g class="node" data-id="audio_a" text-anchor="middle" fill="#0b2d30" font-size="14">
+  <title>Monitors</title>
+  <rect x="74" y="44" width="116" height="52" rx="9" fill="#7edcc4" stroke="#6aceab" stroke-width="1.4"/>
+  <text xml:space="preserve" x="132" y="75">Monitors</text>
+</g>
+<g class="node" data-id="audio_b" text-anchor="middle" fill="#0b2d30" font-size="14">
+  <title>Mic check</title>
+  <rect x="234" y="44" width="126" height="52" rx="9" fill="#7edcc4" stroke="#6aceab" stroke-width="1.4"/>
+  <text xml:space="preserve" x="297" y="75">Mic check</text>
+</g>
+<g class="node" data-id="audio_c" text-anchor="middle" fill="#e5f2ef" font-size="14">
+  <title>Backup feed</title>
+  <rect x="252" y="182" width="144" height="52" rx="9" fill="#194135" stroke="#6aceab" stroke-width="1.4"/>
+  <text xml:space="preserve" x="324" y="213">Backup feed</text>
+</g>
+<g class="node" data-id="audio_d" text-anchor="middle" fill="#e5f2ef" font-size="14">
+  <title>Sound desk</title>
+  <rect x="74" y="182" width="134" height="52" rx="9" fill="#194135" stroke="#6aceab" stroke-width="1.4"/>
+  <text xml:space="preserve" x="141" y="213">Sound desk</text>
+</g>
+</svg>
+</g>
+<g class="component-tile" data-component="1" transform="translate(480 83)">
+  <rect x="0.5" y="0.5" width="431" height="277" rx="14" fill="#173040" stroke="#3c5867"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="278" viewBox="0 0 432 278" role="img" aria-labelledby="tile-1-title tile-1-desc" font-family="DejaVu Sans Mono, monospace">
+<title id="tile-1-title">Directed graph</title>
+<desc id="tile-1-desc">3 nodes and 2 directed edges in 2 layers. Orange arcs connect nodes within a cycle.</desc>
+<defs>
+  <marker id="tile-1-arrow" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#a5c4d3"/></marker>
+  <marker id="tile-1-return" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#ffa56d"/></marker>
+</defs>
+<g aria-hidden="true" font-size="12" fill="#9bb8bd" text-anchor="end">
+  <text x="47" y="74">01</text>
+  <text x="47" y="212">02</text>
+</g>
+<g fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <path class="edge" data-from="badge_a" data-to="badge_c" stroke="#a5c4d3" marker-end="url(#tile-1-arrow)" d="M141 96 V108 C141 139 219 139 219 170 V180"/>
+  <path class="edge" data-from="badge_b" data-to="badge_c" stroke="#a5c4d3" marker-end="url(#tile-1-arrow)" d="M324 96 V108 C324 139 245 139 245 170 V180"/>
+</g>
+<g class="node" data-id="badge_a" text-anchor="middle" fill="#0b2d30" font-size="14">
+  <title>Guest list</title>
+  <rect x="74" y="44" width="134" height="52" rx="9" fill="#7edcc4" stroke="#6aceab" stroke-width="1.4"/>
+  <text xml:space="preserve" x="141" y="75">Guest list</text>
+</g>
+<g class="node" data-id="badge_b" text-anchor="middle" fill="#0b2d30" font-size="14">
+  <title>Ticket scan</title>
+  <rect x="252" y="44" width="144" height="52" rx="9" fill="#7edcc4" stroke="#6aceab" stroke-width="1.4"/>
+  <text xml:space="preserve" x="324" y="75">Ticket scan</text>
+</g>
+<g class="node" data-id="badge_c" text-anchor="middle" fill="#e5f2ef" font-size="14">
+  <title>Wristbands</title>
+  <rect x="165" y="182" width="134" height="52" rx="9" fill="#194135" stroke="#6aceab" stroke-width="1.4"/>
+  <text xml:space="preserve" x="232" y="213">Wristbands</text>
+</g>
+</svg>
+</g>
+<g class="component-tile" data-component="2" transform="translate(35 385)">
+  <rect x="0.5" y="0.5" width="419" height="277" rx="14" fill="#173040" stroke="#3c5867"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="278" viewBox="0 0 420 278" role="img" aria-labelledby="tile-2-title tile-2-desc" font-family="DejaVu Sans Mono, monospace">
+<title id="tile-2-title">Directed graph</title>
+<desc id="tile-2-desc">3 nodes and 2 directed edges in 2 layers. Orange arcs connect nodes within a cycle.</desc>
+<defs>
+  <marker id="tile-2-arrow" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#a5c4d3"/></marker>
+  <marker id="tile-2-return" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#ffa56d"/></marker>
+</defs>
+<g aria-hidden="true" font-size="12" fill="#9bb8bd" text-anchor="end">
+  <text x="47" y="74">01</text>
+  <text x="47" y="212">02</text>
+</g>
+<g fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <path class="edge" data-from="crew_a" data-to="crew_b" stroke="#a5c4d3" marker-end="url(#tile-2-arrow)" d="M215 96 V108 C215 139 149 139 149 170 V180"/>
+  <path class="edge" data-from="crew_a" data-to="crew_c" stroke="#a5c4d3" marker-end="url(#tile-2-arrow)" d="M247 96 V108 C247 139 314 139 314 170 V180"/>
+</g>
+<g class="node" data-id="crew_a" text-anchor="middle" fill="#0b2d30" font-size="14">
+  <title>Crew check-in</title>
+  <rect x="150" y="44" width="162" height="52" rx="9" fill="#7edcc4" stroke="#6aceab" stroke-width="1.4"/>
+  <text xml:space="preserve" x="231" y="75">Crew check-in</text>
+</g>
+<g class="node" data-id="crew_b" text-anchor="middle" fill="#e5f2ef" font-size="14">
+  <title>Radio kit</title>
+  <rect x="86" y="182" width="126" height="52" rx="9" fill="#194135" stroke="#6aceab" stroke-width="1.4"/>
+  <text xml:space="preserve" x="149" y="213">Radio kit</text>
+</g>
+<g class="node" data-id="crew_c" text-anchor="middle" fill="#e5f2ef" font-size="14">
+  <title>Briefing</title>
+  <rect x="256" y="182" width="116" height="52" rx="9" fill="#194135" stroke="#6aceab" stroke-width="1.4"/>
+  <text xml:space="preserve" x="314" y="213">Briefing</text>
+</g>
+</svg>
+</g>
+<g class="component-tile" data-component="3" transform="translate(479 385)">
+  <rect x="0.5" y="0.5" width="421" height="277" rx="14" fill="#173040" stroke="#3c5867"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="422" height="278" viewBox="0 0 422 278" role="img" aria-labelledby="tile-3-title tile-3-desc" font-family="DejaVu Sans Mono, monospace">
+<title id="tile-3-title">Directed graph</title>
+<desc id="tile-3-desc">4 nodes and 3 directed edges in 2 layers. Orange arcs connect nodes within a cycle.</desc>
+<defs>
+  <marker id="tile-3-arrow" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#a5c4d3"/></marker>
+  <marker id="tile-3-return" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#ffa56d"/></marker>
+</defs>
+<g aria-hidden="true" font-size="12" fill="#9bb8bd" text-anchor="end">
+  <text x="47" y="74">01</text>
+  <text x="47" y="212">02</text>
+</g>
+<g fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <path class="edge" data-from="food_a" data-to="food_d" stroke="#a5c4d3" marker-end="url(#tile-3-arrow)" d="M141 96 V108 C141 139 128 139 128 170 V180"/>
+  <path class="edge" data-from="food_b" data-to="food_c" stroke="#a5c4d3" marker-end="url(#tile-3-arrow)" d="M327 96 V108 C327 139 319 139 319 170 V180"/>
+  <path class="edge" data-from="food_b" data-to="food_d" stroke="#a5c4d3" marker-end="url(#tile-3-arrow)" d="M303 96 V108 C303 139 154 139 154 170 V180"/>
+</g>
+<g class="node" data-id="food_a" text-anchor="middle" fill="#0b2d30" font-size="14">
+  <title>Cold store</title>
+  <rect x="74" y="44" width="134" height="52" rx="9" fill="#7edcc4" stroke="#6aceab" stroke-width="1.4"/>
+  <text xml:space="preserve" x="141" y="75">Cold store</text>
+</g>
+<g class="node" data-id="food_b" text-anchor="middle" fill="#0b2d30" font-size="14">
+  <title>Hot meals</title>
+  <rect x="252" y="44" width="126" height="52" rx="9" fill="#7edcc4" stroke="#6aceab" stroke-width="1.4"/>
+  <text xml:space="preserve" x="315" y="75">Hot meals</text>
+</g>
+<g class="node" data-id="food_c" text-anchor="middle" fill="#e5f2ef" font-size="14">
+  <title>Staff tent</title>
+  <rect x="252" y="182" width="134" height="52" rx="9" fill="#194135" stroke="#6aceab" stroke-width="1.4"/>
+  <text xml:space="preserve" x="319" y="213">Staff tent</text>
+</g>
+<g class="node" data-id="food_d" text-anchor="middle" fill="#e5f2ef" font-size="14">
+  <title>Guest tent</title>
+  <rect x="74" y="182" width="134" height="52" rx="9" fill="#194135" stroke="#6aceab" stroke-width="1.4"/>
+  <text xml:space="preserve" x="141" y="213">Guest tent</text>
+</g>
+</svg>
+</g>
+<g class="component-tile" data-component="4" transform="translate(36 687)">
+  <rect x="0.5" y="0.5" width="419" height="277" rx="14" fill="#173040" stroke="#3c5867"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="278" viewBox="0 0 420 278" role="img" aria-labelledby="tile-4-title tile-4-desc" font-family="DejaVu Sans Mono, monospace">
+<title id="tile-4-title">Directed graph</title>
+<desc id="tile-4-desc">3 nodes and 2 directed edges in 2 layers. Orange arcs connect nodes within a cycle.</desc>
+<defs>
+  <marker id="tile-4-arrow" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#a5c4d3"/></marker>
+  <marker id="tile-4-return" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#ffa56d"/></marker>
+</defs>
+<g aria-hidden="true" font-size="12" fill="#9bb8bd" text-anchor="end">
+  <text x="47" y="74">01</text>
+  <text x="47" y="212">02</text>
+</g>
+<g fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <path class="edge" data-from="lights_a" data-to="lights_c" stroke="#a5c4d3" marker-end="url(#tile-4-arrow)" d="M142 96 V108 C142 139 216 139 216 170 V180"/>
+  <path class="edge" data-from="lights_b" data-to="lights_c" stroke="#a5c4d3" marker-end="url(#tile-4-arrow)" d="M316 96 V108 C316 139 242 139 242 170 V180"/>
+</g>
+<g class="node" data-id="lights_a" text-anchor="middle" fill="#0b2d30" font-size="14">
+  <title>Power test</title>
+  <rect x="75" y="44" width="134" height="52" rx="9" fill="#7edcc4" stroke="#6aceab" stroke-width="1.4"/>
+  <text xml:space="preserve" x="142" y="75">Power test</text>
+</g>
+<g class="node" data-id="lights_b" text-anchor="middle" fill="#0b2d30" font-size="14">
+  <title>Rig check</title>
+  <rect x="253" y="44" width="126" height="52" rx="9" fill="#7edcc4" stroke="#6aceab" stroke-width="1.4"/>
+  <text xml:space="preserve" x="316" y="75">Rig check</text>
+</g>
+<g class="node" data-id="lights_c" text-anchor="middle" fill="#e5f2ef" font-size="14">
+  <title>Light cues</title>
+  <rect x="162" y="182" width="134" height="52" rx="9" fill="#194135" stroke="#6aceab" stroke-width="1.4"/>
+  <text xml:space="preserve" x="229" y="213">Light cues</text>
+</g>
+</svg>
+</g>
+<g class="component-tile" data-component="5" transform="translate(480 687)">
+  <rect x="0.5" y="0.5" width="419" height="277" rx="14" fill="#173040" stroke="#3c5867"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="278" viewBox="0 0 420 278" role="img" aria-labelledby="tile-5-title tile-5-desc" font-family="DejaVu Sans Mono, monospace">
+<title id="tile-5-title">Directed graph</title>
+<desc id="tile-5-desc">3 nodes and 2 directed edges in 2 layers. Orange arcs connect nodes within a cycle.</desc>
+<defs>
+  <marker id="tile-5-arrow" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#a5c4d3"/></marker>
+  <marker id="tile-5-return" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#ffa56d"/></marker>
+</defs>
+<g aria-hidden="true" font-size="12" fill="#9bb8bd" text-anchor="end">
+  <text x="47" y="74">01</text>
+  <text x="47" y="212">02</text>
+</g>
+<g fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <path class="edge" data-from="shuttle_a" data-to="shuttle_b" stroke="#a5c4d3" marker-end="url(#tile-5-arrow)" d="M215 96 V108 C215 139 144 139 144 170 V180"/>
+  <path class="edge" data-from="shuttle_a" data-to="shuttle_c" stroke="#a5c4d3" marker-end="url(#tile-5-arrow)" d="M243 96 V108 C243 139 314 139 314 170 V180"/>
+</g>
+<g class="node" data-id="shuttle_a" text-anchor="middle" fill="#0b2d30" font-size="14">
+  <title>Parking lot</title>
+  <rect x="157" y="44" width="144" height="52" rx="9" fill="#7edcc4" stroke="#6aceab" stroke-width="1.4"/>
+  <text xml:space="preserve" x="229" y="75">Parking lot</text>
+</g>
+<g class="node" data-id="shuttle_b" text-anchor="middle" fill="#e5f2ef" font-size="14">
+  <title>East gate</title>
+  <rect x="81" y="182" width="126" height="52" rx="9" fill="#194135" stroke="#6aceab" stroke-width="1.4"/>
+  <text xml:space="preserve" x="144" y="213">East gate</text>
+</g>
+<g class="node" data-id="shuttle_c" text-anchor="middle" fill="#e5f2ef" font-size="14">
+  <title>West gate</title>
+  <rect x="251" y="182" width="126" height="52" rx="9" fill="#194135" stroke="#6aceab" stroke-width="1.4"/>
+  <text xml:space="preserve" x="314" y="213">West gate</text>
+</g>
+</svg>
+</g>
+</svg>
+</svg>

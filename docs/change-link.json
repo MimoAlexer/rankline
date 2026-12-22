@@ -1,0 +1,85 @@
+{
+  "schema": 1,
+  "title": "Crossing the city",
+  "direction": "tb",
+  "canvas": {"width": 562, "height": 797},
+  "selection": {"mode": "corridor", "start": "west", "original_nodes": 10, "original_edges": 14, "target": "gate", "detour": 1, "distance": 3, "shortest_paths": "3"},
+  "corridor_analysis": {
+    "next_detour": 2,
+    "nodes": [
+      {"id": "bridge", "from_start": 1, "to_target": 2, "previous": 8, "next": 5, "extra": 0, "selected": true},
+      {"id": "depot", "from_start": null, "to_target": 4, "previous": null, "next": 6, "extra": null, "selected": false},
+      {"id": "gate", "from_start": 3, "to_target": 0, "previous": 5, "next": null, "extra": 0, "selected": true},
+      {"id": "hill", "from_start": 1, "to_target": 2, "previous": 8, "next": 7, "extra": 0, "selected": true},
+      {"id": "library", "from_start": 2, "to_target": 2, "previous": 6, "next": 5, "extra": 1, "selected": true},
+      {"id": "market", "from_start": 2, "to_target": 1, "previous": 0, "next": 2, "extra": 0, "selected": true},
+      {"id": "north", "from_start": 1, "to_target": 3, "previous": 8, "next": 4, "extra": 1, "selected": true},
+      {"id": "quay", "from_start": 2, "to_target": 1, "previous": 0, "next": 2, "extra": 0, "selected": true},
+      {"id": "west", "from_start": 0, "to_target": 3, "previous": null, "next": 0, "extra": 0, "selected": true},
+      {"id": "woods", "from_start": null, "to_target": 5, "previous": null, "next": 1, "extra": null, "selected": false}
+    ],
+    "edges": [
+      {"from": 0, "to": 5, "cost": 1, "extra": 0, "selected": true},
+      {"from": 0, "to": 7, "cost": 1, "extra": 0, "selected": true},
+      {"from": 1, "to": 6, "cost": 1, "extra": null, "selected": false},
+      {"from": 1, "to": 9, "cost": 1, "extra": null, "selected": false},
+      {"from": 3, "to": 7, "cost": 1, "extra": 0, "selected": true},
+      {"from": 4, "to": 5, "cost": 1, "extra": 1, "selected": true},
+      {"from": 5, "to": 0, "cost": 1, "extra": 2, "selected": false},
+      {"from": 5, "to": 2, "cost": 1, "extra": 0, "selected": true},
+      {"from": 6, "to": 4, "cost": 1, "extra": 1, "selected": true},
+      {"from": 7, "to": 2, "cost": 1, "extra": 0, "selected": true},
+      {"from": 8, "to": 0, "cost": 1, "extra": 0, "selected": true},
+      {"from": 8, "to": 3, "cost": 1, "extra": 0, "selected": true},
+      {"from": 8, "to": 6, "cost": 1, "extra": 1, "selected": true},
+      {"from": 9, "to": 1, "cost": 1, "extra": null, "selected": false}
+    ]
+  },
+  "nodes": [
+    {"id": "bridge", "label": "Bridge", "bounds": [244,287,112,52]},
+    {"id": "gate", "label": "East Gate", "bounds": [231,701,126,52]},
+    {"id": "hill", "label": "Hill Park", "bounds": [400,287,126,52]},
+    {"id": "library", "label": "Library", "bounds": [139,425,112,52]},
+    {"id": "market", "label": "Market", "bounds": [197,563,112,52]},
+    {"id": "north", "label": "North End", "bounds": [74,287,126,52]},
+    {"id": "quay", "label": "Quay", "bounds": [309,425,112,52]},
+    {"id": "west", "label": "West Station", "bounds": [224,103,152,52]}
+  ],
+  "components": [
+    [0],
+    [1],
+    [2],
+    [3],
+    [4],
+    [5],
+    [6],
+    [7]
+  ],
+  "layers": [
+    [7],
+    [5,0,2],
+    [3,8,6],
+    [4,9],
+    [1]
+  ],
+  "paths": [
+    [0,8,4],
+    [0,6],
+    [2,6],
+    [3,4],
+    [4,1],
+    [5,3],
+    [6,9,1],
+    [7,0],
+    [7,2],
+    [7,5]
+  ],
+  "edge_labels": [
+    null, null, null, null, null, null, null,
+    {"text": "Tram 7", "bounds": [267,208,66,26]},
+    {"text": "Bus 2", "bounds": [362,208,58,26]}, null
+  ],
+  "crossings_before": 5,
+  "crossings_after": 0,
+  "optimal": true
+}

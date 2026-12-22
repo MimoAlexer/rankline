@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "title": "Crossing the city",
+  "direction": "tb",
+  "canvas": {"width": 431, "height": 1021},
+  "selection": {"mode": "corridor", "start": "west", "original_nodes": 10, "original_edges": 14, "target": "gate", "detour": 2, "distance": 3, "shortest_paths": "3"},
+  "overview": {
+    "nodes": [
+      {"id": "bridge", "label": "Bridge"},
+      {"id": "gate", "label": "East Gate"},
+      {"id": "hill", "label": "Hill Park"},
+      {"id": "library", "label": "Library"},
+      {"id": "market", "label": "Market"},
+      {"id": "north", "label": "North End"},
+      {"id": "quay", "label": "Quay"},
+      {"id": "west", "label": "West Station"}
+    ],
+    "components": [
+      [0,4],
+      [1],
+      [2],
+      [3],
+      [5],
+      [6],
+      [7]
+    ],
+    "edges": [
+      {"from": 0, "to": 4, "label": null, "path": null},
+      {"from": 0, "to": 6, "label": null, "path": 1},
+      {"from": 2, "to": 6, "label": null, "path": 2},
+      {"from": 3, "to": 4, "label": null, "path": 3},
+      {"from": 4, "to": 0, "label": null, "path": null},
+      {"from": 4, "to": 1, "label": null, "path": 0},
+      {"from": 5, "to": 3, "label": null, "path": 4},
+      {"from": 6, "to": 1, "label": null, "path": 5},
+      {"from": 7, "to": 0, "label": "Tram 7", "path": 6},
+      {"from": 7, "to": 2, "label": "Bus 2", "path": 7},
+      {"from": 7, "to": 5, "label": null, "path": 8}
+    ]
+  },
+  "nodes": [
+    {"id": "bridge", "label": "Cycle (2 nodes)\nBridge\nMarket", "bounds": [206,609,180,92]},
+    {"id": "gate", "label": "East Gate", "bounds": [193,925,126,52]},
+    {"id": "hill", "label": "Hill Park", "bounds": [74,287,126,52]},
+    {"id": "library", "label": "Library", "bounds": [227,471,112,52]},
+    {"id": "north", "label": "North End", "bounds": [244,287,126,52]},
+    {"id": "quay", "label": "Quay", "bounds": [163,787,112,52]},
+    {"id": "west", "label": "West Station", "bounds": [203,103,152,52]}
+  ],
+  "components": [
+    [0],
+    [1],
+    [2],
+    [3],
+    [4],
+    [5],
+    [6]
+  ],
+  "layers": [
+    [6],
+    [2,4,10],
+    [8,3,11],
+    [9,0],
+    [5,7],
+    [1]
+  ],
+  "paths": [
+    [0,7,1],
+    [0,5],
+    [2,8,9,5],
+    [3,0],
+    [4,3],
+    [5,1],
+    [6,10,11,0],
+    [6,2],
+    [6,4]
+  ],
+  "edge_labels": [
+    null, null, null, null, null, null,
+    {"text": "Tram 7", "bounds": [321,392,66,26]},
+    {"text": "Bus 2", "bounds": [169,208,58,26]},
+    null
+  ],
+  "crossings_before": 3,
+  "crossings_after": 0,
+  "optimal": true
+}

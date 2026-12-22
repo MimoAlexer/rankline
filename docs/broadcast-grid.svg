@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" role="img" aria-labelledby="sheet-title sheet-desc" font-family="DejaVu Sans Mono, monospace">
+<title id="sheet-title">Live broadcast checklist</title>
+<desc id="sheet-desc">4 independent components in 2 columns. Each diagram has its own layer numbering.</desc>
+<rect width="1920" height="1080" fill="#f8faf9"/>
+<svg width="1920" height="1080" viewBox="0 0 1814 779" preserveAspectRatio="xMidYMid meet">
+<g font-family="DejaVu Sans, sans-serif" fill="#193242" font-size="24" font-weight="bold" xml:space="preserve">
+  <text x="32" y="47">Live broadcast checklist</text>
+</g>
+<path d="M32 68 H1782" stroke="#ccd9d7"/>
+<g aria-hidden="true" font-size="12" fill="#5c7876" text-anchor="end">
+</g>
+<g class="component-tile" data-component="0" transform="translate(24 106)">
+  <rect x="0.5" y="0.5" width="1321" height="277" rx="14" fill="#ffffff" stroke="#ccd9d7"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1322" height="278" viewBox="0 0 1322 278" role="img" aria-labelledby="tile-0-title tile-0-desc" font-family="DejaVu Sans Mono, monospace">
+<title id="tile-0-title">Directed graph</title>
+<desc id="tile-0-desc">9 nodes and 8 directed edges in 2 layers. Orange arcs connect nodes within a cycle.</desc>
+<defs>
+  <marker id="tile-0-arrow" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#506d7b"/></marker>
+  <marker id="tile-0-return" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#b75328"/></marker>
+</defs>
+<g aria-hidden="true" font-size="12" fill="#5c7876" text-anchor="end">
+  <text x="47" y="74">01</text>
+  <text x="47" y="212">02</text>
+</g>
+<g fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <path class="edge" data-from="audio_a" data-to="audio_mix" stroke="#506d7b" marker-end="url(#tile-0-arrow)" d="M130 96 V108 C130 139 635 139 635 170 V180"/>
+  <path class="edge" data-from="audio_b" data-to="audio_mix" stroke="#506d7b" marker-end="url(#tile-0-arrow)" d="M286 96 V108 C286 139 647 139 647 170 V180"/>
+  <path class="edge" data-from="audio_c" data-to="audio_mix" stroke="#506d7b" marker-end="url(#tile-0-arrow)" d="M442 96 V108 C442 139 659 139 659 170 V180"/>
+  <path class="edge" data-from="audio_d" data-to="audio_mix" stroke="#506d7b" marker-end="url(#tile-0-arrow)" d="M598 96 V108 C598 139 671 139 671 170 V180"/>
+  <path class="edge" data-from="audio_e" data-to="audio_mix" stroke="#506d7b" marker-end="url(#tile-0-arrow)" d="M754 96 V108 C754 139 683 139 683 170 V180"/>
+  <path class="edge" data-from="audio_f" data-to="audio_mix" stroke="#506d7b" marker-end="url(#tile-0-arrow)" d="M910 96 V108 C910 139 695 139 695 170 V180"/>
+  <path class="edge" data-from="audio_g" data-to="audio_mix" stroke="#506d7b" marker-end="url(#tile-0-arrow)" d="M1068 96 V108 C1068 139 707 139 707 170 V180"/>
+  <path class="edge" data-from="audio_h" data-to="audio_mix" stroke="#506d7b" marker-end="url(#tile-0-arrow)" d="M1228 96 V108 C1228 139 719 139 719 170 V180"/>
+</g>
+<g class="node" data-id="audio_a" text-anchor="middle" fill="#ffffff" font-size="14">
+  <title>Host</title>
+  <rect x="74" y="44" width="112" height="52" rx="9" fill="#105e61" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="130" y="75">Host</text>
+</g>
+<g class="node" data-id="audio_b" text-anchor="middle" fill="#ffffff" font-size="14">
+  <title>Guest</title>
+  <rect x="230" y="44" width="112" height="52" rx="9" fill="#105e61" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="286" y="75">Guest</text>
+</g>
+<g class="node" data-id="audio_c" text-anchor="middle" fill="#ffffff" font-size="14">
+  <title>Guitar</title>
+  <rect x="386" y="44" width="112" height="52" rx="9" fill="#105e61" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="442" y="75">Guitar</text>
+</g>
+<g class="node" data-id="audio_d" text-anchor="middle" fill="#ffffff" font-size="14">
+  <title>Bass</title>
+  <rect x="542" y="44" width="112" height="52" rx="9" fill="#105e61" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="598" y="75">Bass</text>
+</g>
+<g class="node" data-id="audio_e" text-anchor="middle" fill="#ffffff" font-size="14">
+  <title>Drums</title>
+  <rect x="698" y="44" width="112" height="52" rx="9" fill="#105e61" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="754" y="75">Drums</text>
+</g>
+<g class="node" data-id="audio_f" text-anchor="middle" fill="#ffffff" font-size="14">
+  <title>Keys</title>
+  <rect x="854" y="44" width="112" height="52" rx="9" fill="#105e61" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="910" y="75">Keys</text>
+</g>
+<g class="node" data-id="audio_g" text-anchor="middle" fill="#ffffff" font-size="14">
+  <title>Audience</title>
+  <rect x="1010" y="44" width="116" height="52" rx="9" fill="#105e61" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="1068" y="75">Audience</text>
+</g>
+<g class="node" data-id="audio_h" text-anchor="middle" fill="#ffffff" font-size="14">
+  <title>Playback</title>
+  <rect x="1170" y="44" width="116" height="52" rx="9" fill="#105e61" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="1228" y="75">Playback</text>
+</g>
+<g class="node" data-id="audio_mix" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Mix the program audio</title>
+  <rect x="560" y="182" width="234" height="52" rx="9" fill="#dcf3ea" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="677" y="213">Mix the program audio</text>
+</g>
+</svg>
+</g>
+<g class="component-tile" data-component="1" transform="translate(1370 83)">
+  <rect x="0.5" y="0.5" width="419" height="323" rx="14" fill="#ffffff" stroke="#ccd9d7"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="324" viewBox="0 0 420 324" role="img" aria-labelledby="tile-1-title tile-1-desc" font-family="DejaVu Sans Mono, monospace">
+<title id="tile-1-title">Directed graph</title>
+<desc id="tile-1-desc">2 nodes and 1 directed edge in 2 layers. Orange arcs connect nodes within a cycle.</desc>
+<defs>
+  <marker id="tile-1-arrow" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#506d7b"/></marker>
+  <marker id="tile-1-return" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#b75328"/></marker>
+</defs>
+<g aria-hidden="true" font-size="12" fill="#5c7876" text-anchor="end">
+  <text x="47" y="74">01</text>
+  <text x="47" y="258">02</text>
+</g>
+<g fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <path class="edge" data-from="backup_a" data-to="backup_b" stroke="#506d7b" marker-end="url(#tile-1-arrow)" d="M229 96 V108 C229 128 229 128 229 149 V175 C229 195 229 195 229 216 V226"/>
+</g>
+<g class="edge-label" data-from="backup_a" data-to="backup_b" text-anchor="middle" font-size="12" fill="#193242">
+  <title>Ten seconds recorded</title>
+  <rect x="140" y="149" width="178" height="26" rx="6" stroke="#b9ced1" fill="#f1f6f6"/>
+  <text xml:space="preserve" x="229" y="166">Ten seconds recorded</text>
+</g>
+<g class="node" data-id="backup_a" text-anchor="middle" fill="#ffffff" font-size="14">
+  <title>Arm both recorders</title>
+  <rect x="126" y="44" width="206" height="52" rx="9" fill="#105e61" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="229" y="75">Arm both recorders</text>
+</g>
+<g class="node" data-id="backup_b" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Review a test clip</title>
+  <rect x="126" y="228" width="206" height="52" rx="9" fill="#dcf3ea" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="229" y="259">Review a test clip</text>
+</g>
+</svg>
+</g>
+<g class="component-tile" data-component="2" transform="translate(475 454)">
+  <rect x="0.5" y="0.5" width="419" height="277" rx="14" fill="#ffffff" stroke="#ccd9d7"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="278" viewBox="0 0 420 278" role="img" aria-labelledby="tile-2-title tile-2-desc" font-family="DejaVu Sans Mono, monospace">
+<title id="tile-2-title">Directed graph</title>
+<desc id="tile-2-desc">3 nodes and 2 directed edges in 2 layers. Orange arcs connect nodes within a cycle.</desc>
+<defs>
+  <marker id="tile-2-arrow" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#506d7b"/></marker>
+  <marker id="tile-2-return" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#b75328"/></marker>
+</defs>
+<g aria-hidden="true" font-size="12" fill="#5c7876" text-anchor="end">
+  <text x="47" y="74">01</text>
+  <text x="47" y="212">02</text>
+</g>
+<g fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <path class="edge" data-from="camera_a" data-to="camera_c" stroke="#506d7b" marker-end="url(#tile-2-arrow)" d="M147 96 V108 C147 139 209 139 209 170 V180"/>
+  <path class="edge" data-from="camera_b" data-to="camera_c" stroke="#506d7b" marker-end="url(#tile-2-arrow)" d="M312 96 V108 C312 139 249 139 249 170 V180"/>
+</g>
+<g class="node" data-id="camera_a" text-anchor="middle" fill="#ffffff" font-size="14">
+  <title>Wide view</title>
+  <rect x="84" y="44" width="126" height="52" rx="9" fill="#105e61" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="147" y="75">Wide view</text>
+</g>
+<g class="node" data-id="camera_b" text-anchor="middle" fill="#ffffff" font-size="14">
+  <title>Close-up</title>
+  <rect x="254" y="44" width="116" height="52" rx="9" fill="#105e61" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="312" y="75">Close-up</text>
+</g>
+<g class="node" data-id="camera_c" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Set video switcher</title>
+  <rect x="126" y="182" width="206" height="52" rx="9" fill="#dcf3ea" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="229" y="213">Set video switcher</text>
+</g>
+</svg>
+</g>
+<g class="component-tile" data-component="3" transform="translate(919 431)">
+  <rect x="0.5" y="0.5" width="419" height="323" rx="14" fill="#ffffff" stroke="#ccd9d7"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="324" viewBox="0 0 420 324" role="img" aria-labelledby="tile-3-title tile-3-desc" font-family="DejaVu Sans Mono, monospace">
+<title id="tile-3-title">Directed graph</title>
+<desc id="tile-3-desc">2 nodes and 1 directed edge in 2 layers. Orange arcs connect nodes within a cycle.</desc>
+<defs>
+  <marker id="tile-3-arrow" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#506d7b"/></marker>
+  <marker id="tile-3-return" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#b75328"/></marker>
+</defs>
+<g aria-hidden="true" font-size="12" fill="#5c7876" text-anchor="end">
+  <text x="47" y="74">01</text>
+  <text x="47" y="258">02</text>
+</g>
+<g fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <path class="edge" data-from="text_a" data-to="text_b" stroke="#506d7b" marker-end="url(#tile-3-arrow)" d="M229 96 V108 C229 128 229 128 229 149 V175 C229 195 229 195 229 216 V226"/>
+</g>
+<g class="edge-label" data-from="text_a" data-to="text_b" text-anchor="middle" font-size="12" fill="#193242">
+  <title>In sync</title>
+  <rect x="192" y="149" width="74" height="26" rx="6" stroke="#b9ced1" fill="#f1f6f6"/>
+  <text xml:space="preserve" x="229" y="166">In sync</text>
+</g>
+<g class="node" data-id="text_a" text-anchor="middle" fill="#ffffff" font-size="14">
+  <title>Check caption feed</title>
+  <rect x="126" y="44" width="206" height="52" rx="9" fill="#105e61" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="229" y="75">Check caption feed</text>
+</g>
+<g class="node" data-id="text_b" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Confirm timing</title>
+  <rect x="144" y="228" width="170" height="52" rx="9" fill="#dcf3ea" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="229" y="259">Confirm timing</text>
+</g>
+</svg>
+</g>
+</svg>
+</svg>

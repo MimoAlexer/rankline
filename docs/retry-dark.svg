@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1064" height="317" viewBox="0 0 1064 317" role="img" aria-labelledby="title desc" font-family="DejaVu Sans Mono, monospace">
+<title id="title">Message delivery</title>
+<desc id="desc">5 nodes and 5 directed edges in 3 layers. Orange arcs connect nodes within a cycle.</desc>
+<defs>
+  <marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#a5c4d3"/></marker>
+  <marker id="return" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#ffa56d"/></marker>
+</defs>
+<rect width="1064" height="317" fill="#101b25"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#e5f2ef" font-size="24" font-weight="bold" xml:space="preserve">
+  <text x="32" y="47">Message delivery</text>
+</g>
+<path d="M32 68 H1032" stroke="#3c5867"/>
+<g aria-hidden="true" font-size="12" fill="#9bb8bd" text-anchor="end">
+  <text x="111" y="110" text-anchor="middle">01</text>
+  <text x="464" y="110" text-anchor="middle">02</text>
+  <text x="948" y="110" text-anchor="middle">03</text>
+</g>
+<rect class="cycle" x="252" y="121" width="392" height="172" rx="16" stroke="#cf8f65" fill="#362b28"/>
+<g fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <path class="edge" data-from="HTTP target" data-to="done" stroke="#a5c4d3" marker-end="url(#arrow)" d="M540 159 H644 C664 159 664 159 685 159 H823 C843 159 843 159 864 159 H874"/>
+  <path class="edge" data-from="HTTP target" data-to="wait" stroke="#ffa56d" marker-end="url(#return)" d="M388 176 H321 Q311 176 311 186 V228 Q311 238 321 238 H386"/>
+  <path class="edge" data-from="inbox" data-to="HTTP target" stroke="#a5c4d3" marker-end="url(#arrow)" d="M178 159 H190 C221 159 221 159 252 159 H386"/>
+  <path class="edge" data-from="wait" data-to="HTTP target" stroke="#ffa56d" marker-end="url(#return)" d="M540 238 H591 Q601 238 601 228 V186 Q601 176 591 176 H542"/>
+  <path class="edge" data-from="wait" data-to="dead" stroke="#a5c4d3" marker-end="url(#arrow)" d="M540 255 H644 C664 255 664 255 685 255 H823 C843 255 843 255 864 255 H874"/>
+</g>
+<g class="edge-label" data-from="HTTP target" data-to="done" text-anchor="middle" font-size="12" fill="#e5f2ef">
+  <title>2xx</title>
+  <rect x="733" y="146" width="42" height="26" rx="6" stroke="#527487" fill="#1d3442"/>
+  <text xml:space="preserve" x="754" y="163">2xx</text>
+</g>
+<g class="edge-label" data-from="HTTP target" data-to="wait" text-anchor="middle" font-size="12" fill="#ffd9b8">
+  <title>Retryable</title>
+  <rect x="266" y="194" width="90" height="26" rx="6" stroke="#cf8f65" fill="#432d24"/>
+  <text xml:space="preserve" x="311" y="211">Retryable</text>
+</g>
+<g class="edge-label" data-from="wait" data-to="HTTP target" text-anchor="middle" font-size="12" fill="#ffd9b8">
+  <title>Retry</title>
+  <rect x="572" y="194" width="58" height="26" rx="6" stroke="#cf8f65" fill="#432d24"/>
+  <text xml:space="preserve" x="601" y="211">Retry</text>
+</g>
+<g class="edge-label" data-from="wait" data-to="dead" text-anchor="middle" font-size="12" fill="#e5f2ef">
+  <title>Out of attempts</title>
+  <rect x="685" y="242" width="138" height="26" rx="6" stroke="#527487" fill="#1d3442"/>
+  <text xml:space="preserve" x="754" y="259">Out of attempts</text>
+</g>
+<g class="node" data-id="HTTP target" text-anchor="middle" fill="#e5f2ef" font-size="14">
+  <title>Post request</title>
+  <rect x="388" y="133" width="152" height="52" rx="9" fill="#173040" stroke="#68889c" stroke-width="1.4"/>
+  <text xml:space="preserve" x="464" y="164">Post request</text>
+</g>
+<g class="node" data-id="dead" text-anchor="middle" fill="#e5f2ef" font-size="14">
+  <title>Dead letter</title>
+  <rect x="876" y="229" width="144" height="52" rx="9" fill="#194135" stroke="#6aceab" stroke-width="1.4"/>
+  <text xml:space="preserve" x="948" y="260">Dead letter</text>
+</g>
+<g class="node" data-id="done" text-anchor="middle" fill="#e5f2ef" font-size="14">
+  <title>Acknowledge</title>
+  <rect x="876" y="133" width="144" height="52" rx="9" fill="#194135" stroke="#6aceab" stroke-width="1.4"/>
+  <text xml:space="preserve" x="948" y="164">Acknowledge</text>
+</g>
+<g class="node" data-id="inbox" text-anchor="middle" fill="#0b2d30" font-size="14">
+  <title>Read queue</title>
+  <rect x="44" y="133" width="134" height="52" rx="9" fill="#7edcc4" stroke="#6aceab" stroke-width="1.4"/>
+  <text xml:space="preserve" x="111" y="164">Read queue</text>
+</g>
+<g class="node" data-id="wait" text-anchor="middle" fill="#e5f2ef" font-size="14">
+  <title>Backoff</title>
+  <rect x="388" y="229" width="152" height="52" rx="9" fill="#173040" stroke="#68889c" stroke-width="1.4"/>
+  <text xml:space="preserve" x="464" y="260">Backoff</text>
+</g>
+</svg>

@@ -1,0 +1,25 @@
+direction tb
+title "Episode masters & archive"
+
+node edit "Revise"
+node host "Host mic"
+node mono "Mono mix"
+node publish "Publish episode"
+node review "Listen back"
+node sound "Music & effects"
+node stereo "Stereo mix"
+node store "Audio library"
+
+edit -> review
+host -> mono "Mix"
+host -> stereo "Mix"
+host -> store "Archive"
+mono -> review
+mono -> store "Archive"
+review -> edit "Changes"
+review -> publish "Approved"
+sound -> mono "Mix"
+sound -> stereo "Mix"
+sound -> store "Archive"
+stereo -> review
+stereo -> store "Archive"

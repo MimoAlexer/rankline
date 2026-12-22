@@ -1,0 +1,198 @@
+{
+  "schema": 1,
+  "comparison_view": "both",
+  "arrangement": "side-by-side",
+  "canvas": {"width": 941, "height": 521},
+  "viewport": {"width": 1280, "height": 720, "scale": [1280, 941]},
+  "order_comparison": {"shared_nodes": 5, "comparable_pairs": 4, "inversions": 0, "moved_layers": []},
+  "comparison": {
+    "schema": 1,
+    "equal": false,
+    "before": {"title": "Broadcast channels", "direction": "tb", "nodes": 5, "edges": 6},
+    "after": {"title": "Broadcast channels", "direction": "tb", "nodes": 5, "edges": 6},
+    "nodes": [],
+    "edges": [
+      {"from": "a", "to": "x", "change": "relabeled", "before": "", "after": "Live"},
+      {"from": "a", "to": "y", "change": "relabeled", "before": "", "after": "Backup"},
+      {"from": "a", "to": "z", "change": "relabeled", "before": "", "after": "Backup"},
+      {"from": "b", "to": "x", "change": "relabeled", "before": "", "after": "Backup"},
+      {"from": "b", "to": "y", "change": "relabeled", "before": "", "after": "Live"},
+      {"from": "b", "to": "z", "change": "relabeled", "before": "", "after": "Live"}
+    ]
+  },
+  "panels": [
+    {
+      "view": "before",
+      "offset": [0, 100],
+      "layout": {
+        "schema": 1,
+        "title": "Broadcast channels",
+        "direction": "lr",
+        "canvas": {"width": 425, "height": 413},
+        "geometry": {
+          "title_lines": ["Broadcast channels"],
+          "node_lines": [
+            ["Studio A"],
+            ["Studio B"],
+            ["Local"],
+            ["National"],
+            ["Remote"]
+          ],
+          "panels": [],
+          "edges": [
+            {"kind": "forward", "from_port": [169,195], "to_port": [255,153], "d": "M169 195 H181 C212 195 212 153 243 153 H253", "label_lines": []},
+            {"kind": "forward", "from_port": [169,207], "to_port": [255,249], "d": "M169 207 H181 C212 207 212 249 243 249 H253", "label_lines": []},
+            {"kind": "forward", "from_port": [169,219], "to_port": [255,345], "d": "M169 219 H181 C212 219 212 345 243 345 H253", "label_lines": []},
+            {"kind": "forward", "from_port": [169,291], "to_port": [255,165], "d": "M169 291 H181 C212 291 212 165 243 165 H253", "label_lines": []},
+            {"kind": "forward", "from_port": [169,303], "to_port": [255,261], "d": "M169 303 H181 C212 303 212 261 243 261 H253", "label_lines": []},
+            {"kind": "forward", "from_port": [169,315], "to_port": [255,357], "d": "M169 315 H181 C212 315 212 357 243 357 H253", "label_lines": []}
+          ],
+          "crossing_points": [
+            [212.000,228.000],
+            [204.962,255.000],
+            [212.000,282.000]
+          ]
+        },
+        "crossing_details": {
+          "boundaries": [
+            {"before": 3, "after": 3, "example": [2,3]}
+          ],
+          "edges": [
+            {"before": 0, "after": 0},
+            {"before": 1, "after": 1},
+            {"before": 2, "after": 2},
+            {"before": 2, "after": 2},
+            {"before": 1, "after": 1},
+            {"before": 0, "after": 0}
+          ],
+          "pairs": {"limit": 3, "offset": 0, "remaining": 0, "items": [
+            {"boundary": 0, "edges": [1,3]},
+            {"boundary": 0, "edges": [2,3]},
+            {"boundary": 0, "edges": [2,4]}
+          ]}
+        },
+        "nodes": [
+          {"id": "a", "label": "Studio A", "bounds": [53,181,116,52]},
+          {"id": "b", "label": "Studio B", "bounds": [53,277,116,52]},
+          {"id": "x", "label": "Local", "bounds": [255,133,116,52]},
+          {"id": "y", "label": "National", "bounds": [255,229,116,52]},
+          {"id": "z", "label": "Remote", "bounds": [255,325,116,52]}
+        ],
+        "components": [
+          [0],
+          [1],
+          [2],
+          [3],
+          [4]
+        ],
+        "layers": [
+          [0,1],
+          [2,3,4]
+        ],
+        "paths": [
+          [0,2],
+          [0,3],
+          [0,4],
+          [1,2],
+          [1,3],
+          [1,4]
+        ],
+        "edge_labels": [
+          null, null, null, null, null, null
+        ],
+        "crossings_before": 3,
+        "crossings_after": 3,
+        "optimal": true
+      }
+    },
+    {
+      "view": "after",
+      "offset": [449, 100],
+      "layout": {
+        "schema": 1,
+        "title": "Broadcast channels",
+        "direction": "lr",
+        "canvas": {"width": 492, "height": 421},
+        "geometry": {
+          "title_lines": ["Broadcast channels"],
+          "node_lines": [
+            ["Studio A"],
+            ["Studio B"],
+            ["Local"],
+            ["National"],
+            ["Remote"]
+          ],
+          "panels": [],
+          "edges": [
+            {"kind": "forward", "from_port": [160,199], "to_port": [332,157], "d": "M160 199 H172 C192 199 192 154 213 154 H279 C299 154 299 157 320 157 H330", "label_lines": ["Live"]},
+            {"kind": "forward", "from_port": [160,211], "to_port": [332,253], "d": "M160 211 H172 C192 211 192 196 213 196 H279 C299 196 299 253 320 253 H330", "label_lines": ["Backup"]},
+            {"kind": "forward", "from_port": [160,223], "to_port": [332,349], "d": "M160 223 H172 C192 223 192 280 213 280 H279 C299 280 299 349 320 349 H330", "label_lines": ["Backup"]},
+            {"kind": "forward", "from_port": [160,295], "to_port": [332,169], "d": "M160 295 H172 C192 295 192 238 213 238 H279 C299 238 299 169 320 169 H330", "label_lines": ["Backup"]},
+            {"kind": "forward", "from_port": [160,307], "to_port": [332,265], "d": "M160 307 H172 C192 307 192 322 213 322 H279 C299 322 299 265 320 265 H330", "label_lines": ["Live"]},
+            {"kind": "forward", "from_port": [160,319], "to_port": [332,361], "d": "M160 319 H172 C192 319 192 364 213 364 H279 C299 364 299 361 320 361 H330", "label_lines": ["Live"]}
+          ],
+          "crossing_points": [
+            [295.609,215.000],
+            [194.891,259.000],
+            [295.609,303.000]
+          ]
+        },
+        "crossing_details": {
+          "boundaries": [
+            {"before": 3, "after": 3, "example": [2,3]}
+          ],
+          "edges": [
+            {"before": 0, "after": 0},
+            {"before": 1, "after": 1},
+            {"before": 2, "after": 2},
+            {"before": 2, "after": 2},
+            {"before": 1, "after": 1},
+            {"before": 0, "after": 0}
+          ],
+          "pairs": {"limit": 3, "offset": 0, "remaining": 0, "items": [
+            {"boundary": 0, "edges": [1,3]},
+            {"boundary": 0, "edges": [2,3]},
+            {"boundary": 0, "edges": [2,4]}
+          ]}
+        },
+        "nodes": [
+          {"id": "a", "label": "Studio A", "bounds": [44,185,116,52]},
+          {"id": "b", "label": "Studio B", "bounds": [44,281,116,52]},
+          {"id": "x", "label": "Local", "bounds": [332,137,116,52]},
+          {"id": "y", "label": "National", "bounds": [332,233,116,52]},
+          {"id": "z", "label": "Remote", "bounds": [332,329,116,52]}
+        ],
+        "components": [
+          [0],
+          [1],
+          [2],
+          [3],
+          [4]
+        ],
+        "layers": [
+          [0,1],
+          [2,3,4]
+        ],
+        "paths": [
+          [0,2],
+          [0,3],
+          [0,4],
+          [1,2],
+          [1,3],
+          [1,4]
+        ],
+        "edge_labels": [
+          {"text": "Live", "bounds": [221,141,50,26]},
+          {"text": "Backup", "bounds": [213,183,66,26]},
+          {"text": "Backup", "bounds": [213,267,66,26]},
+          {"text": "Backup", "bounds": [213,225,66,26]},
+          {"text": "Live", "bounds": [221,309,50,26]},
+          {"text": "Live", "bounds": [221,351,50,26]}
+        ],
+        "crossings_before": 3,
+        "crossings_after": 3,
+        "optimal": true
+      }
+    }
+  ]
+}

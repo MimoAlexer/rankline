@@ -1,0 +1,78 @@
+{
+  "schema": 1,
+  "title": "Second show",
+  "direction": "lr",
+  "canvas": {"width": 624, "height": 605},
+  "order_reuse": {"chains": 2, "matched": 8, "missing": ["d", "v"], "pairs": [[0,1], [2,0], [3,2], [6,8], [8,9]]},
+  "precedence": [
+    [0,1],
+    [2,0],
+    [3,2],
+    [6,8],
+    [8,9]
+  ],
+  "initial_layers": [
+    [3,2,0,1,4],
+    [5,6,8,9,10],
+    [7]
+  ],
+  "crossing_details": {
+    "boundaries": [
+      {"before": 2, "after": 1, "example": [0,1]},
+      {"before": 0, "after": 0, "example": null}
+    ],
+    "edges": [
+      {"before": 1, "after": 1},
+      {"before": 1, "after": 1},
+      {"before": 1, "after": 0},
+      {"before": 1, "after": 0},
+      {"before": 0, "after": 0},
+      {"before": 0, "after": 0}
+    ]
+  },
+  "nodes": [
+    {"id": "a", "label": "Piano", "bounds": [44,325,112,52]},
+    {"id": "b", "label": "Guitar", "bounds": [44,421,112,52]},
+    {"id": "c", "label": "Cello", "bounds": [44,229,112,52]},
+    {"id": "e", "label": "Voice", "bounds": [44,133,112,52]},
+    {"id": "f", "label": "Flute", "bounds": [44,517,112,52]},
+    {"id": "fx", "label": "Reverb", "bounds": [242,229,126,52]},
+    {"id": "u", "label": "Channel 1", "bounds": [242,133,126,52]},
+    {"id": "w", "label": "Channel 3", "bounds": [454,229,126,52]},
+    {"id": "x", "label": "Channel 4", "bounds": [242,325,126,52]},
+    {"id": "y", "label": "Channel 5", "bounds": [242,421,126,52]},
+    {"id": "z", "label": "Channel 6", "bounds": [242,517,126,52]}
+  ],
+  "components": [
+    [0],
+    [1],
+    [2],
+    [3],
+    [4],
+    [5],
+    [6],
+    [7],
+    [8],
+    [9],
+    [10]
+  ],
+  "layers": [
+    [3,2,0,1,4],
+    [6,5,8,9,10],
+    [7]
+  ],
+  "paths": [
+    [0,9],
+    [1,8],
+    [2,5],
+    [3,6],
+    [4,10],
+    [5,7]
+  ],
+  "edge_labels": [
+    null, null, null, null, null, null
+  ],
+  "crossings_before": 2,
+  "crossings_after": 1,
+  "optimal": true
+}

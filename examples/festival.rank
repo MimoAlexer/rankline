@@ -1,0 +1,47 @@
+title "Festival setup"
+
+# Sound. The monitors and microphones both feed the console.
+node audio_a "Monitors"
+node audio_b "Mic check"
+node audio_c "Backup feed"
+node audio_d "Sound desk"
+audio_a -> audio_d
+audio_b -> audio_c
+audio_b -> audio_d
+
+# Entry
+node badge_a "Guest list"
+node badge_b "Ticket scan"
+node badge_c "Wristbands"
+badge_a -> badge_c
+badge_b -> badge_c
+
+# Crew
+node crew_a "Crew check-in"
+node crew_b "Radio kit"
+node crew_c "Briefing"
+crew_a -> crew_b
+crew_a -> crew_c
+
+# Food service
+node food_a "Cold store"
+node food_b "Hot meals"
+node food_c "Staff tent"
+node food_d "Guest tent"
+food_a -> food_d
+food_b -> food_c
+food_b -> food_d
+
+# Lighting
+node lights_a "Power test"
+node lights_b "Rig check"
+node lights_c "Light cues"
+lights_a -> lights_c
+lights_b -> lights_c
+
+# Transport
+node shuttle_a "Parking lot"
+node shuttle_b "East gate"
+node shuttle_c "West gate"
+shuttle_a -> shuttle_b
+shuttle_a -> shuttle_c

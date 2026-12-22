@@ -1,0 +1,25 @@
+title "Film restoration"
+node ingest "Log reels"
+node survey "Inspect"
+node wash "Clean"
+node scan "Scan"
+node sync "Sync sound"
+node mix "Mix"
+node noise "Reduce noise"
+node repair "Repair frames"
+node grade "Color grade"
+node master "Master"
+node dcp "Cinema package"
+node proxy "Web copy"
+node check "Quality check"
+node store "Archive"
+node show "Premiere"
+node notes "Program notes"
+node catalog "Catalog"
+
+ingest -> survey -> wash -> scan -> repair -> grade -> master -> check
+scan -> noise -> sync -> mix -> check
+check -> dcp -> show
+check -> proxy -> store
+ingest -> catalog -> notes -> show
+catalog -> store

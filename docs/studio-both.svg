@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="pair-title pair-desc" font-family="DejaVu Sans Mono, monospace">
+<title id="pair-title">Graph revision comparison</title>
+<desc id="pair-desc">Baseline and current graph side by side. The counts combine nodes and directed links. Dotted strokes mark removals, heavy solid strokes mark additions and dashed strokes mark label changes.</desc>
+<rect width="1280" height="720" fill="#f8faf9"/>
+<svg width="1280" height="720" viewBox="0 0 941 521" preserveAspectRatio="xMidYMid meet">
+<g class="revision-key" font-size="12" font-weight="bold">
+  <text x="32" y="39" fill="#006948" data-change="added">+ 0 added</text>
+  <text x="324" y="39" fill="#6541a3" data-change="relabeled">~ 6 edited</text>
+  <text x="616" y="39" fill="#943821" data-change="removed">− 0 removed</text>
+</g>
+<path d="M437 56 V497" stroke="#ccd9d7"/>
+<g class="revision-heading" data-view="before" transform="translate(0 52)" fill="#193242">
+  <path d="M32 4 H393" stroke="#ccd9d7"/>
+  <text x="32" y="34" font-size="16" font-weight="bold">Baseline</text>
+  <text x="393" y="33" text-anchor="end" font-size="12">5 nodes · 6 links</text>
+</g>
+<g class="revision-panel" data-view="before" transform="translate(0 100)">
+<svg xmlns="http://www.w3.org/2000/svg" width="425" height="413" viewBox="0 0 425 413" role="img" aria-labelledby="before-title before-desc" font-family="DejaVu Sans Mono, monospace">
+<title id="before-title">Broadcast channels</title>
+<desc id="before-desc">5 nodes and 6 directed edges in 2 layers. Arcs within each layer connect nodes in a cycle. Baseline revision. Dotted marks indicate removals. Dashed marks indicate label edits. 3 interlayer crossings. Heavier arrows mark the edges involved.</desc>
+<defs>
+  <marker id="before-arrow" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#506d7b"/></marker>
+  <marker id="before-return" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#b75328"/></marker>
+  <marker id="before-removed" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#943821"/></marker>
+  <marker id="before-relabeled" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#6541a3"/></marker>
+  <marker id="before-crossing" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#b21f60"/></marker>
+</defs>
+<g font-family="DejaVu Sans, sans-serif" fill="#193242" font-size="24" font-weight="bold" xml:space="preserve">
+  <text x="32" y="47">Broadcast channels</text>
+</g>
+<path d="M32 68 H393" stroke="#ccd9d7"/>
+<g aria-hidden="true" font-size="12" fill="#5c7876" text-anchor="end">
+  <text x="111" y="110" text-anchor="middle">01</text>
+  <text x="313" y="110" text-anchor="middle">02</text>
+</g>
+<g fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <path class="edge" data-from="a" data-to="x" stroke="#6541a3" data-change="relabeled" data-crossings="0" stroke-width="2.8" stroke-dasharray="8 4" marker-end="url(#before-relabeled)" d="M169 195 H181 C212 195 212 153 243 153 H253"><title>a → x (0 crossings) (relabeled)</title></path>
+  <path class="edge" data-from="a" data-to="y" stroke="#b21f60" data-change="relabeled" data-crossings="1" stroke-width="2.8" stroke-dasharray="8 4" marker-end="url(#before-crossing)" d="M169 207 H181 C212 207 212 249 243 249 H253"><title>a → y (1 crossing) (relabeled)</title></path>
+  <path class="edge" data-from="a" data-to="z" stroke="#b21f60" data-change="relabeled" data-crossings="2" stroke-width="2.8" stroke-dasharray="8 4" marker-end="url(#before-crossing)" d="M169 219 H181 C212 219 212 345 243 345 H253"><title>a → z (2 crossings) (relabeled)</title></path>
+  <path class="edge" data-from="b" data-to="x" stroke="#b21f60" data-change="relabeled" data-crossings="2" stroke-width="2.8" stroke-dasharray="8 4" marker-end="url(#before-crossing)" d="M169 291 H181 C212 291 212 165 243 165 H253"><title>b → x (2 crossings) (relabeled)</title></path>
+  <path class="edge" data-from="b" data-to="y" stroke="#b21f60" data-change="relabeled" data-crossings="1" stroke-width="2.8" stroke-dasharray="8 4" marker-end="url(#before-crossing)" d="M169 303 H181 C212 303 212 261 243 261 H253"><title>b → y (1 crossing) (relabeled)</title></path>
+  <path class="edge" data-from="b" data-to="z" stroke="#6541a3" data-change="relabeled" data-crossings="0" stroke-width="2.8" stroke-dasharray="8 4" marker-end="url(#before-relabeled)" d="M169 315 H181 C212 315 212 357 243 357 H253"><title>b → z (0 crossings) (relabeled)</title></path>
+</g>
+<g class="node" data-id="a" text-anchor="middle" data-change="unchanged" fill="#ffffff" font-size="14">
+  <title>Studio A</title>
+  <rect x="53" y="181" width="116" height="52" rx="9" fill="#105e61" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="111" y="212">Studio A</text>
+</g>
+<g class="node" data-id="b" text-anchor="middle" data-change="unchanged" fill="#ffffff" font-size="14">
+  <title>Studio B</title>
+  <rect x="53" y="277" width="116" height="52" rx="9" fill="#105e61" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="111" y="308">Studio B</text>
+</g>
+<g class="node" data-id="x" text-anchor="middle" data-change="unchanged" fill="#193242" font-size="14">
+  <title>Local</title>
+  <rect x="255" y="133" width="116" height="52" rx="9" fill="#dcf3ea" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="313" y="164">Local</text>
+</g>
+<g class="node" data-id="y" text-anchor="middle" data-change="unchanged" fill="#193242" font-size="14">
+  <title>National</title>
+  <rect x="255" y="229" width="116" height="52" rx="9" fill="#dcf3ea" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="313" y="260">National</text>
+</g>
+<g class="node" data-id="z" text-anchor="middle" data-change="unchanged" fill="#193242" font-size="14">
+  <title>Remote</title>
+  <rect x="255" y="325" width="116" height="52" rx="9" fill="#dcf3ea" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="313" y="356">Remote</text>
+</g>
+</svg>
+</g>
+<g class="revision-heading" data-view="after" transform="translate(449 52)" fill="#193242">
+  <path d="M32 4 H460" stroke="#ccd9d7"/>
+  <text x="32" y="34" font-size="16" font-weight="bold">Current</text>
+  <text x="460" y="33" text-anchor="end" font-size="12">5 nodes · 6 links</text>
+</g>
+<g class="revision-panel" data-view="after" transform="translate(449 100)">
+<svg xmlns="http://www.w3.org/2000/svg" width="492" height="421" viewBox="0 0 492 421" role="img" aria-labelledby="after-title after-desc" font-family="DejaVu Sans Mono, monospace">
+<title id="after-title">Broadcast channels</title>
+<desc id="after-desc">5 nodes and 6 directed edges in 2 layers. Arcs within each layer connect nodes in a cycle. Current revision. Solid heavy marks indicate additions. Dashed marks indicate label edits. 3 interlayer crossings. Heavier arrows mark the edges involved.</desc>
+<defs>
+  <marker id="after-arrow" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#506d7b"/></marker>
+  <marker id="after-return" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#b75328"/></marker>
+  <marker id="after-added" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#006948"/></marker>
+  <marker id="after-relabeled" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#6541a3"/></marker>
+  <marker id="after-crossing" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#b21f60"/></marker>
+</defs>
+<g font-family="DejaVu Sans, sans-serif" fill="#193242" font-size="24" font-weight="bold" xml:space="preserve">
+  <text x="32" y="47">Broadcast channels</text>
+</g>
+<path d="M32 68 H460" stroke="#ccd9d7"/>
+<g aria-hidden="true" font-size="12" fill="#5c7876" text-anchor="end">
+  <text x="102" y="110" text-anchor="middle">01</text>
+  <text x="390" y="110" text-anchor="middle">02</text>
+</g>
+<g fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <path class="edge" data-from="a" data-to="x" stroke="#6541a3" data-change="relabeled" data-crossings="0" stroke-width="2.8" stroke-dasharray="8 4" marker-end="url(#after-relabeled)" d="M160 199 H172 C192 199 192 154 213 154 H279 C299 154 299 157 320 157 H330"><title>a → x (0 crossings) (relabeled)</title></path>
+  <path class="edge" data-from="a" data-to="y" stroke="#b21f60" data-change="relabeled" data-crossings="1" stroke-width="2.8" stroke-dasharray="8 4" marker-end="url(#after-crossing)" d="M160 211 H172 C192 211 192 196 213 196 H279 C299 196 299 253 320 253 H330"><title>a → y (1 crossing) (relabeled)</title></path>
+  <path class="edge" data-from="a" data-to="z" stroke="#b21f60" data-change="relabeled" data-crossings="2" stroke-width="2.8" stroke-dasharray="8 4" marker-end="url(#after-crossing)" d="M160 223 H172 C192 223 192 280 213 280 H279 C299 280 299 349 320 349 H330"><title>a → z (2 crossings) (relabeled)</title></path>
+  <path class="edge" data-from="b" data-to="x" stroke="#b21f60" data-change="relabeled" data-crossings="2" stroke-width="2.8" stroke-dasharray="8 4" marker-end="url(#after-crossing)" d="M160 295 H172 C192 295 192 238 213 238 H279 C299 238 299 169 320 169 H330"><title>b → x (2 crossings) (relabeled)</title></path>
+  <path class="edge" data-from="b" data-to="y" stroke="#b21f60" data-change="relabeled" data-crossings="1" stroke-width="2.8" stroke-dasharray="8 4" marker-end="url(#after-crossing)" d="M160 307 H172 C192 307 192 322 213 322 H279 C299 322 299 265 320 265 H330"><title>b → y (1 crossing) (relabeled)</title></path>
+  <path class="edge" data-from="b" data-to="z" stroke="#6541a3" data-change="relabeled" data-crossings="0" stroke-width="2.8" stroke-dasharray="8 4" marker-end="url(#after-relabeled)" d="M160 319 H172 C192 319 192 364 213 364 H279 C299 364 299 361 320 361 H330"><title>b → z (0 crossings) (relabeled)</title></path>
+</g>
+<g class="edge-label" data-from="a" data-to="x" data-change="relabeled" text-anchor="middle" font-size="12" fill="#342356">
+  <title>Live</title>
+  <rect x="221" y="141" width="50" height="26" rx="6" stroke="#6541a3" fill="#f1eaff"/>
+  <text xml:space="preserve" x="246" y="158">Live</text>
+</g>
+<g class="edge-label" data-from="a" data-to="y" data-change="relabeled" text-anchor="middle" font-size="12" fill="#342356">
+  <title>Backup</title>
+  <rect x="213" y="183" width="66" height="26" rx="6" stroke="#6541a3" fill="#f1eaff"/>
+  <text xml:space="preserve" x="246" y="200">Backup</text>
+</g>
+<g class="edge-label" data-from="a" data-to="z" data-change="relabeled" text-anchor="middle" font-size="12" fill="#342356">
+  <title>Backup</title>
+  <rect x="213" y="267" width="66" height="26" rx="6" stroke="#6541a3" fill="#f1eaff"/>
+  <text xml:space="preserve" x="246" y="284">Backup</text>
+</g>
+<g class="edge-label" data-from="b" data-to="x" data-change="relabeled" text-anchor="middle" font-size="12" fill="#342356">
+  <title>Backup</title>
+  <rect x="213" y="225" width="66" height="26" rx="6" stroke="#6541a3" fill="#f1eaff"/>
+  <text xml:space="preserve" x="246" y="242">Backup</text>
+</g>
+<g class="edge-label" data-from="b" data-to="y" data-change="relabeled" text-anchor="middle" font-size="12" fill="#342356">
+  <title>Live</title>
+  <rect x="221" y="309" width="50" height="26" rx="6" stroke="#6541a3" fill="#f1eaff"/>
+  <text xml:space="preserve" x="246" y="326">Live</text>
+</g>
+<g class="edge-label" data-from="b" data-to="z" data-change="relabeled" text-anchor="middle" font-size="12" fill="#342356">
+  <title>Live</title>
+  <rect x="221" y="351" width="50" height="26" rx="6" stroke="#6541a3" fill="#f1eaff"/>
+  <text xml:space="preserve" x="246" y="368">Live</text>
+</g>
+<g class="node" data-id="a" text-anchor="middle" data-change="unchanged" fill="#ffffff" font-size="14">
+  <title>Studio A</title>
+  <rect x="44" y="185" width="116" height="52" rx="9" fill="#105e61" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="102" y="216">Studio A</text>
+</g>
+<g class="node" data-id="b" text-anchor="middle" data-change="unchanged" fill="#ffffff" font-size="14">
+  <title>Studio B</title>
+  <rect x="44" y="281" width="116" height="52" rx="9" fill="#105e61" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="102" y="312">Studio B</text>
+</g>
+<g class="node" data-id="x" text-anchor="middle" data-change="unchanged" fill="#193242" font-size="14">
+  <title>Local</title>
+  <rect x="332" y="137" width="116" height="52" rx="9" fill="#dcf3ea" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="390" y="168">Local</text>
+</g>
+<g class="node" data-id="y" text-anchor="middle" data-change="unchanged" fill="#193242" font-size="14">
+  <title>National</title>
+  <rect x="332" y="233" width="116" height="52" rx="9" fill="#dcf3ea" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="390" y="264">National</text>
+</g>
+<g class="node" data-id="z" text-anchor="middle" data-change="unchanged" fill="#193242" font-size="14">
+  <title>Remote</title>
+  <rect x="332" y="329" width="116" height="52" rx="9" fill="#dcf3ea" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="390" y="360">Remote</text>
+</g>
+</svg>
+</g>
+</svg>
+</svg>

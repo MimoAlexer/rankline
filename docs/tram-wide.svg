@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1860" height="1159" viewBox="0 0 1860 1159" role="img" aria-labelledby="title desc" font-family="DejaVu Sans Mono, monospace">
+<title id="title">Crosstown tram · minutes between stops</title>
+<desc id="desc">12 nodes and 22 directed edges in 1 layer. Orange arcs connect nodes within a cycle.</desc>
+<defs>
+  <marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#506d7b"/></marker>
+  <marker id="return" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#b75328"/></marker>
+</defs>
+<rect width="1860" height="1159" fill="#f8faf9"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#193242" font-size="24" font-weight="bold" xml:space="preserve">
+  <text x="32" y="47">Crosstown tram · minutes between stops</text>
+</g>
+<path d="M32 68 H1828" stroke="#ccd9d7"/>
+<g aria-hidden="true" font-size="12" fill="#5c7876" text-anchor="end">
+  <text x="47" y="613">01</text>
+</g>
+<rect class="cycle" x="62" y="91" width="1774" height="1036" rx="16" stroke="#e6b58f" fill="#fff2e5"/>
+<g fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <path class="edge" data-from="ash" data-to="wharf" stroke="#b75328" marker-end="url(#return)" d="M179 583 V548 Q179 538 189 538 H1715 Q1725 538 1725 548 V581"/>
+  <path class="edge" data-from="birch" data-to="union" stroke="#b75328" marker-end="url(#return)" d="M337 583 V506 Q337 496 347 496 H1572 Q1582 496 1582 506 V581"/>
+  <path class="edge" data-from="birch" data-to="wharf" stroke="#b75328" marker-end="url(#return)" d="M325 583 V464 Q325 454 335 454 H1703 Q1713 454 1713 464 V581"/>
+  <path class="edge" data-from="city" data-to="theatre" stroke="#b75328" marker-end="url(#return)" d="M489 583 V422 Q489 412 499 412 H1433 Q1443 412 1443 422 V581"/>
+  <path class="edge" data-from="city" data-to="union" stroke="#b75328" marker-end="url(#return)" d="M477 583 V380 Q477 370 487 370 H1560 Q1570 370 1570 380 V581"/>
+  <path class="edge" data-from="depot" data-to="school" stroke="#b75328" marker-end="url(#return)" d="M641 583 V338 Q641 328 651 328 H1283 Q1293 328 1293 338 V581"/>
+  <path class="edge" data-from="depot" data-to="theatre" stroke="#b75328" marker-end="url(#return)" d="M629 583 V296 Q629 286 639 286 H1421 Q1431 286 1431 296 V581"/>
+  <path class="edge" data-from="elm" data-to="river" stroke="#b75328" marker-end="url(#return)" d="M793 583 V254 Q793 244 803 244 H1140 Q1150 244 1150 254 V581"/>
+  <path class="edge" data-from="elm" data-to="school" stroke="#b75328" marker-end="url(#return)" d="M781 583 V212 Q781 202 791 202 H1271 Q1281 202 1281 212 V581"/>
+  <path class="edge" data-from="fair" data-to="park" stroke="#b75328" marker-end="url(#return)" d="M936 583 V170 Q936 160 946 160 H992 Q1002 160 1002 170 V581"/>
+  <path class="edge" data-from="fair" data-to="river" stroke="#b75328" marker-end="url(#return)" d="M924 583 V128 Q924 118 934 118 H1128 Q1138 118 1138 128 V581"/>
+  <path class="edge" data-from="park" data-to="fair" stroke="#b75328" marker-end="url(#return)" d="M1002 635 V1048 Q1002 1058 992 1058 H946 Q936 1058 936 1048 V637"/>
+  <path class="edge" data-from="river" data-to="elm" stroke="#b75328" marker-end="url(#return)" d="M1150 635 V964 Q1150 974 1140 974 H803 Q793 974 793 964 V637"/>
+  <path class="edge" data-from="river" data-to="fair" stroke="#b75328" marker-end="url(#return)" d="M1138 635 V1090 Q1138 1100 1128 1100 H934 Q924 1100 924 1090 V637"/>
+  <path class="edge" data-from="school" data-to="depot" stroke="#b75328" marker-end="url(#return)" d="M1293 635 V880 Q1293 890 1283 890 H651 Q641 890 641 880 V637"/>
+  <path class="edge" data-from="school" data-to="elm" stroke="#b75328" marker-end="url(#return)" d="M1281 635 V1006 Q1281 1016 1271 1016 H791 Q781 1016 781 1006 V637"/>
+  <path class="edge" data-from="theatre" data-to="city" stroke="#b75328" marker-end="url(#return)" d="M1443 635 V796 Q1443 806 1433 806 H499 Q489 806 489 796 V637"/>
+  <path class="edge" data-from="theatre" data-to="depot" stroke="#b75328" marker-end="url(#return)" d="M1431 635 V922 Q1431 932 1421 932 H639 Q629 932 629 922 V637"/>
+  <path class="edge" data-from="union" data-to="birch" stroke="#b75328" marker-end="url(#return)" d="M1582 635 V712 Q1582 722 1572 722 H347 Q337 722 337 712 V637"/>
+  <path class="edge" data-from="union" data-to="city" stroke="#b75328" marker-end="url(#return)" d="M1570 635 V838 Q1570 848 1560 848 H487 Q477 848 477 838 V637"/>
+  <path class="edge" data-from="wharf" data-to="ash" stroke="#b75328" marker-end="url(#return)" d="M1725 635 V670 Q1725 680 1715 680 H189 Q179 680 179 670 V637"/>
+  <path class="edge" data-from="wharf" data-to="birch" stroke="#b75328" marker-end="url(#return)" d="M1713 635 V754 Q1713 764 1703 764 H335 Q325 764 325 754 V637"/>
+</g>
+<g class="edge-label" data-from="ash" data-to="wharf" text-anchor="middle" font-size="12" fill="#8d391d">
+  <title>3</title>
+  <rect x="951" y="525" width="36" height="26" rx="6" stroke="#e6b58f" fill="#fffaf4"/>
+  <text xml:space="preserve" x="969" y="542">3</text>
+</g>
+<g class="edge-label" data-from="birch" data-to="union" text-anchor="middle" font-size="12" fill="#8d391d">
+  <title>4</title>
+  <rect x="951" y="483" width="36" height="26" rx="6" stroke="#e6b58f" fill="#fffaf4"/>
+  <text xml:space="preserve" x="969" y="500">4</text>
+</g>
+<g class="edge-label" data-from="birch" data-to="wharf" text-anchor="middle" font-size="12" fill="#8d391d">
+  <title>2</title>
+  <rect x="951" y="441" width="36" height="26" rx="6" stroke="#e6b58f" fill="#fffaf4"/>
+  <text xml:space="preserve" x="969" y="458">2</text>
+</g>
+<g class="edge-label" data-from="city" data-to="theatre" text-anchor="middle" font-size="12" fill="#8d391d">
+  <title>5</title>
+  <rect x="951" y="399" width="36" height="26" rx="6" stroke="#e6b58f" fill="#fffaf4"/>
+  <text xml:space="preserve" x="969" y="416">5</text>
+</g>
+<g class="edge-label" data-from="city" data-to="union" text-anchor="middle" font-size="12" fill="#8d391d">
+  <title>3</title>
+  <rect x="951" y="357" width="36" height="26" rx="6" stroke="#e6b58f" fill="#fffaf4"/>
+  <text xml:space="preserve" x="969" y="374">3</text>
+</g>
+<g class="edge-label" data-from="depot" data-to="school" text-anchor="middle" font-size="12" fill="#8d391d">
+  <title>3</title>
+  <rect x="951" y="315" width="36" height="26" rx="6" stroke="#e6b58f" fill="#fffaf4"/>
+  <text xml:space="preserve" x="969" y="332">3</text>
+</g>
+<g class="edge-label" data-from="depot" data-to="theatre" text-anchor="middle" font-size="12" fill="#8d391d">
+  <title>2</title>
+  <rect x="951" y="273" width="36" height="26" rx="6" stroke="#e6b58f" fill="#fffaf4"/>
+  <text xml:space="preserve" x="969" y="290">2</text>
+</g>
+<g class="edge-label" data-from="elm" data-to="river" text-anchor="middle" font-size="12" fill="#8d391d">
+  <title>2</title>
+  <rect x="951" y="231" width="36" height="26" rx="6" stroke="#e6b58f" fill="#fffaf4"/>
+  <text xml:space="preserve" x="969" y="248">2</text>
+</g>
+<g class="edge-label" data-from="elm" data-to="school" text-anchor="middle" font-size="12" fill="#8d391d">
+  <title>4</title>
+  <rect x="951" y="189" width="36" height="26" rx="6" stroke="#e6b58f" fill="#fffaf4"/>
+  <text xml:space="preserve" x="969" y="206">4</text>
+</g>
+<g class="edge-label" data-from="fair" data-to="park" text-anchor="middle" font-size="12" fill="#8d391d">
+  <title>5</title>
+  <rect x="951" y="147" width="36" height="26" rx="6" stroke="#e6b58f" fill="#fffaf4"/>
+  <text xml:space="preserve" x="969" y="164">5</text>
+</g>
+<g class="edge-label" data-from="fair" data-to="river" text-anchor="middle" font-size="12" fill="#8d391d">
+  <title>3</title>
+  <rect x="951" y="105" width="36" height="26" rx="6" stroke="#e6b58f" fill="#fffaf4"/>
+  <text xml:space="preserve" x="969" y="122">3</text>
+</g>
+<g class="edge-label" data-from="park" data-to="fair" text-anchor="middle" font-size="12" fill="#8d391d">
+  <title>5</title>
+  <rect x="951" y="1045" width="36" height="26" rx="6" stroke="#e6b58f" fill="#fffaf4"/>
+  <text xml:space="preserve" x="969" y="1062">5</text>
+</g>
+<g class="edge-label" data-from="river" data-to="elm" text-anchor="middle" font-size="12" fill="#8d391d">
+  <title>2</title>
+  <rect x="951" y="961" width="36" height="26" rx="6" stroke="#e6b58f" fill="#fffaf4"/>
+  <text xml:space="preserve" x="969" y="978">2</text>
+</g>
+<g class="edge-label" data-from="river" data-to="fair" text-anchor="middle" font-size="12" fill="#8d391d">
+  <title>3</title>
+  <rect x="951" y="1087" width="36" height="26" rx="6" stroke="#e6b58f" fill="#fffaf4"/>
+  <text xml:space="preserve" x="969" y="1104">3</text>
+</g>
+<g class="edge-label" data-from="school" data-to="depot" text-anchor="middle" font-size="12" fill="#8d391d">
+  <title>3</title>
+  <rect x="951" y="877" width="36" height="26" rx="6" stroke="#e6b58f" fill="#fffaf4"/>
+  <text xml:space="preserve" x="969" y="894">3</text>
+</g>
+<g class="edge-label" data-from="school" data-to="elm" text-anchor="middle" font-size="12" fill="#8d391d">
+  <title>4</title>
+  <rect x="951" y="1003" width="36" height="26" rx="6" stroke="#e6b58f" fill="#fffaf4"/>
+  <text xml:space="preserve" x="969" y="1020">4</text>
+</g>
+<g class="edge-label" data-from="theatre" data-to="city" text-anchor="middle" font-size="12" fill="#8d391d">
+  <title>5</title>
+  <rect x="951" y="793" width="36" height="26" rx="6" stroke="#e6b58f" fill="#fffaf4"/>
+  <text xml:space="preserve" x="969" y="810">5</text>
+</g>
+<g class="edge-label" data-from="theatre" data-to="depot" text-anchor="middle" font-size="12" fill="#8d391d">
+  <title>2</title>
+  <rect x="951" y="919" width="36" height="26" rx="6" stroke="#e6b58f" fill="#fffaf4"/>
+  <text xml:space="preserve" x="969" y="936">2</text>
+</g>
+<g class="edge-label" data-from="union" data-to="birch" text-anchor="middle" font-size="12" fill="#8d391d">
+  <title>4</title>
+  <rect x="951" y="709" width="36" height="26" rx="6" stroke="#e6b58f" fill="#fffaf4"/>
+  <text xml:space="preserve" x="969" y="726">4</text>
+</g>
+<g class="edge-label" data-from="union" data-to="city" text-anchor="middle" font-size="12" fill="#8d391d">
+  <title>3</title>
+  <rect x="951" y="835" width="36" height="26" rx="6" stroke="#e6b58f" fill="#fffaf4"/>
+  <text xml:space="preserve" x="969" y="852">3</text>
+</g>
+<g class="edge-label" data-from="wharf" data-to="ash" text-anchor="middle" font-size="12" fill="#8d391d">
+  <title>3</title>
+  <rect x="951" y="667" width="36" height="26" rx="6" stroke="#e6b58f" fill="#fffaf4"/>
+  <text xml:space="preserve" x="969" y="684">3</text>
+</g>
+<g class="edge-label" data-from="wharf" data-to="birch" text-anchor="middle" font-size="12" fill="#8d391d">
+  <title>2</title>
+  <rect x="951" y="751" width="36" height="26" rx="6" stroke="#e6b58f" fill="#fffaf4"/>
+  <text xml:space="preserve" x="969" y="768">2</text>
+</g>
+<g class="node" data-id="ash" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Ash Grove</title>
+  <rect x="74" y="583" width="126" height="52" rx="9" fill="#ffffff" stroke="#758d98" stroke-width="1.4"/>
+  <text xml:space="preserve" x="137" y="614">Ash Grove</text>
+</g>
+<g class="node" data-id="birch" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Birch Way</title>
+  <rect x="226" y="583" width="126" height="52" rx="9" fill="#ffffff" stroke="#758d98" stroke-width="1.4"/>
+  <text xml:space="preserve" x="289" y="614">Birch Way</text>
+</g>
+<g class="node" data-id="city" text-anchor="middle" fill="#193242" font-size="14">
+  <title>City Hall</title>
+  <rect x="378" y="583" width="126" height="52" rx="9" fill="#ffffff" stroke="#758d98" stroke-width="1.4"/>
+  <text xml:space="preserve" x="441" y="614">City Hall</text>
+</g>
+<g class="node" data-id="depot" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Old Depot</title>
+  <rect x="530" y="583" width="126" height="52" rx="9" fill="#ffffff" stroke="#758d98" stroke-width="1.4"/>
+  <text xml:space="preserve" x="593" y="614">Old Depot</text>
+</g>
+<g class="node" data-id="elm" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Elm Green</title>
+  <rect x="682" y="583" width="126" height="52" rx="9" fill="#ffffff" stroke="#758d98" stroke-width="1.4"/>
+  <text xml:space="preserve" x="745" y="614">Elm Green</text>
+</g>
+<g class="node" data-id="fair" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Fairview</title>
+  <rect x="834" y="583" width="116" height="52" rx="9" fill="#ffffff" stroke="#758d98" stroke-width="1.4"/>
+  <text xml:space="preserve" x="892" y="614">Fairview</text>
+</g>
+<g class="node" data-id="park" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Parkside</title>
+  <rect x="982" y="583" width="116" height="52" rx="9" fill="#ffffff" stroke="#758d98" stroke-width="1.4"/>
+  <text xml:space="preserve" x="1040" y="614">Parkside</text>
+</g>
+<g class="node" data-id="river" text-anchor="middle" fill="#193242" font-size="14">
+  <title>River Rd</title>
+  <rect x="1124" y="583" width="116" height="52" rx="9" fill="#ffffff" stroke="#758d98" stroke-width="1.4"/>
+  <text xml:space="preserve" x="1182" y="614">River Rd</text>
+</g>
+<g class="node" data-id="school" text-anchor="middle" fill="#193242" font-size="14">
+  <title>School Rd</title>
+  <rect x="1266" y="583" width="126" height="52" rx="9" fill="#ffffff" stroke="#758d98" stroke-width="1.4"/>
+  <text xml:space="preserve" x="1329" y="614">School Rd</text>
+</g>
+<g class="node" data-id="theatre" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Theatre</title>
+  <rect x="1418" y="583" width="112" height="52" rx="9" fill="#ffffff" stroke="#758d98" stroke-width="1.4"/>
+  <text xml:space="preserve" x="1474" y="614">Theatre</text>
+</g>
+<g class="node" data-id="union" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Union Sq</title>
+  <rect x="1556" y="583" width="116" height="52" rx="9" fill="#ffffff" stroke="#758d98" stroke-width="1.4"/>
+  <text xml:space="preserve" x="1614" y="614">Union Sq</text>
+</g>
+<g class="node" data-id="wharf" text-anchor="middle" fill="#193242" font-size="14">
+  <title>West Quay</title>
+  <rect x="1698" y="583" width="126" height="52" rx="9" fill="#ffffff" stroke="#758d98" stroke-width="1.4"/>
+  <text xml:space="preserve" x="1761" y="614">West Quay</text>
+</g>
+</svg>

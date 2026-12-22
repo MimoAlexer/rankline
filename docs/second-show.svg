@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="624" height="605" viewBox="0 0 624 605" role="img" aria-labelledby="title desc" font-family="DejaVu Sans Mono, monospace">
+<title id="title">Second show</title>
+<desc id="desc">11 nodes and 6 directed edges in 3 layers. Orange arcs connect nodes within a cycle. 1 interlayer crossing. Heavier arrows mark the edges involved.</desc>
+<defs>
+  <marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#506d7b"/></marker>
+  <marker id="return" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#b75328"/></marker>
+  <marker id="crossing" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#b21f60"/></marker>
+</defs>
+<rect width="624" height="605" fill="#f8faf9"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#193242" font-size="24" font-weight="bold" xml:space="preserve">
+  <text x="32" y="47">Second show</text>
+</g>
+<path d="M32 68 H592" stroke="#ccd9d7"/>
+<g aria-hidden="true" font-size="12" fill="#5c7876" text-anchor="end">
+  <text x="100" y="110" text-anchor="middle">01</text>
+  <text x="305" y="110" text-anchor="middle">02</text>
+  <text x="517" y="110" text-anchor="middle">03</text>
+</g>
+<g fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <path class="edge" data-from="a" data-to="y" stroke="#b21f60" data-crossings="1" stroke-width="2.8" marker-end="url(#crossing)" d="M156 351 H168 C199 351 199 447 230 447 H240"><title>a → y (1 crossing)</title></path>
+  <path class="edge" data-from="b" data-to="x" stroke="#b21f60" data-crossings="1" stroke-width="2.8" marker-end="url(#crossing)" d="M156 447 H168 C199 447 199 351 230 351 H240"><title>b → x (1 crossing)</title></path>
+  <path class="edge" data-from="c" data-to="fx" stroke="#506d7b" data-crossings="0" marker-end="url(#arrow)" d="M156 255 H168 C199 255 199 255 230 255 H240"><title>c → fx (0 crossings)</title></path>
+  <path class="edge" data-from="e" data-to="u" stroke="#506d7b" data-crossings="0" marker-end="url(#arrow)" d="M156 159 H168 C199 159 199 159 230 159 H240"><title>e → u (0 crossings)</title></path>
+  <path class="edge" data-from="f" data-to="z" stroke="#506d7b" data-crossings="0" marker-end="url(#arrow)" d="M156 543 H168 C199 543 199 543 230 543 H240"><title>f → z (0 crossings)</title></path>
+  <path class="edge" data-from="fx" data-to="w" stroke="#506d7b" data-crossings="0" marker-end="url(#arrow)" d="M368 255 H380 C411 255 411 255 442 255 H452"><title>fx → w (0 crossings)</title></path>
+</g>
+<g class="node" data-id="a" text-anchor="middle" fill="#ffffff" font-size="14">
+  <title>Piano</title>
+  <rect x="44" y="325" width="112" height="52" rx="9" fill="#105e61" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="100" y="356">Piano</text>
+</g>
+<g class="node" data-id="b" text-anchor="middle" fill="#ffffff" font-size="14">
+  <title>Guitar</title>
+  <rect x="44" y="421" width="112" height="52" rx="9" fill="#105e61" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="100" y="452">Guitar</text>
+</g>
+<g class="node" data-id="c" text-anchor="middle" fill="#ffffff" font-size="14">
+  <title>Cello</title>
+  <rect x="44" y="229" width="112" height="52" rx="9" fill="#105e61" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="100" y="260">Cello</text>
+</g>
+<g class="node" data-id="e" text-anchor="middle" fill="#ffffff" font-size="14">
+  <title>Voice</title>
+  <rect x="44" y="133" width="112" height="52" rx="9" fill="#105e61" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="100" y="164">Voice</text>
+</g>
+<g class="node" data-id="f" text-anchor="middle" fill="#ffffff" font-size="14">
+  <title>Flute</title>
+  <rect x="44" y="517" width="112" height="52" rx="9" fill="#105e61" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="100" y="548">Flute</text>
+</g>
+<g class="node" data-id="fx" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Reverb</title>
+  <rect x="242" y="229" width="126" height="52" rx="9" fill="#ffffff" stroke="#758d98" stroke-width="1.4"/>
+  <text xml:space="preserve" x="305" y="260">Reverb</text>
+</g>
+<g class="node" data-id="u" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Channel 1</title>
+  <rect x="242" y="133" width="126" height="52" rx="9" fill="#dcf3ea" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="305" y="164">Channel 1</text>
+</g>
+<g class="node" data-id="w" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Channel 3</title>
+  <rect x="454" y="229" width="126" height="52" rx="9" fill="#dcf3ea" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="517" y="260">Channel 3</text>
+</g>
+<g class="node" data-id="x" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Channel 4</title>
+  <rect x="242" y="325" width="126" height="52" rx="9" fill="#dcf3ea" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="305" y="356">Channel 4</text>
+</g>
+<g class="node" data-id="y" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Channel 5</title>
+  <rect x="242" y="421" width="126" height="52" rx="9" fill="#dcf3ea" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="305" y="452">Channel 5</text>
+</g>
+<g class="node" data-id="z" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Channel 6</title>
+  <rect x="242" y="517" width="126" height="52" rx="9" fill="#dcf3ea" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="305" y="548">Channel 6</text>
+</g>
+</svg>

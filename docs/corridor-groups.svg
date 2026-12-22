@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="431" height="1021" viewBox="0 0 431 1021" role="img" aria-labelledby="title desc" font-family="DejaVu Sans Mono, monospace">
+<title id="title">Crossing the city</title>
+<desc id="desc">7 nodes and 9 directed edges in 6 layers. Summary boxes represent 1 cyclic group. Directed walks from west to gate. Shortest distance 3 hops. Each selected link permits a walk with at most 2 extra hops.</desc>
+<defs>
+  <marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#506d7b"/></marker>
+  <marker id="return" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#b75328"/></marker>
+</defs>
+<rect width="431" height="1021" fill="#f8faf9"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#193242" font-size="24" font-weight="bold" xml:space="preserve">
+  <text x="32" y="47">Crossing the city</text>
+</g>
+<path d="M32 68 H399" stroke="#ccd9d7"/>
+<g aria-hidden="true" font-size="12" fill="#5c7876" text-anchor="end">
+  <text x="47" y="133">01</text>
+  <text x="47" y="317">02</text>
+  <text x="47" y="501">03</text>
+  <text x="47" y="659">04</text>
+  <text x="47" y="817">05</text>
+  <text x="47" y="955">06</text>
+</g>
+<g fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <path class="edge" data-from="bridge" data-to="gate" stroke="#506d7b" marker-end="url(#arrow)" d="M314 701 V713 C314 744 300 744 300 775 V851 C300 882 268 882 268 913 V923"/>
+  <path class="edge" data-from="bridge" data-to="quay" stroke="#506d7b" marker-end="url(#arrow)" d="M278 701 V713 C278 744 230 744 230 775 V785"/>
+  <path class="edge" data-from="hill" data-to="quay" stroke="#506d7b" marker-end="url(#arrow)" d="M137 339 V351 C137 371 148 371 148 392 V418 C148 438 159 438 159 459 V535 C159 566 181 566 181 597 V713 C181 744 208 744 208 775 V785"/>
+  <path class="edge" data-from="library" data-to="bridge" stroke="#506d7b" marker-end="url(#arrow)" d="M283 523 V535 C283 566 278 566 278 597 V607"/>
+  <path class="edge" data-from="north" data-to="library" stroke="#506d7b" marker-end="url(#arrow)" d="M307 339 V351 C307 371 295 371 295 392 V418 C295 438 283 438 283 459 V469"/>
+  <path class="edge" data-from="quay" data-to="gate" stroke="#506d7b" marker-end="url(#arrow)" d="M219 839 V851 C219 882 244 882 244 913 V923"/>
+  <path class="edge" data-from="west" data-to="bridge" stroke="#506d7b" marker-end="url(#arrow)" d="M299 155 V167 C299 187 347 187 347 208 V234 C347 254 395 254 395 275 V351 C395 371 354 371 354 392 V418 C354 438 364 438 364 459 V535 C364 566 314 566 314 597 V607"/>
+  <path class="edge" data-from="west" data-to="hill" stroke="#506d7b" marker-end="url(#arrow)" d="M259 155 V167 C259 187 198 187 198 208 V234 C198 254 137 254 137 275 V285"/>
+  <path class="edge" data-from="west" data-to="north" stroke="#506d7b" marker-end="url(#arrow)" d="M279 155 V167 C279 187 293 187 293 208 V234 C293 254 307 254 307 275 V285"/>
+</g>
+<g class="edge-label" data-from="west" data-to="bridge" text-anchor="middle" font-size="12" fill="#193242">
+  <title>Tram 7</title>
+  <rect x="321" y="392" width="66" height="26" rx="6" stroke="#b9ced1" fill="#f1f6f6"/>
+  <text xml:space="preserve" x="354" y="409">Tram 7</text>
+</g>
+<g class="edge-label" data-from="west" data-to="hill" text-anchor="middle" font-size="12" fill="#193242">
+  <title>Bus 2</title>
+  <rect x="169" y="208" width="58" height="26" rx="6" stroke="#b9ced1" fill="#f1f6f6"/>
+  <text xml:space="preserve" x="198" y="225">Bus 2</text>
+</g>
+<g class="node" data-id="bridge" text-anchor="middle" data-members="2" fill="#8d391d" font-size="14">
+  <title>Cycle (2 nodes)
+Bridge
+Market</title>
+  <rect x="206" y="609" width="180" height="92" rx="9" fill="#fff2e5" stroke="#e6b58f" stroke-width="1.4"/>
+  <text xml:space="preserve" x="296" y="640">Cycle (2 nodes)</text>
+  <text xml:space="preserve" x="296" y="660">Bridge</text>
+  <text xml:space="preserve" x="296" y="680">Market</text>
+</g>
+<g class="node" data-id="gate" text-anchor="middle" data-endpoint="target" fill="#193242" font-size="14">
+  <title>East Gate</title>
+  <rect x="193" y="925" width="126" height="52" rx="9" fill="#dcf3ea" stroke="#69459e" stroke-width="3"/>
+  <text xml:space="preserve" x="256" y="956">East Gate</text>
+</g>
+<g class="node" data-id="hill" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Hill Park</title>
+  <rect x="74" y="287" width="126" height="52" rx="9" fill="#ffffff" stroke="#758d98" stroke-width="1.4"/>
+  <text xml:space="preserve" x="137" y="318">Hill Park</text>
+</g>
+<g class="node" data-id="library" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Library</title>
+  <rect x="227" y="471" width="112" height="52" rx="9" fill="#ffffff" stroke="#758d98" stroke-width="1.4"/>
+  <text xml:space="preserve" x="283" y="502">Library</text>
+</g>
+<g class="node" data-id="north" text-anchor="middle" fill="#193242" font-size="14">
+  <title>North End</title>
+  <rect x="244" y="287" width="126" height="52" rx="9" fill="#ffffff" stroke="#758d98" stroke-width="1.4"/>
+  <text xml:space="preserve" x="307" y="318">North End</text>
+</g>
+<g class="node" data-id="quay" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Quay</title>
+  <rect x="163" y="787" width="112" height="52" rx="9" fill="#ffffff" stroke="#758d98" stroke-width="1.4"/>
+  <text xml:space="preserve" x="219" y="818">Quay</text>
+</g>
+<g class="node" data-id="west" text-anchor="middle" data-endpoint="start" fill="#ffffff" font-size="14">
+  <title>West Station</title>
+  <rect x="203" y="103" width="152" height="52" rx="9" fill="#105e61" stroke="#69459e" stroke-width="3"/>
+  <text xml:space="preserve" x="279" y="134">West Station</text>
+</g>
+</svg>

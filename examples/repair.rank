@@ -1,0 +1,9 @@
+title "Repair approvals"
+node a "Inspect"
+node b "Review"
+node c "Sign off"
+node s "Workshop"
+node t "Return item"
+a -> b -> c -> a
+a -> c "Escalate directly"
+s -> b -> t

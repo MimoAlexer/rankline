@@ -1,0 +1,9 @@
+title "Recovering a failed job"
+node enqueue "Queue #1"
+node retry "Retry < 3"
+node worker "Fetch & verify"
+node done "Save \"result\""
+node fallback "Manual\nreview"
+enqueue -> worker -> retry -> worker -> done
+retry -> fallback
+fallback -> fallback

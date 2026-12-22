@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "title": "Concert logistics",
+  "direction": "tb",
+  "canvas": {"width": 720, "height": 643},
+  "viewport": {"width": 600, "height": 1024, "scale": [5, 6]},
+  "checks": {
+    "passed": false,
+    "acyclic_required": false,
+    "min_label_px": 15,
+    "label_size": {"base_px": 12, "actual_px": [10, 1], "minimum_viewport": {"width": 900, "height": 804}},
+    "max_crossings": null,
+    "cycles": []
+  },
+  "nodes": [
+    {"id": "book", "label": "Confirm rehearsal room availability", "bounds": [74,103,252,72]},
+    {"id": "check", "label": "Check the backstage equipment inventory", "bounds": [206,323,314,72]},
+    {"id": "pack", "label": "Arrange transport for fragile instruments", "bounds": [370,103,314,72]},
+    {"id": "start", "label": "Open rehearsal to visiting musicians", "bounds": [220,527,288,72]}
+  ],
+  "components": [
+    [0],
+    [1],
+    [2],
+    [3]
+  ],
+  "layers": [
+    [0,2],
+    [1],
+    [3]
+  ],
+  "paths": [
+    [0,1],
+    [1,3],
+    [2,1]
+  ],
+  "edge_labels": [
+    {"text": "Access confirmed", "bounds": [193,236,146,26]},
+    {"text": "Equipment ready", "bounds": [294,448,138,26]},
+    {"text": "Delivery recorded and signed", "bounds": [363,228,194,42]}
+  ],
+  "crossings_before": 0,
+  "crossings_after": 0,
+  "optimal": true
+}

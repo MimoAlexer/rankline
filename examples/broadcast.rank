@@ -1,0 +1,33 @@
+title "Live broadcast checklist"
+
+node audio_a "Host"
+node audio_b "Guest"
+node audio_c "Guitar"
+node audio_d "Bass"
+node audio_e "Drums"
+node audio_f "Keys"
+node audio_g "Audience"
+node audio_h "Playback"
+node audio_mix "Mix the program audio"
+audio_a -> audio_mix
+audio_b -> audio_mix
+audio_c -> audio_mix
+audio_d -> audio_mix
+audio_e -> audio_mix
+audio_f -> audio_mix
+audio_g -> audio_mix
+audio_h -> audio_mix
+
+node backup_a "Arm both recorders"
+node backup_b "Review a test clip"
+backup_a -> backup_b "Ten seconds recorded"
+
+node camera_a "Wide view"
+node camera_b "Close-up"
+node camera_c "Set video switcher"
+camera_a -> camera_c
+camera_b -> camera_c
+
+node text_a "Check caption feed"
+node text_b "Confirm timing"
+text_a -> text_b "In sync"

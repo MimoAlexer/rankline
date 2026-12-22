@@ -1,0 +1,17 @@
+# All three tracks need a joint review at the same stage.
+title "Opening night"
+direction lr
+
+node brief "Brief"
+node drafts "Drafts"
+node captions "Captions"
+node proofs "Proofs"
+node rehearsal "Rehearsal"
+node sound "Sound"
+node site "Venue"
+node crew "Stage crew"
+node opening "Doors open"
+
+brief -> drafts -> captions -> proofs -> opening
+sound -> rehearsal -> opening
+site -> crew -> opening

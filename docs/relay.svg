@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="912" height="893" viewBox="0 0 912 893" role="img" aria-labelledby="title desc" font-family="DejaVu Sans Mono, monospace">
+<title id="title">Festival relay</title>
+<desc id="desc">16 nodes and 20 directed edges in 4 layers. Orange arcs connect nodes within a cycle. 4 interlayer crossings. Heavier arrows mark the edges involved.</desc>
+<defs>
+  <marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#506d7b"/></marker>
+  <marker id="return" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#b75328"/></marker>
+  <marker id="crossing" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#b21f60"/></marker>
+</defs>
+<rect width="912" height="893" fill="#f8faf9"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#193242" font-size="24" font-weight="bold" xml:space="preserve">
+  <text x="32" y="47">Festival relay</text>
+</g>
+<path d="M32 68 H880" stroke="#ccd9d7"/>
+<g aria-hidden="true" font-size="12" fill="#5c7876" text-anchor="end">
+  <text x="120" y="110" text-anchor="middle">01</text>
+  <text x="354" y="110" text-anchor="middle">02</text>
+  <text x="575" y="110" text-anchor="middle">03</text>
+  <text x="796" y="110" text-anchor="middle">04</text>
+</g>
+<g fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <path class="edge" data-from="a0" data-to="b0" stroke="#506d7b" data-crossings="0" marker-end="url(#arrow)" d="M196 429 H208 C239 429 239 387 270 387 H280"><title>a0 → b0 (0 crossings)</title></path>
+  <path class="edge" data-from="a0" data-to="b1" stroke="#b21f60" data-crossings="1" stroke-width="2.8" marker-end="url(#crossing)" d="M196 441 H208 C239 441 239 477 270 477 H280"><title>a0 → b1 (1 crossing)</title></path>
+  <path class="edge" data-from="a1" data-to="b0" stroke="#b21f60" data-crossings="1" stroke-width="2.8" marker-end="url(#crossing)" d="M196 519 H208 C239 519 239 399 270 399 H280"><title>a1 → b0 (1 crossing)</title></path>
+  <path class="edge" data-from="a1" data-to="b1" stroke="#506d7b" data-crossings="0" marker-end="url(#arrow)" d="M196 531 H208 C239 531 239 489 270 489 H280"><title>a1 → b1 (0 crossings)</title></path>
+  <path class="edge" data-from="a1" data-to="b2" stroke="#506d7b" data-crossings="0" marker-end="url(#arrow)" d="M196 543 H208 C239 543 239 579 270 579 H280"><title>a1 → b2 (0 crossings)</title></path>
+  <path class="edge" data-from="a2" data-to="b0" stroke="#506d7b" data-crossings="0" marker-end="url(#arrow)" d="M196 339 H208 C239 339 239 375 270 375 H280"><title>a2 → b0 (0 crossings)</title></path>
+  <path class="edge" data-from="b0" data-to="m" stroke="#b21f60" data-crossings="2" stroke-width="2.8" marker-end="url(#crossing)" d="M426 393 H438 C469 393 469 587 500 587 H510"><title>b0 → m (2 crossings)</title></path>
+  <path class="edge" data-from="b0" data-to="n" stroke="#506d7b" data-crossings="0" marker-end="url(#arrow)" d="M426 381 H438 C469 381 469 368 500 368 H510"><title>b0 → n (0 crossings)</title></path>
+  <path class="edge" data-from="b1" data-to="m" stroke="#b21f60" data-crossings="1" stroke-width="2.8" marker-end="url(#crossing)" d="M426 489 H438 C469 489 469 599 500 599 H510"><title>b1 → m (1 crossing)</title></path>
+  <path class="edge" data-from="b1" data-to="n" stroke="#b21f60" data-crossings="1" stroke-width="2.8" marker-end="url(#crossing)" d="M426 477 H438 C469 477 469 380 500 380 H510"><title>b1 → n (1 crossing)</title></path>
+  <path class="edge" data-from="b2" data-to="m" stroke="#506d7b" data-crossings="0" marker-end="url(#arrow)" d="M426 585 H438 C469 585 469 611 500 611 H510"><title>b2 → m (0 crossings)</title></path>
+  <path class="edge" data-from="b2" data-to="n" stroke="#b21f60" data-crossings="2" stroke-width="2.8" marker-end="url(#crossing)" d="M426 573 H438 C469 573 469 392 500 392 H510"><title>b2 → n (2 crossings)</title></path>
+  <path class="edge" data-from="m" data-to="z4" stroke="#506d7b" data-crossings="0" marker-end="url(#arrow)" d="M638 581 H650 C681 581 681 543 712 543 H722"><title>m → z4 (0 crossings)</title></path>
+  <path class="edge" data-from="m" data-to="z5" stroke="#506d7b" data-crossings="0" marker-end="url(#arrow)" d="M638 593 H650 C681 593 681 639 712 639 H722"><title>m → z5 (0 crossings)</title></path>
+  <path class="edge" data-from="m" data-to="z6" stroke="#506d7b" data-crossings="0" marker-end="url(#arrow)" d="M638 605 H650 C681 605 681 735 712 735 H722"><title>m → z6 (0 crossings)</title></path>
+  <path class="edge" data-from="m" data-to="z7" stroke="#506d7b" data-crossings="0" marker-end="url(#arrow)" d="M638 617 H650 C681 617 681 831 712 831 H722"><title>m → z7 (0 crossings)</title></path>
+  <path class="edge" data-from="n" data-to="z0" stroke="#506d7b" data-crossings="0" marker-end="url(#arrow)" d="M638 362 H650 C681 362 681 159 712 159 H722"><title>n → z0 (0 crossings)</title></path>
+  <path class="edge" data-from="n" data-to="z1" stroke="#506d7b" data-crossings="0" marker-end="url(#arrow)" d="M638 374 H650 C681 374 681 255 712 255 H722"><title>n → z1 (0 crossings)</title></path>
+  <path class="edge" data-from="n" data-to="z2" stroke="#506d7b" data-crossings="0" marker-end="url(#arrow)" d="M638 386 H650 C681 386 681 351 712 351 H722"><title>n → z2 (0 crossings)</title></path>
+  <path class="edge" data-from="n" data-to="z3" stroke="#506d7b" data-crossings="0" marker-end="url(#arrow)" d="M638 398 H650 C681 398 681 447 712 447 H722"><title>n → z3 (0 crossings)</title></path>
+</g>
+<g class="node" data-id="a0" text-anchor="middle" fill="#ffffff" font-size="14">
+  <title>Concert hall</title>
+  <rect x="44" y="409" width="152" height="52" rx="9" fill="#105e61" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="120" y="440">Concert hall</text>
+</g>
+<g class="node" data-id="a1" text-anchor="middle" fill="#ffffff" font-size="14">
+  <title>Main stage</title>
+  <rect x="44" y="505" width="152" height="52" rx="9" fill="#105e61" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="120" y="536">Main stage</text>
+</g>
+<g class="node" data-id="a2" text-anchor="middle" fill="#ffffff" font-size="14">
+  <title>Courtyard</title>
+  <rect x="44" y="313" width="152" height="52" rx="9" fill="#105e61" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="120" y="344">Courtyard</text>
+</g>
+<g class="node" data-id="b0" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Live mix</title>
+  <rect x="282" y="361" width="144" height="52" rx="9" fill="#ffffff" stroke="#758d98" stroke-width="1.4"/>
+  <text xml:space="preserve" x="354" y="392">Live mix</text>
+</g>
+<g class="node" data-id="b1" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Commentary</title>
+  <rect x="282" y="457" width="144" height="52" rx="9" fill="#ffffff" stroke="#758d98" stroke-width="1.4"/>
+  <text xml:space="preserve" x="354" y="488">Commentary</text>
+</g>
+<g class="node" data-id="b2" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Audio guide</title>
+  <rect x="282" y="553" width="144" height="52" rx="9" fill="#ffffff" stroke="#758d98" stroke-width="1.4"/>
+  <text xml:space="preserve" x="354" y="584">Audio guide</text>
+</g>
+<g class="node" data-id="m" text-anchor="middle" fill="#193242" font-size="14">
+  <title>East feed</title>
+  <rect x="512" y="573" width="126" height="52" rx="9" fill="#ffffff" stroke="#758d98" stroke-width="1.4"/>
+  <text xml:space="preserve" x="575" y="604">East feed</text>
+</g>
+<g class="node" data-id="n" text-anchor="middle" fill="#193242" font-size="14">
+  <title>West feed</title>
+  <rect x="512" y="354" width="126" height="52" rx="9" fill="#ffffff" stroke="#758d98" stroke-width="1.4"/>
+  <text xml:space="preserve" x="575" y="385">West feed</text>
+</g>
+<g class="node" data-id="z0" text-anchor="middle" fill="#193242" font-size="14">
+  <title>West lobby</title>
+  <rect x="724" y="133" width="144" height="52" rx="9" fill="#dcf3ea" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="796" y="164">West lobby</text>
+</g>
+<g class="node" data-id="z1" text-anchor="middle" fill="#193242" font-size="14">
+  <title>West plaza</title>
+  <rect x="724" y="229" width="144" height="52" rx="9" fill="#dcf3ea" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="796" y="260">West plaza</text>
+</g>
+<g class="node" data-id="z2" text-anchor="middle" fill="#193242" font-size="14">
+  <title>West lounge</title>
+  <rect x="724" y="325" width="144" height="52" rx="9" fill="#dcf3ea" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="796" y="356">West lounge</text>
+</g>
+<g class="node" data-id="z3" text-anchor="middle" fill="#193242" font-size="14">
+  <title>West cinema</title>
+  <rect x="724" y="421" width="144" height="52" rx="9" fill="#dcf3ea" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="796" y="452">West cinema</text>
+</g>
+<g class="node" data-id="z4" text-anchor="middle" fill="#193242" font-size="14">
+  <title>East lobby</title>
+  <rect x="724" y="517" width="144" height="52" rx="9" fill="#dcf3ea" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="796" y="548">East lobby</text>
+</g>
+<g class="node" data-id="z5" text-anchor="middle" fill="#193242" font-size="14">
+  <title>East plaza</title>
+  <rect x="724" y="613" width="144" height="52" rx="9" fill="#dcf3ea" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="796" y="644">East plaza</text>
+</g>
+<g class="node" data-id="z6" text-anchor="middle" fill="#193242" font-size="14">
+  <title>East lounge</title>
+  <rect x="724" y="709" width="144" height="52" rx="9" fill="#dcf3ea" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="796" y="740">East lounge</text>
+</g>
+<g class="node" data-id="z7" text-anchor="middle" fill="#193242" font-size="14">
+  <title>East cinema</title>
+  <rect x="724" y="805" width="144" height="52" rx="9" fill="#dcf3ea" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="796" y="836">East cinema</text>
+</g>
+</svg>

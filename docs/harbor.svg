@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1534" height="413" viewBox="0 0 1534 413" role="img" aria-labelledby="title desc" font-family="DejaVu Sans Mono, monospace">
+<title id="title">Harbor crossing · minutes</title>
+<desc id="desc">9 nodes and 11 directed edges in 6 layers. Orange arcs connect nodes within a cycle. Cheapest directed paths from start to gallery cost 32 and use 5 links. Double outlines and heavy arrows mark required stops and links common to all best routes. Highlighted 8 nodes and 9 directed links within the complete drawing.</desc>
+<defs>
+  <marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#506d7b"/></marker>
+  <marker id="return" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#b75328"/></marker>
+  <marker id="highlight" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#1b5eaa"/></marker>
+  <marker id="required" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#6a3698"/></marker>
+</defs>
+<rect width="1534" height="413" fill="#f8faf9"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#193242" font-size="24" font-weight="bold" xml:space="preserve">
+  <text x="32" y="47">Harbor crossing · minutes</text>
+</g>
+<path d="M32 68 H1502" stroke="#ccd9d7"/>
+<g aria-hidden="true" font-size="12" fill="#5c7876" text-anchor="end">
+  <text x="107" y="110" text-anchor="middle">01</text>
+  <text x="379" y="110" text-anchor="middle">02</text>
+  <text x="651" y="110" text-anchor="middle">03</text>
+  <text x="919" y="110" text-anchor="middle">04</text>
+  <text x="1180" y="110" text-anchor="middle">05</text>
+  <text x="1434" y="110" text-anchor="middle">06</text>
+</g>
+<g fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <path class="edge" data-from="bike" data-to="gallery" stroke="#1b5eaa" data-highlight="true" data-required="false" stroke-width="3.2" marker-end="url(#highlight)" d="M1236 178 H1248 C1268 178 1268 212 1289 212 H1325 C1345 212 1345 247 1366 247 H1376"/>
+  <path class="edge" data-from="east" data-to="bike" stroke="#1b5eaa" data-highlight="true" data-required="false" stroke-width="3.2" marker-end="url(#highlight)" d="M982 215 H994 C1014 215 1014 196 1035 196 H1071 C1091 196 1091 178 1112 178 H1122"/>
+  <path class="edge" data-from="east" data-to="tram" stroke="#1b5eaa" data-highlight="true" data-required="false" stroke-width="3.2" marker-end="url(#highlight)" d="M982 227 H994 C1014 227 1014 250 1035 250 H1071 C1091 250 1091 274 1112 274 H1122"/>
+  <path class="edge" data-from="shuttle" data-to="west" stroke="#1b5eaa" data-highlight="true" data-required="false" stroke-width="3.2" marker-end="url(#highlight)" d="M446 159 H458 C478 159 478 182 499 182 H535 C555 182 555 205 576 205 H586"/>
+  <path class="edge" data-from="start" data-to="shuttle" stroke="#1b5eaa" data-highlight="true" data-required="false" stroke-width="3.2" marker-end="url(#highlight)" d="M170 243 H182 C202 243 202 201 223 201 H259 C279 201 279 159 300 159 H310"/>
+  <path class="edge" data-from="start" data-to="tunnel" stroke="#506d7b" data-highlight="false" opacity="0.43" data-required="false" marker-end="url(#arrow)" d="M170 267 H182 C202 267 202 309 223 309 H259 C279 309 279 351 300 351 H310"/>
+  <path class="edge" data-from="start" data-to="walk" stroke="#1b5eaa" data-highlight="true" data-required="false" stroke-width="3.2" marker-end="url(#highlight)" d="M170 255 H182 C202 255 202 255 223 255 H259 C279 255 279 255 300 255 H310"/>
+  <path class="edge" data-from="tram" data-to="gallery" stroke="#1b5eaa" data-highlight="true" data-required="false" stroke-width="3.2" marker-end="url(#highlight)" d="M1236 274 H1248 C1268 274 1268 266 1289 266 H1325 C1345 266 1345 259 1366 259 H1376"/>
+  <path class="edge" data-from="tunnel" data-to="gallery" stroke="#506d7b" data-highlight="false" opacity="0.43" data-required="false" marker-end="url(#arrow)" d="M446 351 H458 C478 351 478 346 499 346 H535 C555 346 555 342 576 342 H726 C746 342 746 337 767 337 H803 C823 337 823 333 844 333 H994 C1014 333 1014 329 1035 329 H1071 C1091 329 1091 325 1112 325 H1248 C1268 325 1268 298 1289 298 H1325 C1345 298 1345 271 1366 271 H1376"/>
+  <path class="edge" data-from="walk" data-to="west" stroke="#1b5eaa" data-highlight="true" data-required="false" stroke-width="3.2" marker-end="url(#highlight)" d="M446 255 H458 C478 255 478 236 499 236 H535 C555 236 555 217 576 217 H586"/>
+  <path class="edge" data-from="west" data-to="east" stroke="#6a3698" data-highlight="true" data-required="true" stroke-width="4.5" marker-end="url(#required)" d="M714 211 H726 C746 211 746 216 767 216 H803 C823 216 823 221 844 221 H854"><title>west → east (required route link)</title></path>
+</g>
+<g class="edge-label" data-from="bike" data-to="gallery" data-highlight="true" data-required="false" text-anchor="middle" font-size="12" fill="#103965">
+  <title>6</title>
+  <rect x="1289" y="199" width="36" height="26" rx="6" stroke="#1b5eaa" fill="#e6f1ff"/>
+  <text xml:space="preserve" x="1307" y="216">6</text>
+</g>
+<g class="edge-label" data-from="east" data-to="bike" data-highlight="true" data-required="false" text-anchor="middle" font-size="12" fill="#103965">
+  <title>4</title>
+  <rect x="1035" y="183" width="36" height="26" rx="6" stroke="#1b5eaa" fill="#e6f1ff"/>
+  <text xml:space="preserve" x="1053" y="200">4</text>
+</g>
+<g class="edge-label" data-from="east" data-to="tram" data-highlight="true" data-required="false" text-anchor="middle" font-size="12" fill="#103965">
+  <title>3</title>
+  <rect x="1035" y="237" width="36" height="26" rx="6" stroke="#1b5eaa" fill="#e6f1ff"/>
+  <text xml:space="preserve" x="1053" y="254">3</text>
+</g>
+<g class="edge-label" data-from="shuttle" data-to="west" data-highlight="true" data-required="false" text-anchor="middle" font-size="12" fill="#103965">
+  <title>4</title>
+  <rect x="499" y="169" width="36" height="26" rx="6" stroke="#1b5eaa" fill="#e6f1ff"/>
+  <text xml:space="preserve" x="517" y="186">4</text>
+</g>
+<g class="edge-label" data-from="start" data-to="shuttle" data-highlight="true" data-required="false" text-anchor="middle" font-size="12" fill="#103965">
+  <title>6</title>
+  <rect x="223" y="188" width="36" height="26" rx="6" stroke="#1b5eaa" fill="#e6f1ff"/>
+  <text xml:space="preserve" x="241" y="205">6</text>
+</g>
+<g class="edge-label" data-from="start" data-to="tunnel" data-highlight="false" data-required="false" text-anchor="middle" font-size="12" fill="#4d656e">
+  <title>20</title>
+  <rect x="223" y="296" width="36" height="26" rx="6" stroke="#aabcc1" fill="#f2f6f6"/>
+  <text xml:space="preserve" x="241" y="313">20</text>
+</g>
+<g class="edge-label" data-from="start" data-to="walk" data-highlight="true" data-required="false" text-anchor="middle" font-size="12" fill="#103965">
+  <title>7</title>
+  <rect x="223" y="242" width="36" height="26" rx="6" stroke="#1b5eaa" fill="#e6f1ff"/>
+  <text xml:space="preserve" x="241" y="259">7</text>
+</g>
+<g class="edge-label" data-from="tram" data-to="gallery" data-highlight="true" data-required="false" text-anchor="middle" font-size="12" fill="#103965">
+  <title>7</title>
+  <rect x="1289" y="253" width="36" height="26" rx="6" stroke="#1b5eaa" fill="#e6f1ff"/>
+  <text xml:space="preserve" x="1307" y="270">7</text>
+</g>
+<g class="edge-label" data-from="tunnel" data-to="gallery" data-highlight="false" data-required="false" text-anchor="middle" font-size="12" fill="#4d656e">
+  <title>20</title>
+  <rect x="767" y="324" width="36" height="26" rx="6" stroke="#aabcc1" fill="#f2f6f6"/>
+  <text xml:space="preserve" x="785" y="341">20</text>
+</g>
+<g class="edge-label" data-from="walk" data-to="west" data-highlight="true" data-required="false" text-anchor="middle" font-size="12" fill="#103965">
+  <title>3</title>
+  <rect x="499" y="223" width="36" height="26" rx="6" stroke="#1b5eaa" fill="#e6f1ff"/>
+  <text xml:space="preserve" x="517" y="240">3</text>
+</g>
+<g class="edge-label" data-from="west" data-to="east" data-highlight="true" data-required="true" text-anchor="middle" font-size="12" fill="#412657">
+  <title>12</title>
+  <rect x="767" y="203" width="36" height="26" rx="6" stroke="#6a3698" fill="#f4ebff"/>
+  <text xml:space="preserve" x="785" y="220">12</text>
+</g>
+<g class="node" data-id="bike" text-anchor="middle" data-highlight="true" data-required="false" fill="#103965" font-size="14">
+  <title>Bike</title>
+  <rect x="1124" y="152" width="112" height="52" rx="9" fill="#e6f1ff" stroke="#1b5eaa" stroke-width="3"/>
+  <text xml:space="preserve" x="1180" y="183">Bike</text>
+</g>
+<g class="node" data-id="east" text-anchor="middle" data-highlight="true" data-required="true" fill="#412657" font-size="14">
+  <title>East pier</title>
+  <rect x="856" y="195" width="126" height="52" rx="9" fill="#f4ebff" stroke="#6a3698" stroke-width="3"/>
+  <rect class="required-outline" x="861" y="200" width="116" height="42" rx="5" fill="none" stroke="#6a3698"/>
+  <text xml:space="preserve" x="919" y="226">East pier</text>
+</g>
+<g class="node" data-id="gallery" text-anchor="middle" data-highlight="true" data-required="true" fill="#412657" font-size="14">
+  <title>Gallery</title>
+  <rect x="1378" y="233" width="112" height="52" rx="9" fill="#f4ebff" stroke="#6a3698" stroke-width="3"/>
+  <rect class="required-outline" x="1383" y="238" width="102" height="42" rx="5" fill="none" stroke="#6a3698"/>
+  <text xml:space="preserve" x="1434" y="264">Gallery</text>
+</g>
+<g class="node" data-id="shuttle" text-anchor="middle" data-highlight="true" data-required="false" fill="#103965" font-size="14">
+  <title>Shuttle</title>
+  <rect x="312" y="133" width="134" height="52" rx="9" fill="#e6f1ff" stroke="#1b5eaa" stroke-width="3"/>
+  <text xml:space="preserve" x="379" y="164">Shuttle</text>
+</g>
+<g class="node" data-id="start" text-anchor="middle" data-highlight="true" data-required="true" fill="#412657" font-size="14">
+  <title>City hall</title>
+  <rect x="44" y="229" width="126" height="52" rx="9" fill="#f4ebff" stroke="#6a3698" stroke-width="3"/>
+  <rect class="required-outline" x="49" y="234" width="116" height="42" rx="5" fill="none" stroke="#6a3698"/>
+  <text xml:space="preserve" x="107" y="260">City hall</text>
+</g>
+<g class="node" data-id="tram" text-anchor="middle" data-highlight="true" data-required="false" fill="#103965" font-size="14">
+  <title>Tram</title>
+  <rect x="1124" y="248" width="112" height="52" rx="9" fill="#e6f1ff" stroke="#1b5eaa" stroke-width="3"/>
+  <text xml:space="preserve" x="1180" y="279">Tram</text>
+</g>
+<g class="node" data-id="tunnel" text-anchor="middle" data-highlight="false" data-required="false" fill="#4d656e" font-size="14">
+  <title>Tunnel</title>
+  <rect x="312" y="325" width="134" height="52" rx="9" fill="#f2f6f6" stroke="#aabcc1" stroke-width="1.4"/>
+  <text xml:space="preserve" x="379" y="356">Tunnel</text>
+</g>
+<g class="node" data-id="walk" text-anchor="middle" data-highlight="true" data-required="false" fill="#103965" font-size="14">
+  <title>River walk</title>
+  <rect x="312" y="229" width="134" height="52" rx="9" fill="#e6f1ff" stroke="#1b5eaa" stroke-width="3"/>
+  <text xml:space="preserve" x="379" y="260">River walk</text>
+</g>
+<g class="node" data-id="west" text-anchor="middle" data-highlight="true" data-required="true" fill="#412657" font-size="14">
+  <title>West pier</title>
+  <rect x="588" y="185" width="126" height="52" rx="9" fill="#f4ebff" stroke="#6a3698" stroke-width="3"/>
+  <rect class="required-outline" x="593" y="190" width="116" height="42" rx="5" fill="none" stroke="#6a3698"/>
+  <text xml:space="preserve" x="651" y="216">West pier</text>
+</g>
+</svg>

@@ -1,0 +1,18 @@
+# A staging checklist with a review loop and a release shortcut.
+title "Shipping a release"
+node api "API changes"
+node client "Web client"
+node unit "Unit tests"
+node assets "Bundle assets"
+node package "Build image"
+node scan "Dependency scan"
+node review "Review"
+node revise "Revise"
+node publish "Publish"
+node notes "Release notes"
+
+api -> unit -> package -> review -> publish
+client -> assets -> package
+api -> scan -> publish
+review -> revise -> review
+client -> notes -> publish

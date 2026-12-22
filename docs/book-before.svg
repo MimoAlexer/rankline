@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1194" height="509" viewBox="0 0 1194 509" role="img" aria-labelledby="title desc" font-family="DejaVu Sans Mono, monospace">
+<title id="title">Book production</title>
+<desc id="desc">11 nodes and 10 directed edges in 6 layers. Orange arcs connect nodes within a cycle.</desc>
+<defs>
+  <marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#506d7b"/></marker>
+  <marker id="return" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="10" refX="10" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 L2 5 Z" fill="#b75328"/></marker>
+</defs>
+<rect width="1194" height="509" fill="#f8faf9"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#193242" font-size="24" font-weight="bold" xml:space="preserve">
+  <text x="32" y="47">Book production</text>
+</g>
+<path d="M32 68 H1162" stroke="#ccd9d7"/>
+<g aria-hidden="true" font-size="12" fill="#5c7876" text-anchor="end">
+  <text x="100" y="110" text-anchor="middle">01</text>
+  <text x="298" y="110" text-anchor="middle">02</text>
+  <text x="496" y="110" text-anchor="middle">03</text>
+  <text x="696" y="110" text-anchor="middle">04</text>
+  <text x="896" y="110" text-anchor="middle">05</text>
+  <text x="1094" y="110" text-anchor="middle">06</text>
+</g>
+<g fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <path class="edge" data-from="a" data-to="b" stroke="#506d7b" marker-end="url(#arrow)" d="M156 159 H168 C199 159 199 181 230 181 H240"/>
+  <path class="edge" data-from="art" data-to="cover" stroke="#506d7b" marker-end="url(#arrow)" d="M156 351 H168 C199 351 199 383 230 383 H240"/>
+  <path class="edge" data-from="b" data-to="c" stroke="#506d7b" marker-end="url(#arrow)" d="M354 181 H366 C397 181 397 211 428 211 H438"/>
+  <path class="edge" data-from="barcode" data-to="press" stroke="#506d7b" marker-end="url(#arrow)" d="M354 277 H366 C397 277 397 292 428 292 H564 C595 292 595 304 626 304 H766 C797 304 797 313 828 313 H964 C995 313 995 303 1026 303 H1036"/>
+  <path class="edge" data-from="c" data-to="d" stroke="#506d7b" marker-end="url(#arrow)" d="M552 211 H564 C595 211 595 238 626 238 H636"/>
+  <path class="edge" data-from="cover" data-to="press" stroke="#506d7b" marker-end="url(#arrow)" d="M354 389 H366 C397 389 397 369 428 369 H564 C595 369 595 349 626 349 H766 C797 349 797 328 828 328 H964 C995 328 995 315 1026 315 H1036"/>
+  <path class="edge" data-from="d" data-to="e" stroke="#506d7b" marker-end="url(#arrow)" d="M754 238 H766 C797 238 797 262 828 262 H838"/>
+  <path class="edge" data-from="e" data-to="press" stroke="#506d7b" marker-end="url(#arrow)" d="M952 262 H964 C995 262 995 291 1026 291 H1036"/>
+  <path class="edge" data-from="isbn" data-to="barcode" stroke="#506d7b" marker-end="url(#arrow)" d="M156 255 H168 C199 255 199 277 230 277 H240"/>
+  <path class="edge" data-from="photo" data-to="cover" stroke="#506d7b" marker-end="url(#arrow)" d="M156 447 H168 C199 447 199 395 230 395 H240"/>
+</g>
+<g class="node" data-id="a" text-anchor="middle" fill="#ffffff" font-size="14">
+  <title>Outline</title>
+  <rect x="44" y="133" width="112" height="52" rx="9" fill="#105e61" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="100" y="164">Outline</text>
+</g>
+<g class="node" data-id="art" text-anchor="middle" fill="#ffffff" font-size="14">
+  <title>Artwork</title>
+  <rect x="44" y="325" width="112" height="52" rx="9" fill="#105e61" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="100" y="356">Artwork</text>
+</g>
+<g class="node" data-id="b" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Draft</title>
+  <rect x="242" y="155" width="112" height="52" rx="9" fill="#ffffff" stroke="#758d98" stroke-width="1.4"/>
+  <text xml:space="preserve" x="298" y="186">Draft</text>
+</g>
+<g class="node" data-id="barcode" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Barcode</title>
+  <rect x="242" y="251" width="112" height="52" rx="9" fill="#ffffff" stroke="#758d98" stroke-width="1.4"/>
+  <text xml:space="preserve" x="298" y="282">Barcode</text>
+</g>
+<g class="node" data-id="c" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Review</title>
+  <rect x="440" y="185" width="112" height="52" rx="9" fill="#ffffff" stroke="#758d98" stroke-width="1.4"/>
+  <text xml:space="preserve" x="496" y="216">Review</text>
+</g>
+<g class="node" data-id="cover" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Cover</title>
+  <rect x="242" y="363" width="112" height="52" rx="9" fill="#ffffff" stroke="#758d98" stroke-width="1.4"/>
+  <text xml:space="preserve" x="298" y="394">Cover</text>
+</g>
+<g class="node" data-id="d" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Copyedit</title>
+  <rect x="638" y="212" width="116" height="52" rx="9" fill="#ffffff" stroke="#758d98" stroke-width="1.4"/>
+  <text xml:space="preserve" x="696" y="243">Copyedit</text>
+</g>
+<g class="node" data-id="e" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Layout</title>
+  <rect x="840" y="236" width="112" height="52" rx="9" fill="#ffffff" stroke="#758d98" stroke-width="1.4"/>
+  <text xml:space="preserve" x="896" y="267">Layout</text>
+</g>
+<g class="node" data-id="isbn" text-anchor="middle" fill="#ffffff" font-size="14">
+  <title>ISBN</title>
+  <rect x="44" y="229" width="112" height="52" rx="9" fill="#105e61" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="100" y="260">ISBN</text>
+</g>
+<g class="node" data-id="photo" text-anchor="middle" fill="#ffffff" font-size="14">
+  <title>Photo</title>
+  <rect x="44" y="421" width="112" height="52" rx="9" fill="#105e61" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="100" y="452">Photo</text>
+</g>
+<g class="node" data-id="press" text-anchor="middle" fill="#193242" font-size="14">
+  <title>Print</title>
+  <rect x="1038" y="277" width="112" height="52" rx="9" fill="#dcf3ea" stroke="#18726d" stroke-width="1.4"/>
+  <text xml:space="preserve" x="1094" y="308">Print</text>
+</g>
+</svg>
